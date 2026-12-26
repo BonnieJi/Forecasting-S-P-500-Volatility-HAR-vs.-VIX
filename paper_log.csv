@@ -1,0 +1,2 @@
+data_date,book,xsp,forecast_vol,expiry,straddle_strike,straddle_bid,straddle_ask,implied_vol,signal,action,contracts,legs,entry_cash,fees,max_risk,capital,status,settle_xsp,pnl
+2026-12-24,test,743.09,11.34,2027-01-04,745.0,8.67,9.16,10.5,0.84,none,0,,0.0,0.0,0.0,5000.0,test,,
