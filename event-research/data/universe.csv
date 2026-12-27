@@ -1,0 +1,39 @@
+ticker,cik,name,niche,role
+NVDA,1045810,NVIDIA,semiconductor,chip designer
+AMD,2488,Advanced Micro Devices,semiconductor,chip designer
+AVGO,1730168,Broadcom,semiconductor,chip designer
+TSM,1046179,Taiwan Semiconductor,semiconductor,foundry
+ASML,937966,ASML,semiconductor,equipment
+AMAT,6951,Applied Materials,semiconductor,equipment
+LRCX,707549,Lam Research,semiconductor,equipment
+KLAC,319201,KLA,semiconductor,equipment
+MU,723125,Micron,semiconductor,memory
+ANET,1596532,Arista Networks,semiconductor,networking
+SMCI,1375365,Super Micro Computer,semiconductor,systems
+INTC,50863,Intel,semiconductor,chip designer
+QCOM,804328,Qualcomm,semiconductor,chip designer
+MRVL,1835632,Marvell,semiconductor,chip designer
+ARM,1973239,Arm Holdings,semiconductor,ip
+SNPS,883241,Synopsys,semiconductor,eda
+CDNS,813672,Cadence,semiconductor,eda
+ON,1097864,onsemi,semiconductor,chip designer
+MPWR,1280452,Monolithic Power,semiconductor,chip designer
+MSFT,789019,Microsoft,semiconductor,cloud buyer
+GOOGL,1652044,Alphabet,semiconductor,cloud buyer
+AMZN,1018724,Amazon,semiconductor,cloud buyer
+META,1326801,Meta,semiconductor,cloud buyer
+ORCL,1341439,Oracle,semiconductor,cloud buyer
+LMT,936468,Lockheed Martin,defense,prime
+RTX,101829,RTX,defense,prime
+NOC,1133421,Northrop Grumman,defense,prime
+GD,40533,General Dynamics,defense,prime
+LHX,202058,L3Harris,defense,prime
+BA,12927,Boeing,industrial,prime
+GE,40545,GE Aerospace,industrial,prime
+HII,1501585,Huntington Ingalls,defense,prime
+TDG,1260221,TransDigm,industrial,supplier
+HEI,46619,HEICO,industrial,supplier
+HWM,4281,Howmet,industrial,supplier
+CW,26324,Curtiss-Wright,defense,supplier
+TXT,217346,Textron,industrial,prime
+CRS,17843,Carpenter Technology,industrial,supplier

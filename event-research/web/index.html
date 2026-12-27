@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event research</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p class="kicker">Paper research, not orders</p>
+    <h1>Event candidates</h1>
+    <p id="meta" class="meta">Loading the latest scan.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Cleared risk checks</h2>
+      <div id="live"></div>
+    </section>
+    <section>
+      <h2>Blocked</h2>
+      <div id="blocked"></div>
+    </section>
+    <section>
+      <h2>Events read</h2>
+      <div id="events"></div>
+    </section>
+    <section>
+      <h2>Method A regression</h2>
+      <p id="model-note" class="note">Loading the fitted coefficients.</p>
+      <div id="model"></div>
+    </section>
+    <section>
+      <h2>Strategy comparison</h2>
+      <p id="compare-note" class="note">Loading the walk-forward comparison.</p>
+      <div id="compare"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+:root { color-scheme: light; --ink: #1c1915; --muted: #5e584e; --line: #e4ddd2; --paper: #f7f3ec; --card: #fffdf9; --good: #1f6b45; --bad: #8d3b2f; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.45 "Iowan Old Style", Palatino, Georgia, serif; color: var(--ink); background: var(--paper); }
+header, main { max-width: 980px; margin: 0 auto; padding: 28px 22px; }
+.kicker { margin: 0; letter-spacing: 0.08em; text-transform: uppercase; font: 12px/1.2 ui-sans-serif, system-ui, sans-serif; color: var(--muted); }
+h1 { margin: 6px 0 8px; font-size: 40px; font-weight: 600; }
+h2 { font-size: 22px; margin: 28px 0 12px; }
+.meta, .note { color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 0 0 12px; }
+.row { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+.ticker { font: 600 20px/1.2 ui-sans-serif, system-ui, sans-serif; }
+.side { font: 13px/1.2 ui-sans-serif, system-ui, sans-serif; color: var(--good); }
+.side.short { color: var(--bad); }
+dl { display: grid; grid-template-columns: 140px 1fr; gap: 4px 12px; margin: 10px 0 0; font: 14px/1.4 ui-sans-serif, system-ui, sans-serif; }
+dt { color: var(--muted); }
+blockquote { margin: 10px 0 0; padding-left: 12px; border-left: 3px solid var(--line); color: #3d3832; }
+.empty { color: var(--muted); }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font: 14px/1.4 ui-sans-serif, system-ui, sans-serif; background: var(--card); }
+th, td { text-align: right; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th:first-child, td:first-child { text-align: left; }
+@media (max-width: 640px) {
+  h1 { font-size: 32px; }
+  dl { grid-template-columns: 1fr; }
+  dt { margin-top: 8px; }
+}

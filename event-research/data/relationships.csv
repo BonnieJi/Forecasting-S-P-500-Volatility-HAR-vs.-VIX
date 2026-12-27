@@ -1,0 +1,49 @@
+supplier,customer,relation,valid_from,valid_to,evidence
+TSM,NVDA,manufactures_for,2018-01-01,,Public foundry relationship
+TSM,AMD,manufactures_for,2018-01-01,,Public foundry relationship
+TSM,AVGO,manufactures_for,2018-01-01,,Public foundry relationship
+TSM,QCOM,manufactures_for,2018-01-01,,Public foundry relationship
+TSM,MRVL,manufactures_for,2018-01-01,,Public foundry relationship
+ASML,TSM,supplies_tools_to,2018-01-01,,EUV tools sold to leading foundries
+ASML,INTC,supplies_tools_to,2018-01-01,,EUV tools sold to leading foundries
+ASML,MU,supplies_tools_to,2018-01-01,,Lithography tools sold to memory makers
+AMAT,TSM,supplies_tools_to,2018-01-01,,Wafer-fab equipment supplier
+AMAT,INTC,supplies_tools_to,2018-01-01,,Wafer-fab equipment supplier
+AMAT,MU,supplies_tools_to,2018-01-01,,Wafer-fab equipment supplier
+LRCX,TSM,supplies_tools_to,2018-01-01,,Etch and deposition equipment supplier
+LRCX,MU,supplies_tools_to,2018-01-01,,Etch and deposition equipment supplier
+LRCX,INTC,supplies_tools_to,2018-01-01,,Etch and deposition equipment supplier
+KLAC,TSM,supplies_tools_to,2018-01-01,,Process-control equipment supplier
+KLAC,INTC,supplies_tools_to,2018-01-01,,Process-control equipment supplier
+KLAC,MU,supplies_tools_to,2018-01-01,,Process-control equipment supplier
+MU,NVDA,supplies_memory_to,2023-01-01,,HBM supply for AI accelerators
+MU,AMD,supplies_memory_to,2023-01-01,,HBM supply for AI accelerators
+NVDA,SMCI,supplies_chips_to,2020-01-01,,GPU supplier to server makers
+NVDA,MSFT,supplies_chips_to,2020-01-01,,Accelerators sold into cloud infrastructure
+NVDA,GOOGL,supplies_chips_to,2020-01-01,,Accelerators sold into cloud infrastructure
+NVDA,AMZN,supplies_chips_to,2020-01-01,,Accelerators sold into cloud infrastructure
+NVDA,META,supplies_chips_to,2020-01-01,,Accelerators sold into cloud infrastructure
+NVDA,ORCL,supplies_chips_to,2023-01-01,,Accelerators sold into cloud infrastructure
+AMD,MSFT,supplies_chips_to,2020-01-01,,Accelerators and CPUs sold into cloud infrastructure
+AMD,META,supplies_chips_to,2023-01-01,,Accelerators sold into cloud infrastructure
+AVGO,GOOGL,supplies_chips_to,2020-01-01,,Custom accelerator design partnership
+AVGO,META,supplies_chips_to,2023-01-01,,Custom silicon and networking exposure
+ANET,MSFT,supplies_network_to,2018-01-01,,Cloud networking supplier
+ANET,META,supplies_network_to,2018-01-01,,Cloud networking supplier
+ANET,GOOGL,supplies_network_to,2018-01-01,,Cloud networking supplier
+SNPS,NVDA,supplies_tools_to,2018-01-01,,Chip-design software supplier
+SNPS,AMD,supplies_tools_to,2018-01-01,,Chip-design software supplier
+CDNS,NVDA,supplies_tools_to,2018-01-01,,Chip-design software supplier
+CDNS,AVGO,supplies_tools_to,2018-01-01,,Chip-design software supplier
+ARM,QCOM,licenses_to,2018-01-01,,Architecture licensee
+TDG,BA,supplies_parts_to,2018-01-01,,Aerospace components supplier
+HEI,BA,supplies_parts_to,2018-01-01,,Aerospace replacement-parts supplier
+HWM,GE,supplies_parts_to,2020-01-01,,Engine components supplier
+HWM,BA,supplies_parts_to,2020-01-01,,Aerospace components supplier
+CRS,GE,supplies_materials_to,2018-01-01,,Specialty alloy supplier
+CRS,RTX,supplies_materials_to,2018-01-01,,Specialty alloy supplier
+CW,LMT,supplies_parts_to,2018-01-01,,Defense components supplier
+CW,BA,supplies_parts_to,2018-01-01,,Aerospace components supplier
+NVDA,AMD,competes_with,2018-01-01,,Accelerator competitors
+AMD,INTC,competes_with,2018-01-01,,CPU competitors
+LMT,NOC,competes_with,2018-01-01,,Defense prime competitors
