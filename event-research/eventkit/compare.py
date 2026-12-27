@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 
 from eventkit import panel as panelmod
-from eventkit import sim, strategies
+from eventkit import inference, sim, strategies
 
 
 def _complete(frame):
@@ -17,14 +17,23 @@ def _regime_label(row):
     return f"{trend}|{vol}"
 
 
+def _clock(row):
+    return {k: getattr(row, k) for k in ("event_id", "available_at", "decision_at", "entry_at", "exit_at")}
+
+
+def _uncertainty(trades):
+    return inference.summarize(
+        [t["net"] for t in trades], [t["ticker"] for t in trades], [t["entry"] for t in trades])
+
+
 def _rule_history_before(ready, decision_day, rule_calls):
     history = {"rule_net": [], "raw": []}
-    by_key = {(c["ticker"], c["decision"]): c for c in rule_calls}
+    by_key = {c["event_id"]: c for c in rule_calls}
     for row in ready.itertuples(index=False):
         if row.exit_day >= decision_day:
             continue
         history["raw"].append(float(row.y_raw_5))
-        call = by_key.get((row.ticker, row.decision))
+        call = by_key.get(row.event_id)
         if not call or call["side"] == 0:
             continue
         gross = row.y_raw_5 if call["side"] > 0 else -row.y_raw_5
@@ -58,6 +67,7 @@ def run(events, prices, universe):
                 "capacity": float(row.capacity),
                 "regime": _regime_label(row),
                 "decision": row.decision,
+                **_clock(row),
             }
             chosen[name].append(record)
             if name == "rule":
@@ -68,6 +78,7 @@ def run(events, prices, universe):
         trades = simulated["trades"]
         results[name] = {
             "metrics": simulated["metrics"],
+            "uncertainty": _uncertainty(trades),
             "regimes": sim.by_regime(trades),
             "trades": trades,
             "equity": simulated["equity"],
@@ -93,13 +104,21 @@ def run(events, prices, universe):
             "capacity": float(row.capacity),
             "regime": _regime_label(row),
             "decision": row.decision,
+            **_clock(row),
         })
     baseline = sim.simulate(baseline_calls, prices)
+    adjusted = inference.holm({
+        name: block["uncertainty"]["p_clustered"]
+        for name, block in results.items() if "p_clustered" in block["uncertainty"]
+    })
+    for name, p in adjusted.items():
+        results[name]["uncertainty"]["p_after_trying_all_strategies"] = p
+    tested = ready[ready.event_id.isin({c["event_id"] for c in baseline_calls})]
     capacity_5pct = float(ready.loc[ready.reaction_day >= pd.Timestamp(considered[0].split("|")[1]), "adv"].median() * 0.05) if considered else None
     same = len({tuple(c["decision"] + c["ticker"] for c in calls) for calls in chosen.values()}) == 1
     return {
         "paper_only": True,
-        "decision_time": "Close of the first session after the SEC acceptance date",
+        "decision_time": "Close of the first session with at least 30 minutes of trading after the filing was available",
         "entry": "Next open",
         "exit": "Close of the fifth session after entry",
         "cost": "One-way cost from the prior 20-day dollar volume, charged on entry and exit",
@@ -109,10 +128,12 @@ def run(events, prices, universe):
         "n_panel": int(len(built)),
         "n_decisions": len(considered),
         "same_events": same,
-        "extractor_note": "No LLM key is set, so the historical category is the SEC earnings-release taxonomy label.",
+        "average_open_positions_if_all_traded": inference.concurrency(tested.entry, tested.exit_day) if len(tested) else None,
+        "extractor_note": "Event economics are read by rules from each press release. No language model is used.",
         "strategies": results,
         "always_long": {
             "metrics": baseline["metrics"],
+            "uncertainty": _uncertainty(baseline["trades"]),
             "trades": len(baseline["trades"]),
             "note": "Long every eligible event with the same fills, costs, notional cap, and cash limit.",
         },

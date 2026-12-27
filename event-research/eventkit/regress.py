@@ -1,12 +1,12 @@
 """Method A: linear estimate of the subsequent 5-day abnormal return.
 
-Features are measured at the close of the first session after the filing.
+Features are measured at the close of the first session that traded on the news.
 The target starts at the next open, so the observed reaction is not inside Y.
 """
 import numpy as np
 import pandas as pd
 
-from eventkit import market
+from eventkit import inference, market
 
 FEATURES = [
     "reaction_abn",
@@ -17,7 +17,18 @@ FEATURES = [
     "runup_abn",
     "days_since_prior",
 ]
+# What the announcement said. Tested as an addition, not used by the strategies.
+FUNDAMENTALS = [
+    "revenue_yoy_pct",
+    "operating_margin_change_bps",
+    "revenue_vs_own_guidance_pct",
+    "guided_next_quarter_growth_pct",
+    "guidance_sign",
+    "event_novelty",
+]
+CARRY = ["event_id", "stage", "available_at", "session_bucket", "economic_label"] + FUNDAMENTALS
 TRAIN_END = "2025-09-30"
+HORIZON = 5
 
 
 def _wide(prices, field):
@@ -43,13 +54,13 @@ def build_panel(events, prices, universe):
     volume = _wide(prices, "volume")
     niche = dict(zip(universe.ticker, universe.niche))
     role = dict(zip(universe.ticker, universe.role))
-    spy = market.panel(prices, "SPY")
     rows = []
     history = {}
-    ordered = events.sort_values("accepted_at")
+    # Stale events are dropped: the measured session would not be the reaction to the news.
+    ordered = events[~events["stale"]].sort_values(["reaction_session", "accepted_at"])
     for ev in ordered.itertuples(index=False):
-        reaction = market.next_session(spy.index, pd.Timestamp(ev.accepted_at))
-        if reaction is None or ev.ticker not in close.columns:
+        reaction = ev.reaction_session
+        if pd.isna(reaction) or ev.ticker not in close.columns:
             continue
         prior = _prior_session(close.index, reaction)
         entry = _session_after(close.index, reaction)
@@ -95,12 +106,15 @@ def build_panel(events, prices, universe):
         prev_dates = history.get(ev.ticker, [])
         days_since = (reaction - prev_dates[-1]).days if prev_dates else np.nan
         history.setdefault(ev.ticker, []).append(reaction)
-        target = market.abnormal(prices, ev.ticker, entry, 5)
+        target = market.abnormal(prices, ev.ticker, entry, HORIZON)
+        exit_loc = close.index.get_loc(entry) + HORIZON
         rows.append({
             "ticker": ev.ticker,
             "accepted_at": ev.accepted_at,
+            **{name: getattr(ev, name) for name in CARRY},
             "reaction_day": str(reaction.date()),
             "entry": str(entry.date()),
+            "exit_day": close.index[exit_loc] if exit_loc < len(close.index) else pd.NaT,
             "niche": niche.get(ev.ticker),
             "role": role.get(ev.ticker),
             "reaction_abn": reaction_abn,
@@ -198,10 +212,25 @@ def public_fit(result):
     return out
 
 
+def validation(panel):
+    """Forward-only tests, with and without the announcement's own numbers."""
+    clean = panel.dropna(subset=["y_abn_5", "exit_day"]).copy()
+    out = {}
+    for label, features in (("market_features", FEATURES), ("plus_fundamentals", FEATURES + FUNDAMENTALS)):
+        out[label] = {
+            "later_quarters": inference.validate(clean, features, "y_abn_5", "2025Q1"),
+            "later_quarters_unseen_companies": inference.validate(
+                clean, features, "y_abn_5", "2025Q1", hold_out_companies=True),
+        }
+    return out
+
+
 def run(events, prices, universe):
     panel = build_panel(events, prices, universe)
     panel["reaction_day"] = pd.to_datetime(panel["reaction_day"])
-    train = panel[panel.reaction_day <= TRAIN_END]
+    panel[FUNDAMENTALS] = panel[FUNDAMENTALS].apply(pd.to_numeric)
+    # A training outcome must be complete before the test period starts.
+    train = panel[panel.exit_day <= TRAIN_END]
     test = panel[panel.reaction_day > TRAIN_END]
     full = fit(panel)
     trained = fit(train)
@@ -217,7 +246,7 @@ def run(events, prices, universe):
             "dollar magnitude of the order",
             "30-minute market reaction",
             "intraday volume",
-            "earnings surprise versus consensus",
+            "earnings surprise versus analyst consensus (no licensed source connected)",
         ],
         "n_panel": int(len(panel)),
         "full_sample": public_fit(full),
@@ -225,5 +254,6 @@ def run(events, prices, universe):
         "test_refit": public_fit(later),
         "test_forecast": predict(trained, test),
         "semiconductor": public_fit(fit(chips)),
+        "validation": validation(panel),
         "panel": panel,
     }

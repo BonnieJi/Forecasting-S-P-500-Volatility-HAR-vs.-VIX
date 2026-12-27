@@ -1,12 +1,12 @@
 """Point-in-time event panel for the strategy comparison.
 
-Decision time is the close of the first session after the SEC acceptance date.
+Decision time is the close of the first session that traded on the news.
 Entry is the next open. The five-day outcome is unknown at the decision.
 """
 import numpy as np
 import pandas as pd
 
-from eventkit import market, regress
+from eventkit import market, regress, timing
 
 HORIZON = 5
 MIN_ADV = 20_000_000
@@ -60,6 +60,9 @@ def build(events, prices, universe):
             "taxonomy": "earnings_release",
             "decision": str(reaction.date()),
             "exit": str(exit_day.date()),
+            "decision_at": timing.close_at(reaction).isoformat(),
+            "entry_at": timing.open_at(entry).isoformat(),
+            "exit_at": timing.close_at(exit_day).isoformat(),
             "entry_open": entry_open,
             "exit_close": exit_close,
             "y_raw_5": exit_close / entry_open - 1,

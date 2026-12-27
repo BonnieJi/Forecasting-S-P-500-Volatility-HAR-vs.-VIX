@@ -17,6 +17,10 @@ def simulate(decisions, prices):
     px["date"] = pd.to_datetime(px["date"])
     calendar = sorted(px.loc[px.ticker == "SPY", "date"].unique())
     orders = [d for d in decisions if d["side"] != 0]
+    for d in orders:
+        # Guard against look-ahead: usable first, then decided, then filled.
+        if not pd.Timestamp(d["available_at"]) < pd.Timestamp(d["decision_at"]) < pd.Timestamp(d["entry_at"]):
+            raise ValueError(f"{d['event_id']} would trade before its information was available")
     orders.sort(key=lambda d: (d["entry"], d["ticker"]))
     if not orders:
         return {"trades": [], "equity": [], "metrics": _empty_metrics()}
@@ -73,6 +77,7 @@ def simulate(decisions, prices):
                 "side": pos["side"],
                 "entry": str(pos["entry"].date()),
                 "exit": str(pos["exit"].date()),
+                **{k: pos[k] for k in ("event_id", "available_at", "decision_at", "entry_at", "exit_at")},
                 "notional": pos["notional"],
                 "net": float(net),
                 "prob": pos["prob"],

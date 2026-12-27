@@ -2,7 +2,7 @@
 import numpy as np
 import pandas as pd
 
-from eventkit import market
+from eventkit import market, timing
 
 HOP_DECAY = {0: 1.0, 1: 0.55, 2: 0.30}
 MIN_ADV = 20_000_000
@@ -19,8 +19,10 @@ def assess(exposure, event, prices, summary, asof):
     ticker = exposure["ticker"]
     liq = market.liquidity(prices, ticker, asof)
     spy = market.panel(prices, "SPY")
-    entry = market.next_session(spy.index, pd.Timestamp(event["accepted_at"]))
-    moved = market.realized_since(prices, ticker, entry) if entry is not None else np.nan
+    # Repricing is measured from when the public had it. Entry waits until we had it.
+    public_open = timing.next_open(spy.index, event["sec_public_at"])
+    entry = timing.next_open(spy.index, event["available_at"])
+    moved = market.realized_since(prices, ticker, public_open) if public_open is not None else np.nan
     typical = float(summary.get("median_abs_abnormal") or 0.03)
     expected = exposure["direction"] * typical * HOP_DECAY.get(exposure["hop"], 0.2)
     cost = market.cost_bps(liq["adv"]) / 10000
@@ -70,13 +72,15 @@ def assess(exposure, event, prices, summary, asof):
         "score": round(float(score), 4),
         "tradable": tradable,
         "blockers": reasons,
-        "entry": None if entry is None else f"Next open after publication, first session {entry.date()}",
+        "entry": "Next session open" if entry is None else f"Open of {entry.date()}",
         "horizon_days": HORIZON,
         "invalidate": "Exit if the abnormal move versus SPY exceeds the expected move against the hypothesis, or a later filing reverses the catalyst.",
         "exit": f"Exit at the close {HORIZON} trading days after entry, unless invalidated earlier.",
         "evidence": event.get("evidence") or [],
         "source": event.get("url"),
+        "event_id": event["event_id"],
         "accepted_at": event["accepted_at"],
+        "available_at": event["available_at"],
         "extractor": event.get("extractor"),
         "tone": event.get("tone"),
         "novelty": event.get("novelty"),

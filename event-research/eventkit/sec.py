@@ -1,5 +1,7 @@
 """SEC EDGAR access. One request at a time, with a declared user agent."""
+import gzip
 import json
+import re
 import time
 from pathlib import Path
 
@@ -42,6 +44,7 @@ def recent_filings(cik, forms=("8-K", "10-Q", "10-K")):
             "form": form,
             "items": rec.get("items", [""] * len(rec["form"]))[i],
             "filing_date": rec["filingDate"][i],
+            "report_date": rec.get("reportDate", [""] * len(rec["form"]))[i],
             "accepted_at": rec.get("acceptanceDateTime", [""] * len(rec["form"]))[i],
             "accession": rec["accessionNumber"][i],
             "primary": rec["primaryDocument"][i],
@@ -49,49 +52,59 @@ def recent_filings(cik, forms=("8-K", "10-Q", "10-K")):
     return rows
 
 
-def filing_index(cik, accession):
-    acc = accession.replace("-", "")
-    url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc}/index.json"
-    return json.loads(get(url))
-
-
 def document_url(cik, accession, name):
     acc = accession.replace("-", "")
     return f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc}/{name}"
 
 
-def filing_text(cik, accession, primary):
-    """Primary document plus earnings exhibits. Cached on disk."""
-    path = CACHE / f"txt_{accession}.txt"
-    if path.exists():
-        return path.read_text(errors="ignore")
-    names = [primary]
-    try:
-        items = filing_index(cik, accession).get("directory", {}).get("item", [])
-    except requests.HTTPError:
-        items = []
-    for item in items:
-        name = item.get("name", "")
-        low = name.lower()
-        if low.endswith((".htm", ".html", ".txt")) and (
-            "ex99" in low or "ex-99" in low or low.startswith("q") and "pr" in low
-            or "commentary" in low or "exhibit" in low
-        ):
-            names.append(name)
-    # Also keep exhibit 99 files whose names do not contain ex99.
-    for item in items:
-        name = item.get("name", "")
-        low = name.lower()
-        if name not in names and low.endswith((".htm", ".html")) and (
-            low.endswith("pr.htm") or "cfocommentary" in low or "earnings" in low
-        ):
-            names.append(name)
-    chunks = []
-    for name in names[:6]:
-        try:
-            chunks.append(get(document_url(cik, accession, name)))
-        except requests.HTTPError:
+def parse_submission(raw):
+    """Split a full submission file into its header time and its readable documents.
+
+    Exhibits are chosen by the SEC's own <TYPE> tag. File names are not reliable:
+    issuers name press releases almost anything.
+    """
+    stamp = re.search(r"<ACCEPTANCE-DATETIME>(\d{14})", raw)
+    docs = []
+    for block in re.findall(r"(?s)<DOCUMENT>(.*?)</DOCUMENT>", raw):
+        head = block[:2000]
+        kind = re.search(r"<TYPE>([^\n<]+)", head)
+        name = re.search(r"<FILENAME>([^\n<]+)", head)
+        desc = re.search(r"<DESCRIPTION>([^\n<]+)", head)
+        kind = kind.group(1).strip() if kind else ""
+        name = name.group(1).strip() if name else ""
+        if not (kind.startswith("8-K") or kind.startswith("EX-99")):
             continue
-    text = "\n".join(chunks)
-    path.write_text(text)
-    return text
+        if not name.lower().endswith((".htm", ".html", ".txt")):
+            continue
+        body = re.search(r"(?s)<TEXT>(.*?)</TEXT>", block)
+        docs.append({
+            "type": kind,
+            "name": name,
+            "description": desc.group(1).strip() if desc else "",
+            "html": body.group(1) if body else "",
+        })
+    return {"accepted_local": stamp.group(1) if stamp else None, "documents": docs}
+
+
+def filing_documents(cik, accession):
+    """Cover page and EX-99 exhibits, plus the acceptance time in the SEC header."""
+    folder = CACHE / "filings"
+    path = folder / f"{accession}.json.gz"
+    if path.exists():
+        with gzip.open(path, "rt", encoding="utf-8") as handle:
+            return json.load(handle)
+    raw = get(document_url(cik, accession, f"{accession}.txt"))
+    parsed = parse_submission(raw)
+    if not parsed["documents"]:
+        raise ValueError(f"no readable documents in {accession}")
+    folder.mkdir(parents=True, exist_ok=True)
+    temp = path.with_suffix(".tmp")
+    with gzip.open(temp, "wt", encoding="utf-8") as handle:
+        json.dump(parsed, handle)
+    temp.replace(path)
+    return parsed
+
+
+def filing_text(cik, accession, primary=None):
+    """Cover page and EX-99 exhibits as one string."""
+    return "\n".join(d["html"] for d in filing_documents(cik, accession)["documents"])

@@ -21,6 +21,10 @@ EVENT_RULES = [
 POS = ["raise", "raised", "increase", "increased", "record", "above", "strong demand", "up "]
 NEG = ["cut", "lowered", "decline", "shortage", "delay", "below", "weak", "restrict"]
 
+PASS_THROUGH = [
+    "event_id", "filing_accessions", "source_timezone", "accepted_utc", "accepted_local",
+    "sec_public_at", "available_at", "available_basis",
+]
 SKIP_ITEMS = {"5.02", "5.07", "9.01"}
 
 
@@ -201,5 +205,6 @@ def extract(filing, text, prior_types):
         "filing_date": filing["filing_date"],
         "accession": filing["accession"],
         "url": filing["url"],
+        **{k: filing[k] for k in PASS_THROUGH if k in filing},
     })
     return event

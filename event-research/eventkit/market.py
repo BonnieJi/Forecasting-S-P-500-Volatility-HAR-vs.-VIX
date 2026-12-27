@@ -44,20 +44,6 @@ def panel(prices, ticker):
     return df.set_index("date")
 
 
-def next_session(index, when):
-    """First session strictly after the New York acceptance time's session rule.
-    Decisions are assumed to be made after the filing is public, so entry is the next open.
-    """
-    stamp = pd.Timestamp(when)
-    if stamp.tzinfo is None:
-        stamp = stamp.tz_localize("UTC")
-    day = stamp.tz_convert("America/New_York").tz_localize(None).normalize()
-    later = index[index > day]
-    if len(later) == 0:
-        return None
-    return later[0]
-
-
 def window_return(df, start, sessions):
     if start is None or start not in df.index:
         return np.nan

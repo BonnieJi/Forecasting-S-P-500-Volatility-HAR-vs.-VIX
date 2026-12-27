@@ -1,5 +1,7 @@
 """Scan recent filings, evaluate past earnings reactions, or serve the research view.
 python run.py scan
+python run.py events
+python run.py grade
 python run.py evaluate
 python run.py model
 python run.py compare
@@ -13,7 +15,8 @@ from pathlib import Path
 
 import pandas as pd
 
-from eventkit import compare, extract, graph, market, rank, regress, sec, study
+from eventkit import compare, extract, grade, graph, identity, market, rank, regress, sec, study, timing
+from eventkit import events as eventmod
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "out"
@@ -22,6 +25,27 @@ LOOKBACK_DAYS = 15
 
 def universe():
     return pd.read_csv(ROOT / "data" / "universe.csv")
+
+
+def _distinct(rec, filings):
+    """One entry per underlying event, with the time this pipeline first saw it."""
+    seen = timing.record_first_seen([f["accession"] for f in filings])
+    results, rest = [], []
+    for filing in filings:
+        filing["ticker"] = rec.ticker
+        if "2.02" in str(filing["items"]):
+            filing.update(identity.describe(filing, sec.filing_documents(rec.cik, filing["accession"])["documents"]))
+            results.append(filing)
+        else:
+            rest.append({
+                **filing,
+                "event_id": f"CIK{int(rec.cik):010d}:{filing['accession']}",
+                "filing_accessions": [filing["accession"]],
+            })
+    merged = identity.group(results)[0] + rest
+    for event in merged:
+        event.update(timing.filing_times(event, seen[event["accession"]]))
+    return sorted(merged, key=lambda e: e["accepted_at"])
 
 
 def scan():
@@ -33,17 +57,12 @@ def scan():
     cutoff = datetime.now(timezone.utc) - timedelta(days=LOOKBACK_DAYS)
     events, exposures, rows = [], [], []
     for rec in uni.itertuples(index=False):
-        filings = sorted(sec.recent_filings(rec.cik, forms=("8-K",)), key=lambda f: f["accepted_at"])
+        recent = [f for f in sec.recent_filings(rec.cik, forms=("8-K",))
+                  if timing.to_utc(f["accepted_at"]) >= cutoff]
         prior = []
-        for filing in filings:
-            accepted = pd.Timestamp(filing["accepted_at"])
-            if accepted.tzinfo is None:
-                accepted = accepted.tz_localize("UTC")
-            if accepted < cutoff:
-                continue
-            filing["ticker"] = rec.ticker
+        for filing in _distinct(rec, recent):
             filing["url"] = sec.document_url(rec.cik, filing["accession"], filing["primary"])
-            text = sec.filing_text(rec.cik, filing["accession"], filing["primary"])
+            text = "\n".join(sec.filing_text(rec.cik, a) for a in filing["filing_accessions"])
             event = extract.extract(filing, text, prior)
             if not event:
                 continue
@@ -79,10 +98,46 @@ def scan():
     return payload
 
 
+def events():
+    """Build the event table and the record of every merge decision."""
+    uni = universe()
+    prices = market.load_prices(uni.ticker.tolist(), start="2023-06-01")
+    frame, decisions = eventmod.build(uni, market.panel(prices, "SPY").index)
+    OUT.mkdir(exist_ok=True)
+    frame.to_json(OUT / "events.json", orient="records", indent=2, date_format="iso")
+    frame.drop(columns=["guidance_evidence", "order_evidence"]).to_csv(OUT / "events.csv", index=False)
+    decisions.to_csv(OUT / "event_merges.csv", index=False)
+    print(json.dumps({
+        "filings": int(frame.filing_accessions.map(len).sum()),
+        "events": len(frame),
+        "needs_review": int(frame.needs_review.sum()),
+        "stage": frame.stage.value_counts().to_dict(),
+        "session": frame.session_bucket.value_counts().to_dict(),
+        "stale": frame[frame.stale].ticker.value_counts().to_dict(),
+        "economic_label": frame.economic_label.value_counts().to_dict(),
+        "guidance": frame.guidance_direction.fillna("not stated").value_counts().to_dict(),
+        "coverage": {c: round(float(frame[c].notna().mean()), 3) for c in (
+            "revenue_usd", "eps_diluted", "operating_margin_change_bps", "gross_margin_change_bps",
+            "revenue_vs_own_guidance_pct", "revenue_surprise_pct")},
+    }, indent=2))
+    return frame
+
+
+def grade_extraction():
+    """Compare the extracted numbers with XBRL."""
+    uni = universe()
+    prices = market.load_prices(uni.ticker.tolist(), start="2023-06-01")
+    result = grade.run(study.earnings_events(uni, prices))
+    OUT.mkdir(exist_ok=True)
+    (OUT / "extraction_grade.json").write_text(json.dumps(result, indent=2, default=str))
+    print(json.dumps(result, indent=2, default=str))
+    return result
+
+
 def evaluate():
     uni = universe()
     prices = market.load_prices(uni.ticker.tolist(), start="2023-06-01")
-    events = study.earnings_events(uni)
+    events = study.earnings_events(uni, prices)
     measured = study.measure(events, prices)
     summary5 = study.summarize(measured, 5)
     summary20 = study.summarize(measured, 20)
@@ -91,8 +146,10 @@ def evaluate():
     payload = {
         "study_5d": summary5,
         "study_20d": summary20,
+        "by_economic_label_5d": study.by_label(measured, 5),
         "n_events": int(len(events)),
-        "caveat": "Current universe, Yahoo prices, no delisted names, next-open entry after the SEC acceptance time. Not a tradable backtest.",
+        "n_stale_excluded": int(events.stale.sum()),
+        "caveat": "Current universe, Yahoo prices, no delisted names, first open after the filing was available. Not a tradable backtest.",
     }
     (OUT / "study.json").write_text(json.dumps(summary5, indent=2))
     (OUT / "evaluate.json").write_text(json.dumps(payload, indent=2))
@@ -103,7 +160,7 @@ def evaluate():
 def model():
     uni = universe()
     prices = market.load_prices(uni.ticker.tolist(), start="2023-06-01")
-    events = study.earnings_events(uni)
+    events = study.earnings_events(uni, prices)
     result = regress.run(events, prices, uni)
     panel = result.pop("panel")
     OUT.mkdir(exist_ok=True)
@@ -114,6 +171,7 @@ def model():
         "full_n": result["full_sample"].get("n"),
         "full_r2": result["full_sample"].get("r2"),
         "test": result["test_forecast"],
+        "validation": result["validation"],
         "coefficients": result["full_sample"].get("coefficients"),
     }, indent=2))
     return result
@@ -122,7 +180,7 @@ def model():
 def compare_strategies():
     uni = universe()
     prices = market.load_prices(uni.ticker.tolist(), start="2023-06-01")
-    events = study.earnings_events(uni)
+    events = study.earnings_events(uni, prices)
     result = compare.run(events, prices, uni)
     OUT.mkdir(exist_ok=True)
     slim = dict(result)
@@ -139,6 +197,8 @@ def compare_strategies():
         "n_decisions": result["n_decisions"],
         "same_events": result["same_events"],
         "metrics": summary,
+        "uncertainty": {name: block["uncertainty"] for name, block in result["strategies"].items()},
+        "always_long_uncertainty": result["always_long"]["uncertainty"],
         "always_long": result["always_long"]["metrics"],
         "median_capacity_5pct_adv": result["median_capacity_5pct_adv"],
     }, indent=2))
@@ -159,4 +219,4 @@ def serve():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "scan"
-    {"scan": scan, "evaluate": evaluate, "model": model, "compare": compare_strategies, "serve": serve}[cmd]()
+    {"scan": scan, "events": events, "grade": grade_extraction, "evaluate": evaluate, "model": model, "compare": compare_strategies, "serve": serve}[cmd]()
