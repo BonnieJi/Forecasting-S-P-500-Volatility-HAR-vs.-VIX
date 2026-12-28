@@ -1,0 +1,255 @@
+{
+  "accession": "0001437749-26-014182",
+  "ticker": "MPWR",
+  "company": "Monolithic Power Systems, Inc.",
+  "filing_date": "2026-04-30",
+  "reporting_period": {
+    "value": "Q1 2026",
+    "period_end": "2026-03-31",
+    "source_text": "On April 30, 2026, Monolithic Power Systems, Inc. issued a press release regarding its financial results for the quarter ended March 31, 2026."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Monolithic Power Systems Reports First Quarter Results on April 30, 2026"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 804.2,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "MPS reported first quarter revenue of $804.2 million, 7.1% higher than the fourth quarter of 2025 and 26.1% higher than the first quarter of 2025.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 890,
+        "high": 910,
+        "unit": "million",
+        "currency": "USD",
+        "period": "second quarter of 2026",
+        "basis": null,
+        "comparison": null,
+        "description": null,
+        "source_text": "For the second quarter of 2026 ending June 30, we are forecasting: ... Revenue in the range of $890 million to $910 million.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 3.92,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "First quarter 2026 GAAP net income was $193.2 million or $3.92 per fully diluted share",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 5.10,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "First quarter 2026 non-GAAP net income was $251.3 million or $5.10 per fully diluted share",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 55.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP gross margin was 55.3%, 0.1 percentage points higher than the fourth quarter of 2025.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 55.5,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP gross margin for the first quarter of 2026 was 55.5%, flat to the fourth quarter of 2025.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 0.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "GAAP gross margin was 55.3%, 0.1 percentage points higher than the fourth quarter of 2025.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -0.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Q1'26 | Q4'25 | Q1'25 | QoQ Change | YoY Change ... Gross Margin | 55.3% | 55.2% | 55.4% | 0.1 pts | (0.1) pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "Printed as \"Flat\"",
+        "source_text": "Q1'26 | Q4'25 | Q1'25 | QoQ Change | YoY Change ... Gross Margin | 55.5% | 55.5% | 55.7% | Flat | (0.2) pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -0.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Q1'26 | Q4'25 | Q1'25 | QoQ Change | YoY Change ... Gross Margin | 55.5% | 55.5% | 55.7% | Flat | (0.2) pts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 30.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Operating Margin | 30.0% | 26.6% | 26.5% | 3.4 pts | 3.5 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 35.8,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Operating Margin | 35.8% | 35.8% | 34.7% | Flat | 1.1 pts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 3.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "Q1'26 | Q4'25 | Q1'25 | QoQ Change | YoY Change ... Operating Margin | 30.0% | 26.6% | 26.5% | 3.4 pts | 3.5 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3.5,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Q1'26 | Q4'25 | Q1'25 | QoQ Change | YoY Change ... Operating Margin | 30.0% | 26.6% | 26.5% | 3.4 pts | 3.5 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "Printed as \"Flat\"",
+        "source_text": "Q1'26 | Q4'25 | Q1'25 | QoQ Change | YoY Change ... Operating Margin | 35.8% | 35.8% | 34.7% | Flat | 1.1 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Q1'26 | Q4'25 | Q1'25 | QoQ Change | YoY Change ... Operating Margin | 35.8% | 35.8% | 34.7% | Flat | 1.1 pts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "For the second quarter of 2026 ending June 30, we are forecasting: ... Revenue in the range of $890 million to $910 million.",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "Monolithic Power Systems, Inc. (“MPS”) reported its results after market close on April 30, 2026"
+  },
+  "extraction_confidence": "high",
+  "notes": "Q2 2026 guidance is given with no earlier Q2 2026 guidance for comparison, so direction is unclear. Q2 2026 gross margin guidance (GAAP 55.1% to 55.7%, non-GAAP 55.3% to 55.9%) has no field in the schema. No EPS guidance is given. The $6B capacity goal is not revenue guidance."
+}

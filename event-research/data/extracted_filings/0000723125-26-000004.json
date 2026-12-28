@@ -1,0 +1,295 @@
+{
+  "accession": "0000723125-26-000004",
+  "ticker": "MU",
+  "company": "Micron Technology, Inc.",
+  "filing_date": "2026-03-18",
+  "reporting_period": {
+    "value": "second quarter of fiscal 2026",
+    "period_end": "2026-02-26",
+    "source_text": "today announced results for its second quarter of fiscal 2026, which ended February 26, 2026."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE ... SECOND QUARTER OF FISCAL 2026"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 23860,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Revenue | $23,860 | $13,643 | $8,053 | $23,860 | $13,643 | $8,053",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 33.5,
+        "low": 32.75,
+        "high": 34.25,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "third quarter of 2026 (FQ3-26)",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Range worked out from the printed plus or minus $750 million",
+        "source_text": "Revenue | $33.5 billion ± $750 million | $33.5 billion ± $750 million",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 33.5,
+        "low": 32.75,
+        "high": 34.25,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "third quarter of 2026 (FQ3-26)",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Range worked out from the printed plus or minus $750 million; same as the GAAP outlook",
+        "source_text": "Revenue | $33.5 billion ± $750 million | $33.5 billion ± $750 million",
+        "extraction_type": "calculated"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 12.07,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "GAAP net income of $13.79 billion, or $12.07 per diluted share",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 12.20,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "Non-GAAP net income of $14.02 billion, or $12.20 per diluted share",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": 18.90,
+        "low": 18.50,
+        "high": 19.30,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of 2026 (FQ3-26)",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted; range worked out from the printed plus or minus $0.40",
+        "source_text": "Diluted earnings per share | $18.90 ± $0.40 | $19.15 ± $0.40",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 19.15,
+        "low": 18.75,
+        "high": 19.55,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of 2026 (FQ3-26)",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted; range worked out from the printed plus or minus $0.40",
+        "source_text": "Diluted earnings per share | $18.90 ± $0.40 | $19.15 ± $0.40",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 74.4,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Gross margin | 17,755 | 7,646 | 2,963 | 17,876 | 7,753 | 3,053 ... Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 74.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Gross margin | 17,755 | 7,646 | 2,963 | 17,876 | 7,753 | 3,053 ... Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 37.6,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "74.4% less 36.8%",
+        "source_text": "Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 18.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "74.4% less 56.0%",
+        "source_text": "Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 37.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "74.9% less 37.9%",
+        "source_text": "Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 18.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "74.9% less 56.8%",
+        "source_text": "Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 67.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Operating income | 16,135 | 6,136 | 1,773 | 16,455 | 6,419 | 2,007 ... Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 69.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Operating income | 16,135 | 6,136 | 1,773 | 16,455 | 6,419 | 2,007 ... Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 45.6,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "67.6% less 22.0%",
+        "source_text": "Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 22.6,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "67.6% less 45.0%",
+        "source_text": "Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 44.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "69.0% less 24.9%",
+        "source_text": "Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 22.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "69.0% less 47.0%",
+        "source_text": "Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "The following table presents Micron’s guidance for the third quarter of 2026:",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "Micron Technology, Inc. (Nasdaq: MU) today announced results for its second quarter of fiscal 2026"
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance for FQ3-26 is given without any earlier guidance for that quarter, so direction is unclear; the expected records are against past results, not prior guidance. Margin changes are not printed and were calculated from the rounded margins in the table. The filing also guides gross margin (approximately 81%, GAAP and non-GAAP) and operating expenses, which have no field here."
+}

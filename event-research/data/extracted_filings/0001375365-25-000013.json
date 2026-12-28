@@ -1,0 +1,242 @@
+{
+  "accession": "0001375365-25-000013",
+  "ticker": "SMCI",
+  "company": "Super Micro Computer, Inc.",
+  "filing_date": "2025-05-06",
+  "reporting_period": {
+    "value": "third quarter of fiscal year 2025",
+    "period_end": "2025-03-31",
+    "source_text": "today announced unaudited financial results for its third quarter of fiscal year 2025 ended March 31, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Supermicro Announces Third Quarter Fiscal Year 2025 Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 4599913,
+        "low": null,
+        "high": null,
+        "unit": "thousand",
+        "currency": "USD",
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "Net sales | $4,599,913 | $3,850,066 | $16,215,131 | $9,634,662",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 5.6,
+        "high": 6.4,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter of fiscal year 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 21.8,
+        "high": 22.6,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Revenue, updated from a previous range of $23.5 billion to $25.0 billion",
+        "source_text": "For fiscal year 2025, the Company is updating its revenue guidance from a range of $23.5 billion to $25.0 billion to a new range of $21.8 billion to $22.6 billion.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.17,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per common share",
+        "source_text": "Diluted net income per common share of $0.17 versus $0.51 in Q2'25 and $0.66 in Q3'24.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.31,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted net income per common share",
+        "source_text": "The non-GAAP diluted net income per common share for the third quarter of fiscal year 2025 was $0.31.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 0.3,
+        "high": 0.4,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP net income per diluted share",
+        "source_text": "for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 0.4,
+        "high": 0.5,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP net income per diluted share",
+        "source_text": "for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 9.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP gross margin",
+        "source_text": "Gross margin of 9.6% versus 11.8% in Q2'25 and 15.5% in Q3'24.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 9.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP gross margin",
+        "source_text": "The non-GAAP gross margin for the third quarter of fiscal year 2025 was 9.7% with adjustments for stock-based compensation expenses of $7 million.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -5.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "9.6% less 15.5% in Q3'24",
+        "source_text": "Gross margin of 9.6% versus 11.8% in Q2'25 and 15.5% in Q3'24.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -2.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "9.6% less 11.8% in Q2'25",
+        "source_text": "Gross margin of 9.6% versus 11.8% in Q2'25 and 15.5% in Q3'24.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -5.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "9.7% less 15.6% in Q3 2024",
+        "source_text": "Non-GAAP gross margin (%) | 17.0% | 15.5% | 15.6% | 10.3% | 13.1% | 11.9% | 9.7%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -2.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "9.7% less 11.9% in Q2 2025",
+        "source_text": "Non-GAAP gross margin (%) | 17.0% | 15.5% | 15.6% | 10.3% | 13.1% | 11.9% | 9.7%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 3.19,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Income from operations of 146,780 divided by net sales of 4,599,913 (in thousands)",
+        "source_text": "Net sales | $4,599,913 | $3,850,066 | $16,215,131 | $9,634,662 ... Income from operations | 146,780 | 378,314 | 1,024,603 | 922,288",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "lowered",
+    "source_text": "For fiscal year 2025, the Company is updating its revenue guidance from a range of $23.5 billion to $25.0 billion to a new range of $21.8 billion to $22.6 billion.",
+    "extraction_type": "calculated"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "revenue",
+      "period": "fiscal year 2025",
+      "previous_low": 23.5,
+      "previous_high": 25.0,
+      "new_low": 21.8,
+      "new_high": 22.6,
+      "unit": "billion",
+      "currency": "USD",
+      "source_text": "For fiscal year 2025, the Company is updating its revenue guidance from a range of $23.5 billion to $25.0 billion to a new range of $21.8 billion to $22.6 billion.",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "today announced unaudited financial results for its third quarter of fiscal year 2025 ended March 31, 2025."
+  },
+  "extraction_confidence": "high",
+  "notes": "The filing says revenue guidance is being updated, not lowered; the direction comes from comparing the two printed ranges and applies to fiscal 2025 revenue only. The fourth-quarter guidance has no stated direction. Operating margin is not printed and was calculated. No non-GAAP operating margin is given."
+}

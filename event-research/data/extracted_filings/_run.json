@@ -1,0 +1,8 @@
+{
+  "model": "Claude Opus 5.6 (Cursor subagents, inherited from the parent chat)",
+  "how": "8 separate Cursor agents, 5 filings each, prompt and filing text only, no API key",
+  "date": "2026-12-27",
+  "schema": "1.0",
+  "prompt_sha256": "c7fda30ac1166e4dbfb373a4be94ba976a3447fcb04940aa29ff39d8183d979c",
+  "note": "One pass. Agents could fix JSON shape errors but got no feedback on whether facts were right."
+}

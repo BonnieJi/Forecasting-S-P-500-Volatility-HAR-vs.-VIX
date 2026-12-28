@@ -1,0 +1,163 @@
+{
+  "accession": "0001628280-25-036719",
+  "ticker": "META",
+  "company": "Meta Platforms, Inc.",
+  "filing_date": "2025-07-30",
+  "reporting_period": {
+    "value": "Second Quarter 2025",
+    "period_end": "2025-06-30",
+    "source_text": "Meta Platforms, Inc. (Nasdaq: META) today reported financial results for the quarter ended June 30, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Meta Reports Second Quarter 2025 Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 47516,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue | $47,516 | $39,071 | 22%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 47.5,
+        "high": 50.5,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "third quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue; assumes foreign currency is an approximately 1% tailwind to year-over-year growth",
+        "source_text": "We expect third quarter 2025 total revenue to be in the range of $47.5-50.5 billion.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 7.14,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share",
+        "source_text": "Diluted earnings per share (EPS) | $7.14 | $5.16 | 38%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 82.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Revenue less cost of revenue, divided by revenue; neither gross profit nor gross margin is printed in the filing",
+        "source_text": "Revenue | $47,516 | $39,071 | $89,830 | $75,527 ... Cost of revenue | 8,491 | 7,308 | 16,063 | 13,948",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 0.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated gross margin of 82.1% versus 81.3% in the second quarter of 2024",
+        "source_text": "Revenue | $47,516 | $39,071 | $89,830 | $75,527 ... Cost of revenue | 8,491 | 7,308 | 16,063 | 13,948",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 43,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Operating margin",
+        "source_text": "Operating margin | 43% | 38%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 5,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Difference between the printed whole-percent margins",
+        "source_text": "Operating margin | 43% | 38%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "We expect full year 2025 total expenses to be in the range of $114-118 billion, narrowed from our prior outlook of $113-118 billion",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "total expenses",
+      "period": "full year 2025",
+      "previous_low": 113,
+      "previous_high": 118,
+      "new_low": 114,
+      "new_high": 118,
+      "unit": "billion",
+      "currency": "USD",
+      "source_text": "We expect full year 2025 total expenses to be in the range of $114-118 billion, narrowed from our prior outlook of $113-118 billion",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "capital expenditures, including principal payments on finance leases",
+      "period": "full year 2025",
+      "previous_low": 64,
+      "previous_high": 72,
+      "new_low": 66,
+      "new_high": 72,
+      "unit": "billion",
+      "currency": "USD",
+      "source_text": "We currently expect 2025 capital expenditures, including principal payments on finance leases, to be in the range of $66-72 billion, narrowed from our prior outlook of $64-72 billion",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "Meta Platforms, Inc. (Nasdaq: META) today reported financial results for the quarter ended June 30, 2025."
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance direction is ambiguous. The expense and capital expenditure ranges were narrowed by lifting the low end while the high end stayed the same, which the filing calls narrowed, not raised. The filing shows no previous third quarter 2025 revenue guidance. The filing also gives non-GAAP revenue excluding foreign exchange effect of $47,598 million, which is not listed as a revenue fact."
+}

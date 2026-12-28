@@ -1,0 +1,219 @@
+{
+  "accession": "0000936468-24-000050",
+  "ticker": "LMT",
+  "company": "Lockheed Martin Corporation",
+  "filing_date": "2024-04-23",
+  "reporting_period": {
+    "value": "First Quarter 2024",
+    "period_end": "2024-03-31",
+    "source_text": "On April 23, 2024, Lockheed Martin Corporation issued a news release reporting its financial results for the quarter ended March 31, 2024."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Lockheed Martin Reports First Quarter 2024 Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 17195,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "Net sales | $17,195 | $15,126",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 68500,
+        "high": 70000,
+        "unit": "million",
+        "currency": "USD",
+        "period": "full year 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "2024 outlook for net sales",
+        "source_text": "Net sales | $68,500 - $70,000",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 6.39,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share, as reported",
+        "source_text": "Diluted earnings per share | $6.39 | $6.61",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 6.33,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Adjusted diluted EPS, excluding mark-to-market investment gains",
+        "source_text": "As Adjusted (Non-GAAP) 2 | $1,817 | $1,531 | $6.33 | $1,936 | $1,645 | $6.43",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 25.65,
+        "high": 26.35,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "full year 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "2024 outlook for diluted earnings per share; does not include future mark-to-market gains or losses",
+        "source_text": "Diluted earnings per share 4 | $25.65 - $26.35",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 11.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Gross profit divided by net sales; not printed in the filing",
+        "source_text": "Net sales | $17,195 | $15,126 ... Gross profit | 1,993 | 2,046",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -1.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated gross margin of 11.6% versus 13.5% in the quarter ended March 26, 2023",
+        "source_text": "Net sales | $17,195 | $15,126 ... Gross profit | 1,993 | 2,046",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 11.8,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total consolidated operating margin",
+        "source_text": "Total consolidated operating margin | 11.8% | 13.5%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 10.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Total business segment operating margin, which excludes unallocated items",
+        "source_text": "Total business segment operating margin | 10.1% | 11.1%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -1.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Total consolidated operating margin versus the quarter ended March 26, 2023",
+        "source_text": "Total consolidated operating margin | 11.8% | 13.5%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -1.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Total business segment operating margin versus the quarter ended March 26, 2023",
+        "source_text": "Total business segment operating margin | 10.1% | 11.1%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 159368,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "March 31, 2024",
+        "basis": null,
+        "comparison": null,
+        "description": "Total backlog",
+        "source_text": "Total backlog | $159,368 | $160,567",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": -1199,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "March 31, 2024",
+        "basis": null,
+        "comparison": "qoq",
+        "description": "Change in total backlog from Dec. 31, 2023 to March 31, 2024",
+        "source_text": "Total backlog | $159,368 | $160,567",
+        "extraction_type": "calculated"
+      }
+    ]
+  },
+  "guidance_direction": {
+    "value": "maintained",
+    "source_text": "Reaffirms 2024 financial outlook",
+    "extraction_type": "explicit"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "Lockheed Martin Corporation [NYSE: LMT] today reported first quarter 2024 net sales of $17.2 billion"
+  },
+  "extraction_confidence": "high",
+  "notes": "The first quarter of 2024 had 13 weeks versus 12 weeks in the first quarter of 2023, which affects year-over-year comparisons. The results are new, while the 2024 outlook is reaffirmed from January. The non-GAAP operating margin is the total business segment operating margin, which excludes unallocated items. The filing mentions several large National Security Space awards but gives no value."
+}

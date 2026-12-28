@@ -1,0 +1,50 @@
+{
+  "accession": "0000002488-26-000072",
+  "ticker": "AMD",
+  "company": "Advanced Micro Devices, Inc.",
+  "filing_date": "2026-05-05",
+  "reporting_period": {"value": "first quarter of 2026", "period_end": "2026-03-28", "source_text": "announced its financial results for its first quarter of 2026 ended March 28, 2026"},
+  "event_category": {"value": "earnings_release", "source_text": "AMD Reports First Quarter 2026 Financial Results"},
+  "facts": {
+    "revenue_actual": [
+      {"value": 10253, "low": null, "high": null, "unit": "million", "currency": "USD", "period": "Q1'26", "basis": "GAAP", "comparison": null, "description": null, "source_text": "Revenue ($M) | $10,253 | $7,438 | Up 38% | $10,270 | Flat", "extraction_type": "explicit"}
+    ],
+    "revenue_guidance": [
+      {"value": 11.2, "low": 10.9, "high": 11.5, "unit": "billion", "currency": "USD", "period": "second quarter of 2026", "basis": "GAAP", "comparison": null, "description": "Approximately $11.2 billion, plus or minus $300 million; low and high calculated", "source_text": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million.", "extraction_type": "calculated"}
+    ],
+    "eps_actual": [
+      {"value": 0.84, "low": null, "high": null, "unit": "per_share", "currency": "USD", "period": "Q1'26", "basis": "GAAP", "comparison": null, "description": "Diluted earnings per share, including discontinued operations", "source_text": "Diluted earnings per share | $0.84 | $0.44 | Up 91% | $0.92 | Down 9%", "extraction_type": "explicit"},
+      {"value": 1.37, "low": null, "high": null, "unit": "per_share", "currency": "USD", "period": "Q1'26", "basis": "non-GAAP", "comparison": null, "description": "Non-GAAP diluted earnings per share", "source_text": "Diluted earnings per share | $1.37 | $0.96 | Up 43% | $1.53 | Down 10%", "extraction_type": "explicit"}
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {"value": 53, "low": null, "high": null, "unit": "percent", "currency": null, "period": "Q1'26", "basis": "GAAP", "comparison": null, "description": null, "source_text": "GAAP gross margin | 53% | 54% | 50%", "extraction_type": "explicit"},
+      {"value": 55, "low": null, "high": null, "unit": "percent", "currency": null, "period": "Q1'26", "basis": "non-GAAP", "comparison": null, "description": null, "source_text": "Non-GAAP gross margin | 55% | 57% | 54%", "extraction_type": "explicit"}
+    ],
+    "gross_margin_change": [
+      {"value": 3, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q1'26", "basis": "GAAP", "comparison": "yoy", "description": null, "source_text": "Gross margin | 53% | 50% | Up 3 ppts | 54% | Down 1 ppt", "extraction_type": "explicit"},
+      {"value": -1, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q1'26", "basis": "GAAP", "comparison": "qoq", "description": null, "source_text": "Gross margin | 53% | 50% | Up 3 ppts | 54% | Down 1 ppt", "extraction_type": "explicit"},
+      {"value": 1, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q1'26", "basis": "non-GAAP", "comparison": "yoy", "description": "Rounded figure from the press release table", "source_text": "Gross margin | 55% | 54% | Up 1 ppt | 57% | Down 2 ppts", "extraction_type": "explicit"},
+      {"value": 170, "low": null, "high": null, "unit": "basis_points", "currency": null, "period": "Q1 2026", "basis": "non-GAAP", "comparison": "yoy", "description": "Same change as the 1 ppt figure, stated in basis points in the presentation", "source_text": "was up 170bps y/y driven by a favorable product mix, including a higher Data Center revenue contribution", "extraction_type": "explicit"},
+      {"value": -2, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q1'26", "basis": "non-GAAP", "comparison": "qoq", "description": null, "source_text": "Gross margin | 55% | 54% | Up 1 ppt | 57% | Down 2 ppts", "extraction_type": "explicit"}
+    ],
+    "operating_margin_actual": [
+      {"value": 14, "low": null, "high": null, "unit": "percent", "currency": null, "period": "Q1'26", "basis": "GAAP", "comparison": null, "description": null, "source_text": "GAAP operating margin | 14% | 17% | 11%", "extraction_type": "explicit"},
+      {"value": 25, "low": null, "high": null, "unit": "percent", "currency": null, "period": "Q1'26", "basis": "non-GAAP", "comparison": null, "description": null, "source_text": "Non-GAAP operating margin | 25% | 28% | 24%", "extraction_type": "explicit"}
+    ],
+    "operating_margin_change": [
+      {"value": 3, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q1'26", "basis": "GAAP", "comparison": "yoy", "description": null, "source_text": "Operating margin | 14% | 11% | Up 3 ppts | 17% | Down 3 ppts", "extraction_type": "explicit"},
+      {"value": -3, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q1'26", "basis": "GAAP", "comparison": "qoq", "description": null, "source_text": "Operating margin | 14% | 11% | Up 3 ppts | 17% | Down 3 ppts", "extraction_type": "explicit"},
+      {"value": 1, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q1'26", "basis": "non-GAAP", "comparison": "yoy", "description": null, "source_text": "Operating margin | 25% | 24% | Up 1 ppt | 28% | Down 3 ppts", "extraction_type": "explicit"},
+      {"value": -3, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q1'26", "basis": "non-GAAP", "comparison": "qoq", "description": null, "source_text": "Operating margin | 25% | 24% | Up 1 ppt | 28% | Down 3 ppts", "extraction_type": "explicit"}
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {"value": "unclear", "source_text": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million.", "extraction_type": "inferred"},
+  "guidance_magnitude": null,
+  "novelty": {"value": "new", "source_text": "AMD (NASDAQ:AMD) today announced financial results for the first quarter of 2026."},
+  "extraction_confidence": "high",
+  "notes": "The filing gives second quarter 2026 guidance but does not say whether it was raised, maintained or lowered. Non-GAAP gross margin guidance for the second quarter of 2026 (approximately 56%) has no field in the schema. The year-over-year non-GAAP gross margin change is printed as 1 ppt in the tables and 170bps in the presentation; both are recorded. The Meta plan to deploy up to 6 gigawatts of AMD Instinct GPUs has no monetary value, so contract_order_value is null. GAAP diluted EPS of $0.84 includes $0.01 from discontinued operations; diluted EPS from continuing operations is $0.83."
+}

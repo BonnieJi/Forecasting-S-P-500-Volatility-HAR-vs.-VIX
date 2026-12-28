@@ -1,0 +1,720 @@
+section,model,metric,value,ci95_low,ci95_high,bootstrap_se
+direction,Regression (ridge),accuracy,0.5575539568345323,0.4461320754716982,0.6618586521545808,0.05469655148032524
+direction,Regression (ridge),balanced_accuracy,0.5709586466165414,0.4662570837810418,0.6704010295541737,0.051329857431346174
+direction,Regression (ridge),roc_auc,0.585578529657477,0.4558654211789356,0.7014178845212704,0.06189534756337272
+direction,Bayes,accuracy,0.5575539568345323,0.4461320754716982,0.6618586521545808,0.05469655148032524
+direction,Bayes,balanced_accuracy,0.5709586466165414,0.4662570837810418,0.6704010295541737,0.051329857431346174
+direction,Bayes,roc_auc,0.5851608187134503,0.4551006040961624,0.7010175293978759,0.061933795063121334
+direction,ML (boosting),accuracy,0.5251798561151079,0.4227574319816147,0.6223420808687208,0.050747901501773114
+direction,ML (boosting),balanced_accuracy,0.5277777777777778,0.42661345893676506,0.626433623733226,0.050969057649742994
+direction,ML (boosting),roc_auc,0.5062134502923976,0.3917912733456152,0.6224768646493685,0.05863861936722053
+direction,Rule,accuracy,0.5467625899280576,0.44055735930735934,0.654890502757471,0.05489521277977073
+direction,Rule,balanced_accuracy,0.5346177944862156,0.4299131472138868,0.6417882321877623,0.05391834460212746
+direction,Rule,roc_auc,0.5342522974101922,0.4184120554252385,0.6531447245336223,0.05983278721260423
+direction,Method A (OLS),accuracy,0.5611510791366906,0.4601839036268103,0.6591677305970619,0.05035464670700186
+direction,Method A (OLS),balanced_accuracy,0.5661027568922306,0.465269115558691,0.6590214309413612,0.04932462034776367
+direction,Method A (OLS),roc_auc,0.5773287385129491,0.45155842177830896,0.6985876305500021,0.06276301784359693
+direction,Always positive,accuracy,0.45323741007194246,0.3486546499477534,0.560440370838601,0.05387984254556106
+direction,Always positive,balanced_accuracy,0.5,0.5,0.5,0.0
+direction,Always positive,roc_auc,0.5,0.5,0.5,0.0
+direction,Historical base rate,accuracy,0.5,0.39998475609756107,0.6090534979423868,0.052935740716491285
+direction,Historical base rate,balanced_accuracy,0.47284878863826235,0.3905454789205558,0.5605528285568,0.042381321936587724
+direction,Historical base rate,roc_auc,0.44392230576441105,0.3307363720334489,0.5839975136728123,0.06399899108633446
+direction,Price/volume ridge,accuracy,0.5899280575539568,0.4865722847517823,0.6802791950113378,0.04919925036339547
+direction,Price/volume ridge,balanced_accuracy,0.5978487886382624,0.49552702404464793,0.6841443456315407,0.04771618404830635
+direction,Price/volume ridge,roc_auc,0.618577694235589,0.4988803905723628,0.7241312564794847,0.05784567051292454
+direction,Reaction continues,accuracy,0.5431654676258992,0.43425543110576564,0.65175635494403,0.05584460479011125
+direction,Reaction continues,balanced_accuracy,0.5354010025062657,0.42931833886187937,0.6446197470265408,0.05533428210393864
+direction,Reaction continues,roc_auc,0.5177527151211362,0.3954380210757406,0.6404235815591826,0.06329295105876884
+direction,"Regression, SPY-adjusted target",accuracy,0.579136690647482,0.47058339783281733,0.6790648821898823,0.05286318491111698
+direction,"Regression, SPY-adjusted target",balanced_accuracy,0.5832289055973267,0.4730967300511265,0.6803080141850094,0.052202192843871065
+direction,"Regression, SPY-adjusted target",roc_auc,0.5998329156223893,0.47142849646025464,0.7148505247686029,0.06201625600144938
+direction,"Bayes, SPY-adjusted target",accuracy,0.579136690647482,0.47058339783281733,0.6790648821898823,0.05286318491111698
+direction,"Bayes, SPY-adjusted target",balanced_accuracy,0.5832289055973267,0.4730967300511265,0.6803080141850094,0.052202192843871065
+direction,"Bayes, SPY-adjusted target",roc_auc,0.5999895572263994,0.4710283944567358,0.7154555240012752,0.06195729984701845
+direction,"ML, SPY-adjusted target",accuracy,0.5071942446043165,0.41128584229390686,0.5993594720496894,0.047590153609914185
+direction,"ML, SPY-adjusted target",balanced_accuracy,0.49775480367585634,0.40307794870440167,0.5875050453458243,0.046916993290890996
+direction,"ML, SPY-adjusted target",roc_auc,0.48235171261487053,0.3725482018846123,0.5878460715672184,0.054063905481639814
+direction,Ridge plus event facts,accuracy,0.5323741007194245,0.4260749210170002,0.6394661723210185,0.05456159744297967
+direction,Ridge plus event facts,balanced_accuracy,0.5336779448621554,0.4296197650600374,0.6388155580777586,0.05404888866657652
+direction,Ridge plus event facts,roc_auc,0.5581140350877193,0.4318056133236284,0.6829331603330988,0.06365198087612868
+direction,Regression (ridge),accuracy_minus_always,0.10431654676258989,-0.0203314764629127,0.2330633920606601,0.06542114546036824
+direction,Regression (ridge),accuracy_minus_base_rate,0.05755395683453235,-0.11675701561153146,0.21072811871227368,0.08499125824136201
+direction,Regression (ridge),accuracy_minus_price_volume,-0.03237410071942448,-0.10441767068273089,0.04070253739085327,0.03681398474093187
+direction,Regression (ridge),auc_minus_price_volume,-0.03299916457811192,-0.0968314655172414,0.0315613308275371,0.0321945415112188
+direction,Bayes,accuracy_minus_always,0.10431654676258989,-0.0203314764629127,0.2330633920606601,0.06542114546036824
+direction,Bayes,accuracy_minus_base_rate,0.05755395683453235,-0.11675701561153146,0.21072811871227368,0.08499125824136201
+direction,Bayes,accuracy_minus_price_volume,-0.03237410071942448,-0.10441767068273089,0.04070253739085327,0.03681398474093187
+direction,Bayes,auc_minus_price_volume,-0.03341687552213868,-0.09708132064066881,0.03049160302209087,0.0322510733406485
+direction,ML (boosting),accuracy_minus_always,0.07194244604316541,-0.07337368807439221,0.2086023700109637,0.07295358500247638
+direction,ML (boosting),accuracy_minus_base_rate,0.025179856115107868,-0.13291373074764604,0.1726692231120764,0.07713248726892324
+direction,ML (boosting),accuracy_minus_price_volume,-0.06474820143884896,-0.18928658113730928,0.06506904591104747,0.06539779358021953
+direction,ML (boosting),auc_minus_price_volume,-0.11236424394319133,-0.24338371260680525,0.03299889432916152,0.07033524755550222
+direction,Rule,accuracy_minus_always,0.09352517985611514,-0.07478398871451232,0.2610176298413995,0.08538388295100847
+direction,Rule,accuracy_minus_base_rate,0.046762589928057596,-0.07327593351170873,0.163044644523232,0.05959057699534996
+direction,Rule,accuracy_minus_price_volume,-0.043165467625899234,-0.1890447982228804,0.11540178571428582,0.07540776281676703
+direction,Rule,auc_minus_price_volume,-0.08432539682539675,-0.23331283103535566,0.08696611322231676,0.08018374843413241
+direction,Method A (OLS),accuracy_minus_always,0.10791366906474814,-0.02711897253974501,0.23772820417287638,0.0668791369139053
+direction,Method A (OLS),accuracy_minus_base_rate,0.0611510791366906,-0.09386773063587946,0.2028018995929444,0.07556655892089677
+direction,Method A (OLS),accuracy_minus_price_volume,-0.02877697841726623,-0.11363636363636365,0.054553126198695866,0.04289942577016859
+direction,Method A (OLS),auc_minus_price_volume,-0.04124895572263987,-0.11730945752376681,0.03220353452017783,0.03779316927982839
+ranking,Regression (ridge),spearman_all_events_not_cross_sectional,0.15583899481090566,,,
+ranking,Regression (ridge),rank_corr_same_week,0.025624407277062587,-0.2033671980598736,0.3016602221552179,0.12953622682575922
+ranking,Regression (ridge),rank_corr_same_day,-0.025266985110658086,-0.37777042117907084,0.32035088250934707,0.17641940193398511
+ranking,Regression (ridge),net_spread_same_week,0.03446847570637597,-0.017846936095951872,0.09420544170311995,0.028853583727102873
+ranking,Regression (ridge),net_spread_same_day,-0.0002117271212024414,-0.04449684256257257,0.045915565400430985,0.022620538596464745
+ranking,Bayes,spearman_all_events_not_cross_sectional,0.15501515173095018,,,
+ranking,Bayes,rank_corr_same_week,0.029027847787364117,-0.19928543962740058,0.30518230296271665,0.12889458628443562
+ranking,Bayes,rank_corr_same_day,-0.025266985110658086,-0.37777042117907084,0.32035088250934707,0.17641940193398511
+ranking,Bayes,net_spread_same_week,0.03446847570637597,-0.017846936095951872,0.09420544170311995,0.028853583727102873
+ranking,Bayes,net_spread_same_day,-0.0002117271212024414,-0.04449684256257257,0.045915565400430985,0.022620538596464745
+ranking,ML (boosting),spearman_all_events_not_cross_sectional,0.03573237346280036,,,
+ranking,ML (boosting),rank_corr_same_week,0.017914651166261092,-0.21647591361872384,0.2733551679199526,0.12378610971793617
+ranking,ML (boosting),rank_corr_same_day,-0.01174484404452131,-0.347316846704175,0.3382219101036503,0.17481897828388593
+ranking,ML (boosting),net_spread_same_week,0.034466027976438045,-0.025638677514255366,0.09717664079488464,0.03140736794968211
+ranking,ML (boosting),net_spread_same_day,0.004833872889912935,-0.036256114940904915,0.049916706795114,0.021929958151895603
+ranking,Rule,spearman_all_events_not_cross_sectional,0.03204999305229399,,,
+ranking,Rule,rank_corr_same_week,0.02473264433790573,-0.25463047011012085,0.2977831793943191,0.14153811302980732
+ranking,Rule,rank_corr_same_day,-0.006386060565389613,-0.3274115601044833,0.3396320788419239,0.1705084462509147
+ranking,Rule,net_spread_same_week,0.01865970286377331,-0.02572250480403616,0.07397574047384771,0.024741909718623046
+ranking,Rule,net_spread_same_day,-0.0014672565881424517,-0.04418188603744468,0.0398745953520615,0.020754411459985325
+ranking,Method A (OLS),spearman_all_events_not_cross_sectional,0.12680564759791094,,,
+ranking,Method A (OLS),rank_corr_same_week,0.03812167570135196,-0.21960774300111605,0.317035067118951,0.1370186656681005
+ranking,Method A (OLS),rank_corr_same_day,-0.08330313968391828,-0.4106979834000704,0.264685809652589,0.17131554981900618
+ranking,Method A (OLS),net_spread_same_week,0.03219804409487673,-0.021435676679333632,0.09528167096024277,0.029656788792586045
+ranking,Method A (OLS),net_spread_same_day,-0.003936533061229088,-0.04933644036564109,0.03846177240731719,0.02227106783515775
+ranking,Price/volume ridge,spearman_all_events_not_cross_sectional,0.1829828090479753,,,
+ranking,Price/volume ridge,rank_corr_same_week,0.08578739235316211,-0.14540852903447815,0.33734108930738826,0.12250852796495043
+ranking,Price/volume ridge,rank_corr_same_day,-0.050238727850250714,-0.39286235473922815,0.30890314881251973,0.17799058295517067
+ranking,Price/volume ridge,net_spread_same_week,0.03810014819478073,-0.015815199662146402,0.09042638151835398,0.027338001830726245
+ranking,Price/volume ridge,net_spread_same_day,0.0007767539875764562,-0.04967260317770345,0.04732576598022017,0.02402248104511098
+ranking,Reaction continues,spearman_all_events_not_cross_sectional,-0.011566477573734654,,,
+ranking,Reaction continues,rank_corr_same_week,0.0961285347879985,-0.19272768037691224,0.3660491358546509,0.140502048038606
+ranking,Reaction continues,rank_corr_same_day,0.08443479696304118,-0.239054499173758,0.421052298626091,0.16890613298711937
+ranking,Reaction continues,net_spread_same_week,0.016169434847126116,-0.04143241062826706,0.07056197427633477,0.027460176237765
+ranking,Reaction continues,net_spread_same_day,0.002694648557176926,-0.04392175965728463,0.04078161826797294,0.020783518983094853
+ranking,"Regression, SPY-adjusted target",spearman_all_events_not_cross_sectional,0.1642935796931338,,,
+ranking,"Regression, SPY-adjusted target",rank_corr_same_week,0.05845137815117227,-0.1880476063562203,0.32707116416112253,0.1328613731423224
+ranking,"Regression, SPY-adjusted target",rank_corr_same_day,-0.08998015946032054,-0.41273787303125214,0.25833239796543295,0.1694681183809299
+ranking,"Regression, SPY-adjusted target",net_spread_same_week,0.030679313219918056,-0.021617954754780577,0.0911851142829954,0.028698453706997886
+ranking,"Regression, SPY-adjusted target",net_spread_same_day,-0.0038711982094790437,-0.0492963001935037,0.0385008705509075,0.02226602997072181
+ranking,"Bayes, SPY-adjusted target",spearman_all_events_not_cross_sectional,0.16443209703810258,,,
+ranking,"Bayes, SPY-adjusted target",rank_corr_same_week,0.06117413055941351,-0.18707196134846504,0.3293587107825372,0.13249244659399903
+ranking,"Bayes, SPY-adjusted target",rank_corr_same_day,-0.08998015946032054,-0.41273787303125214,0.25833239796543295,0.1694681183809299
+ranking,"Bayes, SPY-adjusted target",net_spread_same_week,0.030679313219918056,-0.021617954754780577,0.0911851142829954,0.028698453706997886
+ranking,"Bayes, SPY-adjusted target",net_spread_same_day,-0.0038711982094790437,-0.0492963001935037,0.0385008705509075,0.02226602997072181
+ranking,"ML, SPY-adjusted target",spearman_all_events_not_cross_sectional,0.0007579378560808018,,,
+ranking,"ML, SPY-adjusted target",rank_corr_same_week,-0.0014711241640631544,-0.2523054061187997,0.2444989942704714,0.12848604322372056
+ranking,"ML, SPY-adjusted target",rank_corr_same_day,-0.09842699288613337,-0.4332561389646421,0.2605105986900754,0.1778328532451939
+ranking,"ML, SPY-adjusted target",net_spread_same_week,0.023915205626818887,-0.03020513294822791,0.08871792634083155,0.03050782911400704
+ranking,"ML, SPY-adjusted target",net_spread_same_day,-0.0020936904890041224,-0.04717115906316646,0.04432011441976099,0.02258089283305635
+ranking,Ridge plus event facts,spearman_all_events_not_cross_sectional,0.11694913313555513,,,
+ranking,Ridge plus event facts,rank_corr_same_week,0.049263265782197994,-0.2084026496891084,0.2930813745956215,0.1265397042423811
+ranking,Ridge plus event facts,rank_corr_same_day,0.004580462483295374,-0.3258161232975734,0.33860025687661544,0.17189741672218803
+ranking,Ridge plus event facts,net_spread_same_week,0.01857907710398433,-0.03272957741540442,0.0811474410194886,0.028680273130470394
+ranking,Ridge plus event facts,net_spread_same_day,0.006483777022412415,-0.0385390082030679,0.05176205787580618,0.022818414410840218
+history,Regression (ridge),auc_other_companies_only,0.5882936507936508,0.45658584334412294,0.7021503041006696,0.06223476329832568
+history,Regression (ridge),auc_own_history_gain,-0.0027151211361737815,-0.038639171038434346,0.030536549824871063,0.016564451891785775
+history,Regression (ridge),rank_corr_other_companies_only,0.023303358855373327,-0.22439693979064465,0.29183191215135973,0.13098869702103974
+history,Regression (ridge),rank_corr_own_history_gain,0.002321048421689259,-0.11265282554925486,0.1334192611692831,0.05989210150864942
+history,Bayes,auc_other_companies_only,0.5879281537176274,0.4564582048648124,0.7013191324377062,0.062263358748482385
+history,Bayes,auc_own_history_gain,-0.0027673350041771405,-0.03873467176548224,0.030535474463758195,0.0165713922467708
+history,Bayes,rank_corr_other_companies_only,0.02054657204202906,-0.22573989375729667,0.29266315632678536,0.13140839007621546
+history,Bayes,rank_corr_own_history_gain,0.008481275745335057,-0.10859076417504561,0.1410920235252548,0.06069736110157714
+history,ML (boosting),auc_other_companies_only,0.4923245614035088,0.3799114456500571,0.606682052114739,0.057202930078539285
+history,ML (boosting),auc_own_history_gain,0.01388888888888884,-0.029764524059192995,0.062231691919191964,0.02399150227340424
+history,ML (boosting),rank_corr_other_companies_only,-0.013381878498661794,-0.25473892185060154,0.23609739174210362,0.12249703762632341
+history,ML (boosting),rank_corr_own_history_gain,0.031296529664922884,-0.09271371134864563,0.17556154949261843,0.06843558257219837
+history,Method A (OLS),auc_other_companies_only,0.5819235588972431,0.4552347706631989,0.7029929150863885,0.06287484474027827
+history,Method A (OLS),auc_own_history_gain,-0.0045948203842940405,-0.04539772500424193,0.02635019968763437,0.017444193675957897
+history,Method A (OLS),rank_corr_other_companies_only,0.050174480708755874,-0.2024899700552556,0.30844248684910197,0.13121241976275821
+history,Method A (OLS),rank_corr_own_history_gain,-0.01205280500740391,-0.1348987011283208,0.1117765964407733,0.0595214146143121
+history,Price/volume ridge,auc_other_companies_only,0.6201963241436925,0.49551411951684543,0.7265159920033795,0.059345267957602484
+history,Price/volume ridge,auc_own_history_gain,-0.0016186299081035749,-0.04175714095642246,0.038800360707627705,0.018994418195310985
+history,Price/volume ridge,rank_corr_other_companies_only,0.05701785772300234,-0.17541671134044723,0.29469560015890545,0.12323987652340719
+history,Price/volume ridge,rank_corr_own_history_gain,0.028769534630159778,-0.09033933641474293,0.15307792298591488,0.05960953751330374
+history,Ridge plus event facts,auc_other_companies_only,0.5490810359231412,0.41999466338259445,0.6712956730528281,0.06488571001566934
+history,Ridge plus event facts,auc_own_history_gain,0.009032999164578115,-0.025527896797375257,0.05055756956063705,0.018723075621430708
+history,Ridge plus event facts,rank_corr_other_companies_only,0.07071969083502395,-0.19394286379121622,0.31257552634392327,0.1272672553939973
+history,Ridge plus event facts,rank_corr_own_history_gain,-0.02145642505282596,-0.15735714146509036,0.09837623851041163,0.06143211661233511
+exposure,Always positive,net_per_event_raw,0.007185417876268273,-0.008547302699998123,0.024263019577668698,0.008207494058279616
+exposure,Always positive,net_per_event_SPY-adjusted,0.00022502047738009212,-0.012694368397645931,0.015402611148040014,0.00709780189738938
+exposure,Always positive,net_per_event_sector-adjusted,-0.002803913978567575,-0.014419150977679263,0.009840793509279364,0.00620689992301212
+exposure,Regression (ridge),net_per_event_raw,0.01160518997965863,-0.004034380535269783,0.0284265755923722,0.008237393289087977
+exposure,Regression (ridge),net_per_event_SPY-adjusted,0.00722042615451972,-0.0072214056203699015,0.023068783275053625,0.0075917854031939385
+exposure,Regression (ridge),net_per_event_sector-adjusted,-0.0012726500909957478,-0.013465107180415973,0.011910790758599656,0.00627010436251196
+exposure,Bayes,net_per_event_raw,0.01160518997965863,-0.004034380535269783,0.0284265755923722,0.008237393289087977
+exposure,Bayes,net_per_event_SPY-adjusted,0.00722042615451972,-0.0072214056203699015,0.023068783275053625,0.0075917854031939385
+exposure,Bayes,net_per_event_sector-adjusted,-0.0012726500909957478,-0.013465107180415973,0.011910790758599656,0.00627010436251196
+exposure,ML (boosting),net_per_event_raw,0.01082911776089261,-0.003600457000940712,0.02909275044198831,0.008249960506608537
+exposure,ML (boosting),net_per_event_SPY-adjusted,0.006401422583821034,-0.006645340516902383,0.022849044351946863,0.007544577385958604
+exposure,ML (boosting),net_per_event_sector-adjusted,0.0014951098975161973,-0.011173490161041454,0.017156165959637898,0.007200739796033746
+exposure,Rule,net_per_event_raw,-0.0009356748627304173,-0.016750083089159488,0.01593018481359815,0.008172716454180882
+exposure,Rule,net_per_event_SPY-adjusted,0.0016547326127168522,-0.01245615964063278,0.01686076507882978,0.0072780301506415864
+exposure,Rule,net_per_event_sector-adjusted,0.003159518048665317,-0.008750341545606263,0.017750772869293975,0.00671892632774612
+exposure,Method A (OLS),net_per_event_raw,0.011895063587287041,-0.0031154236848343186,0.02900652272427945,0.008044913325543726
+exposure,Method A (OLS),net_per_event_SPY-adjusted,0.006683689537287204,-0.0073822418768982045,0.021330568384964787,0.0072116531522109515
+exposure,Method A (OLS),net_per_event_sector-adjusted,-0.0007470396817707329,-0.011855743895263459,0.012481374906461042,0.005941272646095347
+exposure,Price/volume ridge,net_per_event_raw,0.01104437971131186,-0.0033983795330538597,0.024726163215050966,0.007133923335022337
+exposure,Price/volume ridge,net_per_event_SPY-adjusted,0.007072890840211974,-0.006651358563037124,0.020748067471059645,0.0068254655586962535
+exposure,Price/volume ridge,net_per_event_sector-adjusted,-0.0021216540811488695,-0.014356978864432412,0.010798955047743588,0.006144182284172341
+exposure,Reaction continues,net_per_event_raw,-0.0021231970221574667,-0.017702185049709048,0.013535327082351717,0.007920008623165012
+exposure,Reaction continues,net_per_event_SPY-adjusted,-0.0006609138857946467,-0.014885088748858072,0.013529168035357256,0.0072316520016198526
+exposure,Reaction continues,net_per_event_sector-adjusted,0.000137839219570367,-0.01246241702316648,0.01409383346740354,0.00671767013995946
+exposure,Rule,net_per_signal_raw,0.001528297559837717,-0.015363905435663048,0.020490402178284954,0.009128555697045947
+exposure,Rule,net_per_signal_SPY-adjusted,0.0020650643228624405,-0.013714678334575587,0.019918244079157436,0.008468022628277654
+exposure,Rule,net_per_signal_sector-adjusted,0.0017685915710356592,-0.012394439691996512,0.018310512717869282,0.007752934638943601
+exposure,Regression (ridge),net_per_signal_raw,0.013040866361945049,-0.003324318871228201,0.030629100214864664,0.008564814154745897
+exposure,Regression (ridge),net_per_signal_SPY-adjusted,0.008440028374410649,-0.006304252440972027,0.02506065722684026,0.007846569439536889
+exposure,Regression (ridge),net_per_signal_sector-adjusted,-0.0002768663019475636,-0.012393051475504093,0.013451669858610068,0.006360892180575968
+exposure,Bayes,net_per_signal_raw,0.022151162449114786,-0.004143009120742225,0.05138072937782605,0.01410149062027685
+exposure,Bayes,net_per_signal_SPY-adjusted,0.013712454434940912,-0.010804255262042942,0.04171903797556586,0.013251501717343397
+exposure,Bayes,net_per_signal_sector-adjusted,0.00013060509974875282,-0.020411372756827,0.024051090481302013,0.011107391884208917
+exposure,ML (boosting),net_per_signal_raw,0.009672351931611478,-0.004189246588031694,0.02590418305572512,0.007881369183935113
+exposure,ML (boosting),net_per_signal_SPY-adjusted,0.005574658198582225,-0.007096908803606416,0.021009870798372753,0.007209409722302189
+exposure,ML (boosting),net_per_signal_sector-adjusted,0.00146739284960255,-0.011430932884343162,0.0164120041278845,0.007000451784965843
+exposure,Regression (ridge),net_spread_same_week_raw,0.03479323040259316,-0.01850423854204001,0.09504197556823007,0.02901336054495484
+exposure,Regression (ridge),net_spread_same_week_SPY-adjusted,0.03446847570637597,-0.017846936095951872,0.09420544170311995,0.028853583727102873
+exposure,Regression (ridge),net_spread_same_week_sector-adjusted,0.02145557802850939,-0.027287881344640982,0.08164936167310172,0.027692467223103534
+exposure,Bayes,net_spread_same_week_raw,0.03479323040259316,-0.01850423854204001,0.09504197556823007,0.02901336054495484
+exposure,Bayes,net_spread_same_week_SPY-adjusted,0.03446847570637597,-0.017846936095951872,0.09420544170311995,0.028853583727102873
+exposure,Bayes,net_spread_same_week_sector-adjusted,0.02145557802850939,-0.027287881344640982,0.08164936167310172,0.027692467223103534
+exposure,ML (boosting),net_spread_same_week_raw,0.03561343383386293,-0.02369819365812718,0.1007885925854233,0.031545238795490774
+exposure,ML (boosting),net_spread_same_week_SPY-adjusted,0.034466027976438045,-0.025638677514255366,0.09717664079488464,0.03140736794968211
+exposure,ML (boosting),net_spread_same_week_sector-adjusted,0.0323779996047675,-0.021002599544800882,0.09198493802029463,0.02873027083548191
+exposure,Rule,net_spread_same_week_raw,0.017841222110294888,-0.026810799338111903,0.07535007563677619,0.025109254295206773
+exposure,Rule,net_spread_same_week_SPY-adjusted,0.01865970286377331,-0.02572250480403616,0.07397574047384771,0.024741909718623046
+exposure,Rule,net_spread_same_week_sector-adjusted,0.02130762037031183,-0.022454331319522243,0.07296687770912506,0.02388127302843683
+exposure,Method A (OLS),net_spread_same_week_raw,0.03138418675497384,-0.021033336112977252,0.09549999554715065,0.02949743684720748
+exposure,Method A (OLS),net_spread_same_week_SPY-adjusted,0.03219804409487673,-0.021435676679333632,0.09528167096024277,0.029656788792586045
+exposure,Method A (OLS),net_spread_same_week_sector-adjusted,0.01740355101591228,-0.03223448569296867,0.07936379225010609,0.02885608065620161
+exposure,Price/volume ridge,net_spread_same_week_raw,0.03659655608685456,-0.016369254324243396,0.08856063698982994,0.02685043565867303
+exposure,Price/volume ridge,net_spread_same_week_SPY-adjusted,0.03810014819478073,-0.015815199662146402,0.09042638151835398,0.027338001830726245
+exposure,Price/volume ridge,net_spread_same_week_sector-adjusted,0.022858233040121245,-0.029573337279679836,0.07512579257818859,0.027041359758781698
+concentration,Regression (ridge),auc_without_two_best_quarters,0.5426548997977569,0.39606309307220317,0.6736366872480408,0.0710226535783705
+concentration,Regression (ridge),auc_without_AMAT,0.5892173720117588,,,
+concentration,Regression (ridge),auc_without_AMD,0.5865,,,
+concentration,Regression (ridge),auc_without_AMZN,0.5834071776694727,,,
+concentration,Regression (ridge),auc_without_ANET,0.5877706584180291,,,
+concentration,Regression (ridge),auc_without_AVGO,0.5846549028367211,,,
+concentration,Regression (ridge),auc_without_BA,0.587431693989071,,,
+concentration,Regression (ridge),auc_without_CDNS,0.5811625463193407,,,
+concentration,Regression (ridge),auc_without_CW,0.5863823338384931,,,
+concentration,Regression (ridge),auc_without_GD,0.5875497127706584,,,
+concentration,Regression (ridge),auc_without_GE,0.5838371512563093,,,
+concentration,Regression (ridge),auc_without_GOOGL,0.5921570802595818,,,
+concentration,Regression (ridge),auc_without_HEI,0.5792642509942554,,,
+concentration,Regression (ridge),auc_without_HII,0.5855671245015507,,,
+concentration,Regression (ridge),auc_without_HWM,0.580009983914804,,,
+concentration,Regression (ridge),auc_without_INTC,0.5887736424649176,,,
+concentration,Regression (ridge),auc_without_KLAC,0.5769827204253434,,,
+concentration,Regression (ridge),auc_without_LHX,0.5875228140036503,,,
+concentration,Regression (ridge),auc_without_LMT,0.5842597201482219,,,
+concentration,Regression (ridge),auc_without_LRCX,0.5913269827204254,,,
+concentration,Regression (ridge),auc_without_META,0.5836513467175488,,,
+concentration,Regression (ridge),auc_without_MPWR,0.58285461776403,,,
+concentration,Regression (ridge),auc_without_MRVL,0.5753914988814318,,,
+concentration,Regression (ridge),auc_without_MSFT,0.5787118868758285,,,
+concentration,Regression (ridge),auc_without_MU,0.599944382647386,,,
+concentration,Regression (ridge),auc_without_NOC,0.5759858218874613,,,
+concentration,Regression (ridge),auc_without_NVDA,0.5853954927087937,,,
+concentration,Regression (ridge),auc_without_ON,0.5904444444444444,,,
+concentration,Regression (ridge),auc_without_ORCL,0.5921155347384855,,,
+concentration,Regression (ridge),auc_without_QCOM,0.5848333333333333,,,
+concentration,Regression (ridge),auc_without_RTX,0.5755981391227293,,,
+concentration,Regression (ridge),auc_without_SMCI,0.5911246612466124,,,
+concentration,Regression (ridge),auc_without_SNPS,0.5990819091864388,,,
+concentration,Regression (ridge),auc_without_TDG,0.5860897650072391,,,
+concentration,Regression (ridge),auc_without_TXT,0.5856423870361153,,,
+concentration,Regression (ridge),rank_without_two_best_quarters,-0.10605609561885683,-0.3527497567346153,0.18472377276569638,0.13681798824282074
+concentration,Regression (ridge),rank_without_AMAT,0.010285644776942174,,,
+concentration,Regression (ridge),rank_without_AMD,0.002935369894239011,,,
+concentration,Regression (ridge),rank_without_AMZN,0.02533935240654631,,,
+concentration,Regression (ridge),rank_without_ANET,0.039967454900969916,,,
+concentration,Regression (ridge),rank_without_AVGO,0.031151812844127283,,,
+concentration,Regression (ridge),rank_without_BA,0.02374974820928145,,,
+concentration,Regression (ridge),rank_without_CDNS,0.03196788013660491,,,
+concentration,Regression (ridge),rank_without_CW,0.027365833892682438,,,
+concentration,Regression (ridge),rank_without_GD,0.02053748580603923,,,
+concentration,Regression (ridge),rank_without_GE,0.029059961512108323,,,
+concentration,Regression (ridge),rank_without_GOOGL,0.033939694944035516,,,
+concentration,Regression (ridge),rank_without_HEI,0.045429318474495856,,,
+concentration,Regression (ridge),rank_without_HII,0.04445607987595844,,,
+concentration,Regression (ridge),rank_without_HWM,0.011200489554681833,,,
+concentration,Regression (ridge),rank_without_INTC,0.015051912939821603,,,
+concentration,Regression (ridge),rank_without_KLAC,0.01228055373165148,,,
+concentration,Regression (ridge),rank_without_LHX,0.03012516065599082,,,
+concentration,Regression (ridge),rank_without_LMT,0.052541107569355386,,,
+concentration,Regression (ridge),rank_without_LRCX,0.03013049458127431,,,
+concentration,Regression (ridge),rank_without_META,0.01641644990422275,,,
+concentration,Regression (ridge),rank_without_MPWR,0.0287323142504917,,,
+concentration,Regression (ridge),rank_without_MRVL,-0.022015090368410085,,,
+concentration,Regression (ridge),rank_without_MSFT,0.02078333033382571,,,
+concentration,Regression (ridge),rank_without_MU,0.025624407277062597,,,
+concentration,Regression (ridge),rank_without_NOC,0.02188197292806132,,,
+concentration,Regression (ridge),rank_without_NVDA,0.036530592974658535,,,
+concentration,Regression (ridge),rank_without_ON,0.04753595789811707,,,
+concentration,Regression (ridge),rank_without_ORCL,0.031151812844127283,,,
+concentration,Regression (ridge),rank_without_QCOM,0.0475353220163546,,,
+concentration,Regression (ridge),rank_without_RTX,0.004985778569900879,,,
+concentration,Regression (ridge),rank_without_SMCI,0.014297910549301825,,,
+concentration,Regression (ridge),rank_without_SNPS,0.04226693343855854,,,
+concentration,Regression (ridge),rank_without_TDG,-0.0020891679366077114,,,
+concentration,Regression (ridge),rank_without_TXT,0.031660675510720535,,,
+concentration,Regression (ridge),spread_without_two_best_quarters,0.007755133165984319,-0.04063296398641199,0.05138112720850621,0.022972256755745584
+concentration,Regression (ridge),spread_without_AMAT,0.029227625554202663,,,
+concentration,Regression (ridge),spread_without_AMD,0.031700371928342644,,,
+concentration,Regression (ridge),spread_without_AMZN,0.036114802304731804,,,
+concentration,Regression (ridge),spread_without_ANET,0.030919608699162666,,,
+concentration,Regression (ridge),spread_without_AVGO,0.035698285232500765,,,
+concentration,Regression (ridge),spread_without_BA,0.03375483481512406,,,
+concentration,Regression (ridge),spread_without_CDNS,0.03520721836507482,,,
+concentration,Regression (ridge),spread_without_CW,0.03502228192085998,,,
+concentration,Regression (ridge),spread_without_GD,0.03672907003792984,,,
+concentration,Regression (ridge),spread_without_GE,0.034554610784100014,,,
+concentration,Regression (ridge),spread_without_GOOGL,0.03644482866141598,,,
+concentration,Regression (ridge),spread_without_HEI,0.035095472237466015,,,
+concentration,Regression (ridge),spread_without_HII,0.036634845920819774,,,
+concentration,Regression (ridge),spread_without_HWM,0.0349530293022463,,,
+concentration,Regression (ridge),spread_without_INTC,0.034927353512693736,,,
+concentration,Regression (ridge),spread_without_KLAC,0.03427519389819714,,,
+concentration,Regression (ridge),spread_without_LHX,0.035731228333547076,,,
+concentration,Regression (ridge),spread_without_LMT,0.037448755043407965,,,
+concentration,Regression (ridge),spread_without_LRCX,0.036055658515521595,,,
+concentration,Regression (ridge),spread_without_META,0.035156164539163016,,,
+concentration,Regression (ridge),spread_without_MPWR,0.03624598990979075,,,
+concentration,Regression (ridge),spread_without_MRVL,0.011140510971414374,,,
+concentration,Regression (ridge),spread_without_MSFT,0.03536138100560572,,,
+concentration,Regression (ridge),spread_without_MU,0.03446847570637597,,,
+concentration,Regression (ridge),spread_without_NOC,0.03651386693236328,,,
+concentration,Regression (ridge),spread_without_NVDA,0.03239648649416042,,,
+concentration,Regression (ridge),spread_without_ON,0.043937168198598574,,,
+concentration,Regression (ridge),spread_without_ORCL,0.03459304403602891,,,
+concentration,Regression (ridge),spread_without_QCOM,0.03684706507058605,,,
+concentration,Regression (ridge),spread_without_RTX,0.037494750403958076,,,
+concentration,Regression (ridge),spread_without_SMCI,0.026888908256110126,,,
+concentration,Regression (ridge),spread_without_SNPS,0.035118307453316934,,,
+concentration,Regression (ridge),spread_without_TDG,0.029436992585558038,,,
+concentration,Regression (ridge),spread_without_TXT,0.035628102001754335,,,
+concentration,Bayes,auc_without_two_best_quarters,0.5425629711343997,0.3959529393506239,0.6731345028854916,0.07103731155899909
+concentration,Bayes,auc_without_AMAT,0.5887736424649176,,,
+concentration,Bayes,auc_without_AMD,0.5861111111111111,,,
+concentration,Bayes,auc_without_AMZN,0.5829641116526363,,,
+concentration,Bayes,auc_without_ANET,0.5873287671232876,,,
+concentration,Bayes,auc_without_AVGO,0.584208175117266,,,
+concentration,Bayes,auc_without_BA,0.586874093899855,,,
+concentration,Bayes,auc_without_CDNS,0.5807753995907307,,,
+concentration,Bayes,auc_without_CW,0.5860034639532367,,,
+concentration,Bayes,auc_without_GD,0.5871630578877596,,,
+concentration,Bayes,auc_without_GE,0.5833934217094681,,,
+concentration,Bayes,auc_without_GOOGL,0.5917688169060957,,,
+concentration,Bayes,auc_without_HEI,0.5789328325231993,,,
+concentration,Bayes,auc_without_HII,0.5850686752326096,,,
+concentration,Bayes,auc_without_HWM,0.5796217205613179,,,
+concentration,Bayes,auc_without_INTC,0.5883299129180765,,,
+concentration,Bayes,auc_without_KLAC,0.5765396544085069,,,
+concentration,Bayes,auc_without_LHX,0.5871356672750401,,,
+concentration,Bayes,auc_without_LMT,0.5838172667440961,,,
+concentration,Bayes,auc_without_LRCX,0.5909392999556934,,,
+concentration,Bayes,auc_without_META,0.5831535866379072,,,
+concentration,Bayes,auc_without_MPWR,0.5824127264692885,,,
+concentration,Bayes,auc_without_MRVL,0.5751118568232663,,,
+concentration,Bayes,auc_without_MSFT,0.578269995581087,,,
+concentration,Bayes,auc_without_MU,0.5995550611790879,,,
+concentration,Bayes,auc_without_NOC,0.5755427558706248,,,
+concentration,Bayes,auc_without_NVDA,0.5850088378258949,,,
+concentration,Bayes,auc_without_ON,0.59,,,
+concentration,Bayes,auc_without_ORCL,0.5917809746849559,,,
+concentration,Bayes,auc_without_QCOM,0.5843333333333334,,,
+concentration,Bayes,auc_without_RTX,0.5751550731058928,,,
+concentration,Bayes,auc_without_SMCI,0.5907294489611563,,,
+concentration,Bayes,auc_without_SNPS,0.5987500691333444,,,
+concentration,Bayes,auc_without_TDG,0.5856999665887069,,,
+concentration,Bayes,auc_without_TXT,0.5851999336319894,,,
+concentration,Bayes,rank_without_two_best_quarters,-0.10151407107845933,-0.34618643330081383,0.18842137402595494,0.13611148961580807
+concentration,Bayes,rank_without_AMAT,0.013722244189040781,,,
+concentration,Bayes,rank_without_AMD,0.0064726292789386766,,,
+concentration,Bayes,rank_without_AMZN,0.02887425312403934,,,
+concentration,Bayes,rank_without_ANET,0.04348875253397368,,,
+concentration,Bayes,rank_without_AVGO,0.03457359554274876,,,
+concentration,Bayes,rank_without_BA,0.0282235114278638,,,
+concentration,Bayes,rank_without_CDNS,0.03546867238976084,,,
+concentration,Bayes,rank_without_CW,0.030851903661493235,,,
+concentration,Bayes,rank_without_GD,0.024116476664893746,,,
+concentration,Bayes,rank_without_GE,0.03257146037487615,,,
+concentration,Bayes,rank_without_GOOGL,0.03747516371551756,,,
+concentration,Bayes,rank_without_HEI,0.0489430796255373,,,
+concentration,Bayes,rank_without_HII,0.04799112847685105,,,
+concentration,Bayes,rank_without_HWM,0.014737693488437781,,,
+concentration,Bayes,rank_without_INTC,0.018570369226791776,,,
+concentration,Bayes,rank_without_KLAC,0.015815058328659135,,,
+concentration,Bayes,rank_without_LHX,0.03012516065599082,,,
+concentration,Bayes,rank_without_LMT,0.057015735312512285,,,
+concentration,Bayes,rank_without_LRCX,0.033709587103140086,,,
+concentration,Bayes,rank_without_META,0.019950954501230415,,,
+concentration,Bayes,rank_without_MPWR,0.03226721496798473,,,
+concentration,Bayes,rank_without_MRVL,-0.018522864554547575,,,
+concentration,Bayes,rank_without_MSFT,0.024317834930833376,,,
+concentration,Bayes,rank_without_MU,0.02902784778736412,,,
+concentration,Bayes,rank_without_NOC,0.02546167512258684,,,
+concentration,Bayes,rank_without_NVDA,0.04002501538470712,,,
+concentration,Bayes,rank_without_ON,0.05107420289342903,,,
+concentration,Bayes,rank_without_ORCL,0.03457359554274876,,,
+concentration,Bayes,rank_without_QCOM,0.051071629039448875,,,
+concentration,Bayes,rank_without_RTX,0.004985778569900879,,,
+concentration,Bayes,rank_without_SMCI,0.017870891304749163,,,
+concentration,Bayes,rank_without_SNPS,0.04578069458959999,,,
+concentration,Bayes,rank_without_TDG,0.0014311535035561446,,,
+concentration,Bayes,rank_without_TXT,0.03611297461887298,,,
+concentration,Bayes,spread_without_two_best_quarters,0.007755133165984319,-0.04063296398641199,0.05138112720850621,0.022972256755745584
+concentration,Bayes,spread_without_AMAT,0.029227625554202663,,,
+concentration,Bayes,spread_without_AMD,0.031700371928342644,,,
+concentration,Bayes,spread_without_AMZN,0.036114802304731804,,,
+concentration,Bayes,spread_without_ANET,0.030919608699162666,,,
+concentration,Bayes,spread_without_AVGO,0.035698285232500765,,,
+concentration,Bayes,spread_without_BA,0.03432750670997184,,,
+concentration,Bayes,spread_without_CDNS,0.03520721836507482,,,
+concentration,Bayes,spread_without_CW,0.03502228192085998,,,
+concentration,Bayes,spread_without_GD,0.03672907003792984,,,
+concentration,Bayes,spread_without_GE,0.03512728267894779,,,
+concentration,Bayes,spread_without_GOOGL,0.03644482866141598,,,
+concentration,Bayes,spread_without_HEI,0.035095472237466015,,,
+concentration,Bayes,spread_without_HII,0.036634845920819774,,,
+concentration,Bayes,spread_without_HWM,0.0349530293022463,,,
+concentration,Bayes,spread_without_INTC,0.034927353512693736,,,
+concentration,Bayes,spread_without_KLAC,0.03427519389819714,,,
+concentration,Bayes,spread_without_LHX,0.035731228333547076,,,
+concentration,Bayes,spread_without_LMT,0.03802142693825574,,,
+concentration,Bayes,spread_without_LRCX,0.03662833041036937,,,
+concentration,Bayes,spread_without_META,0.035156164539163016,,,
+concentration,Bayes,spread_without_MPWR,0.03624598990979075,,,
+concentration,Bayes,spread_without_MRVL,0.011140510971414374,,,
+concentration,Bayes,spread_without_MSFT,0.03536138100560572,,,
+concentration,Bayes,spread_without_MU,0.03446847570637597,,,
+concentration,Bayes,spread_without_NOC,0.03708653882721106,,,
+concentration,Bayes,spread_without_NVDA,0.03239648649416042,,,
+concentration,Bayes,spread_without_ON,0.043937168198598574,,,
+concentration,Bayes,spread_without_ORCL,0.03459304403602891,,,
+concentration,Bayes,spread_without_QCOM,0.03684706507058605,,,
+concentration,Bayes,spread_without_RTX,0.037494750403958076,,,
+concentration,Bayes,spread_without_SMCI,0.026888908256110126,,,
+concentration,Bayes,spread_without_SNPS,0.035118307453316934,,,
+concentration,Bayes,spread_without_TDG,0.029436992585558038,,,
+concentration,Bayes,spread_without_TXT,0.03620077389660211,,,
+concentration,ML (boosting),auc_without_two_best_quarters,0.4777181952662722,0.34829213243700785,0.612900329155659,0.06768636692833524
+concentration,ML (boosting),auc_without_AMAT,0.5089577902268567,,,
+concentration,ML (boosting),auc_without_AMD,0.5038888888888889,,,
+concentration,ML (boosting),auc_without_AMZN,0.5090828533451485,,,
+concentration,ML (boosting),auc_without_ANET,0.5050265134776845,,,
+concentration,ML (boosting),auc_without_AVGO,0.503099173553719,,,
+concentration,ML (boosting),auc_without_BA,0.5013661202185792,,,
+concentration,ML (boosting),auc_without_CDNS,0.49776007964161273,,,
+concentration,ML (boosting),auc_without_CW,0.5009742368478025,,,
+concentration,ML (boosting),auc_without_GD,0.5092244807777286,,,
+concentration,ML (boosting),auc_without_GE,0.5070719396527816,,,
+concentration,ML (boosting),auc_without_GOOGL,0.5021909146375284,,,
+concentration,ML (boosting),auc_without_HEI,0.5053303137428192,,,
+concentration,ML (boosting),auc_without_HII,0.5072828976517502,,,
+concentration,ML (boosting),auc_without_HWM,0.5109268400909646,,,
+concentration,ML (boosting),auc_without_INTC,0.500194131676743,,,
+concentration,ML (boosting),auc_without_KLAC,0.5076982720425344,,,
+concentration,ML (boosting),auc_without_LHX,0.508544881367181,,,
+concentration,ML (boosting),auc_without_LMT,0.5047010674188375,,,
+concentration,ML (boosting),auc_without_LRCX,0.5139011962782455,,,
+concentration,ML (boosting),auc_without_META,0.5118632818981251,,,
+concentration,ML (boosting),auc_without_MPWR,0.5022646928855502,,,
+concentration,ML (boosting),auc_without_MRVL,0.4900447427293065,,,
+concentration,ML (boosting),auc_without_MSFT,0.515687140963323,,,
+concentration,ML (boosting),auc_without_MU,0.5066740823136818,,,
+concentration,ML (boosting),auc_without_NOC,0.5020491803278688,,,
+concentration,ML (boosting),auc_without_NVDA,0.509970172337605,,,
+concentration,ML (boosting),auc_without_ON,0.5050555555555556,,,
+concentration,ML (boosting),auc_without_ORCL,0.5169510427121669,,,
+concentration,ML (boosting),auc_without_QCOM,0.5110555555555556,,,
+concentration,ML (boosting),auc_without_RTX,0.5075321222862207,,,
+concentration,ML (boosting),auc_without_SMCI,0.5021454381210478,,,
+concentration,ML (boosting),auc_without_SNPS,0.5055306675515735,,,
+concentration,ML (boosting),auc_without_TDG,0.5086869361844303,,,
+concentration,ML (boosting),auc_without_TXT,0.5077705879099608,,,
+concentration,ML (boosting),rank_without_two_best_quarters,-0.09182172114006305,-0.34682674145448283,0.1889265686524803,0.13643782960885625
+concentration,ML (boosting),rank_without_AMAT,0.01444422211585238,,,
+concentration,ML (boosting),rank_without_AMD,-0.0032240238808433908,,,
+concentration,ML (boosting),rank_without_AMZN,0.016349405010155537,,,
+concentration,ML (boosting),rank_without_ANET,0.01511374454722754,,,
+concentration,ML (boosting),rank_without_AVGO,0.0172361941044445,,,
+concentration,ML (boosting),rank_without_BA,0.022169846726260236,,,
+concentration,ML (boosting),rank_without_CDNS,0.007665238433699895,,,
+concentration,ML (boosting),rank_without_CW,0.01889886164612017,,,
+concentration,ML (boosting),rank_without_GD,0.018052314293258213,,,
+concentration,ML (boosting),rank_without_GE,0.03769400783498909,,,
+concentration,ML (boosting),rank_without_GOOGL,0.01101854317795434,,,
+concentration,ML (boosting),rank_without_HEI,0.018065279789875606,,,
+concentration,ML (boosting),rank_without_HII,0.04283722668623207,,,
+concentration,ML (boosting),rank_without_HWM,0.02158162914021707,,,
+concentration,ML (boosting),rank_without_INTC,0.013615165663485933,,,
+concentration,ML (boosting),rank_without_KLAC,-0.0004962885890191177,,,
+concentration,ML (boosting),rank_without_LHX,0.03241998612303306,,,
+concentration,ML (boosting),rank_without_LMT,0.0349993605024874,,,
+concentration,ML (boosting),rank_without_LRCX,0.030042074671858175,,,
+concentration,ML (boosting),rank_without_META,0.00164369970616678,,,
+concentration,ML (boosting),rank_without_MPWR,-0.003969374288743033,,,
+concentration,ML (boosting),rank_without_MRVL,-0.013436155413242765,,,
+concentration,ML (boosting),rank_without_MSFT,0.039773578723726784,,,
+concentration,ML (boosting),rank_without_MU,0.01791465116626108,,,
+concentration,ML (boosting),rank_without_NOC,0.021453564573302466,,,
+concentration,ML (boosting),rank_without_NVDA,0.05829396701527547,,,
+concentration,ML (boosting),rank_without_ON,-0.001783172145274815,,,
+concentration,ML (boosting),rank_without_ORCL,0.031199505941904862,,,
+concentration,ML (boosting),rank_without_QCOM,0.04051173203325979,,,
+concentration,ML (boosting),rank_without_RTX,0.01813939106210572,,,
+concentration,ML (boosting),rank_without_SMCI,-0.011200233787090804,,,
+concentration,ML (boosting),rank_without_SNPS,0.0037523984426809562,,,
+concentration,ML (boosting),rank_without_TDG,0.019208547276723175,,,
+concentration,ML (boosting),rank_without_TXT,0.014239707659326053,,,
+concentration,ML (boosting),spread_without_two_best_quarters,0.006341287454673695,-0.045798257163543146,0.04633423115046931,0.02296699238972754
+concentration,ML (boosting),spread_without_AMAT,0.028926453953563424,,,
+concentration,ML (boosting),spread_without_AMD,0.02342832900567224,,,
+concentration,ML (boosting),spread_without_AMZN,0.033886759154524174,,,
+concentration,ML (boosting),spread_without_ANET,0.031079518285664683,,,
+concentration,ML (boosting),spread_without_AVGO,0.034466027976438045,,,
+concentration,ML (boosting),spread_without_BA,0.034375319771081686,,,
+concentration,ML (boosting),spread_without_CDNS,0.03409089141922795,,,
+concentration,ML (boosting),spread_without_CW,0.03509811024023773,,,
+concentration,ML (boosting),spread_without_GD,0.034495618981769914,,,
+concentration,ML (boosting),spread_without_GE,0.035665910192910134,,,
+concentration,ML (boosting),spread_without_GOOGL,0.03457739413073207,,,
+concentration,ML (boosting),spread_without_HEI,0.031120116566872313,,,
+concentration,ML (boosting),spread_without_HII,0.03560326328823137,,,
+concentration,ML (boosting),spread_without_HWM,0.03512316458559021,,,
+concentration,ML (boosting),spread_without_INTC,0.03253569120844357,,,
+concentration,ML (boosting),spread_without_KLAC,0.03340054669379258,,,
+concentration,ML (boosting),spread_without_LHX,0.03354696365641465,,,
+concentration,ML (boosting),spread_without_LMT,0.03456547011132526,,,
+concentration,ML (boosting),spread_without_LRCX,0.03468634248475211,,,
+concentration,ML (boosting),spread_without_META,0.03571421466104517,,,
+concentration,ML (boosting),spread_without_MPWR,0.03420631215071178,,,
+concentration,ML (boosting),spread_without_MRVL,0.018422077260694822,,,
+concentration,ML (boosting),spread_without_MSFT,0.03756548013013989,,,
+concentration,ML (boosting),spread_without_MU,0.034466027976438045,,,
+concentration,ML (boosting),spread_without_NOC,0.031712385549788544,,,
+concentration,ML (boosting),spread_without_NVDA,0.045965786296175065,,,
+concentration,ML (boosting),spread_without_ON,0.029976669846769895,,,
+concentration,ML (boosting),spread_without_ORCL,0.0358204058322158,,,
+concentration,ML (boosting),spread_without_QCOM,0.03575394301062102,,,
+concentration,ML (boosting),spread_without_RTX,0.03532121390841013,,,
+concentration,ML (boosting),spread_without_SMCI,0.01824660572960738,,,
+concentration,ML (boosting),spread_without_SNPS,0.029761069673824043,,,
+concentration,ML (boosting),spread_without_TDG,0.03312251143387722,,,
+concentration,ML (boosting),spread_without_TXT,0.03545934548220354,,,
+concentration,Rule,auc_without_two_best_quarters,0.495995995995996,0.3629179891981721,0.6290182568647632,0.0678358739681058
+concentration,Rule,auc_without_AMAT,0.5284818902878695,,,
+concentration,Rule,auc_without_AMD,0.5376388888888889,,,
+concentration,Rule,auc_without_AMZN,0.5345591493132477,,,
+concentration,Rule,auc_without_ANET,0.5291648254529385,,,
+concentration,Rule,auc_without_AVGO,0.5285905740451196,,,
+concentration,Rule,auc_without_BA,0.5259284041485447,,,
+concentration,Rule,auc_without_CDNS,0.530446324871412,,,
+concentration,Rule,auc_without_CW,0.5283611171249188,,,
+concentration,Rule,auc_without_GD,0.5474480777728679,,,
+concentration,Rule,auc_without_GE,0.5305896056353653,,,
+concentration,Rule,auc_without_GOOGL,0.5276776304842199,,,
+concentration,Rule,auc_without_HEI,0.531125718073354,,,
+concentration,Rule,auc_without_HII,0.5465219317678334,,,
+concentration,Rule,auc_without_HWM,0.5357202285207167,,,
+concentration,Rule,auc_without_INTC,0.5305896056353653,,,
+concentration,Rule,auc_without_KLAC,0.5397374833850244,,,
+concentration,Rule,auc_without_LHX,0.5335158453625353,,,
+concentration,Rule,auc_without_LMT,0.5251092306841436,,,
+concentration,Rule,auc_without_LRCX,0.5387682764731945,,,
+concentration,Rule,auc_without_META,0.5332946186604723,,,
+concentration,Rule,auc_without_MPWR,0.5403501988510826,,,
+concentration,Rule,auc_without_MRVL,0.5419463087248322,,,
+concentration,Rule,auc_without_MSFT,0.5250773309765797,,,
+concentration,Rule,auc_without_MU,0.532397107897664,,,
+concentration,Rule,auc_without_NOC,0.5376052281789987,,,
+concentration,Rule,auc_without_NVDA,0.5253258948298718,,,
+concentration,Rule,auc_without_ON,0.5438333333333333,,,
+concentration,Rule,auc_without_ORCL,0.5335675253708041,,,
+concentration,Rule,auc_without_QCOM,0.5398333333333334,,,
+concentration,Rule,auc_without_RTX,0.5374113867966327,,,
+concentration,Rule,auc_without_SMCI,0.5363595302619693,,,
+concentration,Rule,auc_without_SNPS,0.5412587799347381,,,
+concentration,Rule,auc_without_TDG,0.5324367969707094,,,
+concentration,Rule,auc_without_TXT,0.5342348321442398,,,
+concentration,Rule,rank_without_two_best_quarters,-0.07487996104486831,-0.3899508928929955,0.22724570036635086,0.15699471586134203
+concentration,Rule,rank_without_AMAT,0.02326647138087868,,,
+concentration,Rule,rank_without_AMD,0.012983897447130646,,,
+concentration,Rule,rank_without_AMZN,0.035384176745716436,,,
+concentration,Rule,rank_without_ANET,0.017066806083636917,,,
+concentration,Rule,rank_without_AVGO,0.0169765990245697,,,
+concentration,Rule,rank_without_BA,-0.009180755350201499,,,
+concentration,Rule,rank_without_CDNS,0.0296241564009564,,,
+concentration,Rule,rank_without_CW,0.02586410990251853,,,
+concentration,Rule,rank_without_GD,0.046353472489459424,,,
+concentration,Rule,rank_without_GE,0.02408210286563127,,,
+concentration,Rule,rank_without_GOOGL,0.029546053445691976,,,
+concentration,Rule,rank_without_HEI,0.03005731238433819,,,
+concentration,Rule,rank_without_HII,0.03965452174928977,,,
+concentration,Rule,rank_without_HWM,0.027847391572790543,,,
+concentration,Rule,rank_without_INTC,0.004913404450654888,,,
+concentration,Rule,rank_without_KLAC,0.024593615035631053,,,
+concentration,Rule,rank_without_LHX,0.0024842609500810267,,,
+concentration,Rule,rank_without_LMT,-0.004697382771080628,,,
+concentration,Rule,rank_without_LRCX,0.029032187509699645,,,
+concentration,Rule,rank_without_META,0.009188192346344002,,,
+concentration,Rule,rank_without_MPWR,0.039576567422193336,,,
+concentration,Rule,rank_without_MRVL,0.03580513029717276,,,
+concentration,Rule,rank_without_MSFT,-0.004548810072957844,,,
+concentration,Rule,rank_without_MU,0.0247326443379057,,,
+concentration,Rule,rank_without_NOC,0.031218004563544254,,,
+concentration,Rule,rank_without_NVDA,0.013755946805503697,,,
+concentration,Rule,rank_without_ON,0.05436146109931032,,,
+concentration,Rule,rank_without_ORCL,0.03269543965677136,,,
+concentration,Rule,rank_without_QCOM,0.026886033866406367,,,
+concentration,Rule,rank_without_RTX,0.04275940007852025,,,
+concentration,Rule,rank_without_SMCI,0.009189294513841855,,,
+concentration,Rule,rank_without_SNPS,0.0329054844552522,,,
+concentration,Rule,rank_without_TDG,0.02843681858542376,,,
+concentration,Rule,rank_without_TXT,0.05558381990102874,,,
+concentration,Rule,spread_without_two_best_quarters,-0.008293336754879959,-0.04635707962340719,0.03268036427793662,0.01976700862325393
+concentration,Rule,spread_without_AMAT,0.01569889605844377,,,
+concentration,Rule,spread_without_AMD,0.020944275916223585,,,
+concentration,Rule,spread_without_AMZN,0.018459041741792914,,,
+concentration,Rule,spread_without_ANET,0.02014472491494655,,,
+concentration,Rule,spread_without_AVGO,0.01793581125120244,,,
+concentration,Rule,spread_without_BA,0.016863851307016932,,,
+concentration,Rule,spread_without_CDNS,0.019232269560522708,,,
+concentration,Rule,spread_without_CW,0.019014997330311204,,,
+concentration,Rule,spread_without_GD,0.02025414393032354,,,
+concentration,Rule,spread_without_GE,0.01862637062000549,,,
+concentration,Rule,spread_without_GOOGL,0.020183579884191546,,,
+concentration,Rule,spread_without_HEI,0.023835147824264897,,,
+concentration,Rule,spread_without_HII,0.02063559479090733,,,
+concentration,Rule,spread_without_HWM,0.018540251313751456,,,
+concentration,Rule,spread_without_INTC,0.013208414180855882,,,
+concentration,Rule,spread_without_KLAC,0.018951625731644165,,,
+concentration,Rule,spread_without_LHX,0.01704043225397931,,,
+concentration,Rule,spread_without_LMT,0.01643992351292434,,,
+concentration,Rule,spread_without_LRCX,0.01884626579165212,,,
+concentration,Rule,spread_without_META,0.018887701159730465,,,
+concentration,Rule,spread_without_MPWR,0.019932741410773787,,,
+concentration,Rule,spread_without_MRVL,0.016762293227645896,,,
+concentration,Rule,spread_without_MSFT,0.017573877511393034,,,
+concentration,Rule,spread_without_MU,0.018659702863773317,,,
+concentration,Rule,spread_without_NOC,0.01860724586777974,,,
+concentration,Rule,spread_without_NVDA,0.013417007370944811,,,
+concentration,Rule,spread_without_ON,0.024361732271824813,,,
+concentration,Rule,spread_without_ORCL,0.019383594476344187,,,
+concentration,Rule,spread_without_QCOM,0.016765749160949975,,,
+concentration,Rule,spread_without_RTX,0.01882975797422157,,,
+concentration,Rule,spread_without_SMCI,-0.0006896160431309176,,,
+concentration,Rule,spread_without_SNPS,0.01555312693941986,,,
+concentration,Rule,spread_without_TDG,0.01701473043981317,,,
+concentration,Rule,spread_without_TXT,0.02006097779716669,,,
+concentration,Method A (OLS),auc_without_two_best_quarters,0.5520316234601949,0.4071641776693535,0.6846715277777777,0.07005610001702063
+concentration,Method A (OLS),auc_without_AMAT,0.5803982472682899,,,
+concentration,Method A (OLS),auc_without_AMD,0.5759444444444445,,,
+concentration,Method A (OLS),auc_without_AMZN,0.5723859105006646,,,
+concentration,Method A (OLS),auc_without_ANET,0.5790433053468846,,,
+concentration,Method A (OLS),auc_without_AVGO,0.5764462809917356,,,
+concentration,Method A (OLS),auc_without_BA,0.584643693542991,,,
+concentration,Method A (OLS),auc_without_CDNS,0.5683313975996903,,,
+concentration,Method A (OLS),auc_without_CW,0.5770188352457242,,,
+concentration,Method A (OLS),auc_without_GD,0.577220503756076,,,
+concentration,Method A (OLS),auc_without_GE,0.5775140052138221,,,
+concentration,Method A (OLS),auc_without_GOOGL,0.585944866603805,,,
+concentration,Method A (OLS),auc_without_HEI,0.5730777728678745,,,
+concentration,Method A (OLS),auc_without_HII,0.5769827204253434,,,
+concentration,Method A (OLS),auc_without_HWM,0.5745742969659993,,,
+concentration,Method A (OLS),auc_without_INTC,0.5722447168450829,,,
+concentration,Method A (OLS),auc_without_KLAC,0.564466105449712,,,
+concentration,Method A (OLS),auc_without_LHX,0.5791161993252586,,,
+concentration,Method A (OLS),auc_without_LMT,0.5820474531275925,,,
+concentration,Method A (OLS),auc_without_LRCX,0.5831856446610545,,,
+concentration,Method A (OLS),auc_without_META,0.5776229190863337,,,
+concentration,Method A (OLS),auc_without_MPWR,0.5764471939902784,,,
+concentration,Method A (OLS),auc_without_MRVL,0.5662192393736017,,,
+concentration,Method A (OLS),auc_without_MSFT,0.5736301369863014,,,
+concentration,Method A (OLS),auc_without_MU,0.5897664071190212,,,
+concentration,Method A (OLS),auc_without_NOC,0.5695613646433318,,,
+concentration,Method A (OLS),auc_without_NVDA,0.5762814847547504,,,
+concentration,Method A (OLS),auc_without_ON,0.5793333333333334,,,
+concentration,Method A (OLS),auc_without_ORCL,0.580294412847106,,,
+concentration,Method A (OLS),auc_without_QCOM,0.5795,,,
+concentration,Method A (OLS),auc_without_RTX,0.57233052724856,,,
+concentration,Method A (OLS),auc_without_SMCI,0.5837285456187895,,,
+concentration,Method A (OLS),auc_without_SNPS,0.5840938001216747,,,
+concentration,Method A (OLS),auc_without_TDG,0.578182425659873,,,
+concentration,Method A (OLS),auc_without_TXT,0.5822686798296555,,,
+concentration,Method A (OLS),rank_without_two_best_quarters,-0.09097141621686872,-0.35799881077940915,0.20297060035414308,0.14345968897147546
+concentration,Method A (OLS),rank_without_AMAT,0.029307055784552675,,,
+concentration,Method A (OLS),rank_without_AMD,0.02147344335765576,,,
+concentration,Method A (OLS),rank_without_AMZN,0.031845514175515316,,,
+concentration,Method A (OLS),rank_without_ANET,0.04827050387181415,,,
+concentration,Method A (OLS),rank_without_AVGO,0.037557224036474865,,,
+concentration,Method A (OLS),rank_without_BA,0.03892337338277235,,,
+concentration,Method A (OLS),rank_without_CDNS,0.034797954190797474,,,
+concentration,Method A (OLS),rank_without_CW,0.0350803227472352,,,
+concentration,Method A (OLS),rank_without_GD,0.035772858397090206,,,
+concentration,Method A (OLS),rank_without_GE,0.040428066390847145,,,
+concentration,Method A (OLS),rank_without_GOOGL,0.039959656305606564,,,
+concentration,Method A (OLS),rank_without_HEI,0.04923982196067977,,,
+concentration,Method A (OLS),rank_without_HII,0.06409122643068373,,,
+concentration,Method A (OLS),rank_without_HWM,0.029618918848396576,,,
+concentration,Method A (OLS),rank_without_INTC,0.02539866592217951,,,
+concentration,Method A (OLS),rank_without_KLAC,0.019909345530980827,,,
+concentration,Method A (OLS),rank_without_LHX,0.03832357236338589,,,
+concentration,Method A (OLS),rank_without_LMT,0.05030592893957701,,,
+concentration,Method A (OLS),rank_without_LRCX,0.05342157951796713,,,
+concentration,Method A (OLS),rank_without_META,0.021625595804473315,,,
+concentration,Method A (OLS),rank_without_MPWR,0.06091551250131144,,,
+concentration,Method A (OLS),rank_without_MRVL,-0.0035815458471969326,,,
+concentration,Method A (OLS),rank_without_MSFT,0.029215944426547267,,,
+concentration,Method A (OLS),rank_without_MU,0.03812167570135191,,,
+concentration,Method A (OLS),rank_without_NOC,0.02788010934569164,,,
+concentration,Method A (OLS),rank_without_NVDA,0.048182574957130075,,,
+concentration,Method A (OLS),rank_without_ON,0.06256664573103583,,,
+concentration,Method A (OLS),rank_without_ORCL,0.05141544396589188,,,
+concentration,Method A (OLS),rank_without_QCOM,0.06198590886326938,,,
+concentration,Method A (OLS),rank_without_RTX,0.03351818088826201,,,
+concentration,Method A (OLS),rank_without_SMCI,0.02198475007637386,,,
+concentration,Method A (OLS),rank_without_SNPS,0.04607743692474247,,,
+concentration,Method A (OLS),rank_without_TDG,0.01948501407190397,,,
+concentration,Method A (OLS),rank_without_TXT,0.04771543397207966,,,
+concentration,Method A (OLS),spread_without_two_best_quarters,0.004069320429123373,-0.04432619481027113,0.06126552428226932,0.026283794713496726
+concentration,Method A (OLS),spread_without_AMAT,0.03219804409487673,,,
+concentration,Method A (OLS),spread_without_AMD,0.027411175481486458,,,
+concentration,Method A (OLS),spread_without_AMZN,0.03360020614336495,,,
+concentration,Method A (OLS),spread_without_ANET,0.0300632386020287,,,
+concentration,Method A (OLS),spread_without_AVGO,0.03219804409487673,,,
+concentration,Method A (OLS),spread_without_BA,0.03167449120309545,,,
+concentration,Method A (OLS),spread_without_CDNS,0.03412455646477921,,,
+concentration,Method A (OLS),spread_without_CW,0.03164571697439496,,,
+concentration,Method A (OLS),spread_without_GD,0.03405694956776992,,,
+concentration,Method A (OLS),spread_without_GE,0.032663445917673256,,,
+concentration,Method A (OLS),spread_without_GOOGL,0.03119277840804235,,,
+concentration,Method A (OLS),spread_without_HEI,0.03285803791640939,,,
+concentration,Method A (OLS),spread_without_HII,0.03521309728190983,,,
+concentration,Method A (OLS),spread_without_HWM,0.03230071413905449,,,
+concentration,Method A (OLS),spread_without_INTC,0.03163482321977404,,,
+concentration,Method A (OLS),spread_without_KLAC,0.03287116538364051,,,
+concentration,Method A (OLS),spread_without_LHX,0.032651532066511564,,,
+concentration,Method A (OLS),spread_without_LMT,0.033310645441576775,,,
+concentration,Method A (OLS),spread_without_LRCX,0.035050829945841765,,,
+concentration,Method A (OLS),spread_without_META,0.03012666267662104,,,
+concentration,Method A (OLS),spread_without_MPWR,0.036380550991859696,,,
+concentration,Method A (OLS),spread_without_MRVL,0.013087954407724967,,,
+concentration,Method A (OLS),spread_without_MSFT,0.03098604913363442,,,
+concentration,Method A (OLS),spread_without_MU,0.03219804409487673,,,
+concentration,Method A (OLS),spread_without_NOC,0.0313242817089108,,,
+concentration,Method A (OLS),spread_without_NVDA,0.030743722469562636,,,
+concentration,Method A (OLS),spread_without_ON,0.0392999174010994,,,
+concentration,Method A (OLS),spread_without_ORCL,0.03355242195065448,,,
+concentration,Method A (OLS),spread_without_QCOM,0.03581251884395123,,,
+concentration,Method A (OLS),spread_without_RTX,0.03239671821923887,,,
+concentration,Method A (OLS),spread_without_SMCI,0.02215989992517627,,,
+concentration,Method A (OLS),spread_without_SNPS,0.03204215001613731,,,
+concentration,Method A (OLS),spread_without_TDG,0.024977103580006536,,,
+concentration,Method A (OLS),spread_without_TXT,0.03369689172093201,,,
+power,average fitted model,auc_detectable_distance_from_null,0.17166154588611804,,,
+power,average fitted model,rank_detectable_distance_from_null,0.363464911947362,,,

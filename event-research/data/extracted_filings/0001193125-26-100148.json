@@ -1,0 +1,256 @@
+{
+  "accession": "0001193125-26-100148",
+  "ticker": "ORCL",
+  "company": "Oracle Corporation",
+  "filing_date": "2026-03-10",
+  "reporting_period": {
+    "value": "Q3 FY26",
+    "period_end": "2026-02-28",
+    "source_text": "issued a press release announcing financial results for its fiscal third quarter ended February 28, 2026"
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Oracle Announces Fiscal Year 2026 Third Quarter Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 17190,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenues",
+        "source_text": "Total revenues | 17,190 | 100% | 14,130 | 100% | 22% | 18%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 19,
+        "high": 21,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 FY26",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Expected growth in total revenues in USD; no dollar amount is given",
+        "source_text": "Total revenues are expected to grow from 18% to 20% in constant currency and are expected to grow from 19% to 21% in USD.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 18,
+        "high": 20,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 FY26",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Expected growth in total revenues in constant currency; no dollar amount is given",
+        "source_text": "Total revenues are expected to grow from 18% to 20% in constant currency and are expected to grow from 19% to 21% in USD.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 67,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Revenue guidance, stated as unchanged from the most recent previous guidance",
+        "source_text": "For fiscal year 2026, we expect revenue of $67 billion and capital expenditures of $50 billion. This is unchanged from our most recent previous guidance.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 90,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2027",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue guidance, stated as raised; the previous figure is not given",
+        "source_text": "For fiscal year 2027, we are raising total revenue guidance to $90 billion.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.27,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share",
+        "source_text": "Diluted | $1.27 | $1.02",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.79,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted earnings per share",
+        "source_text": "Non-GAAP earnings per share was $1.79, up 21% in USD and up 16% in constant currency.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 1.96,
+        "high": 2.0,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 FY26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP earnings per share in USD (growth of 15% to 17%)",
+        "source_text": "Non-GAAP earnings per share is expected to grow between 15% to 17% and be between $1.92 and $1.96 in constant currency and grow between 15% to 17% and be between $1.96 and $2.00 in USD.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 1.92,
+        "high": 1.96,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 FY26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP earnings per share in constant currency (growth of 15% to 17%)",
+        "source_text": "Non-GAAP earnings per share is expected to grow between 15% to 17% and be between $1.92 and $1.96 in constant currency and grow between 15% to 17% and be between $1.96 and $2.00 in USD.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 32,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP operating margin",
+        "source_text": "OPERATING MARGIN % | 32% | 43% | 31% | 44% | 94 bp. | (92) bp. | 16 bp. | (135) bp.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 43,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP operating margin",
+        "source_text": "OPERATING MARGIN % | 32% | 43% | 31% | 44% | 94 bp. | (92) bp. | 16 bp. | (135) bp.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 94,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Change in GAAP operating margin in US dollars",
+        "source_text": "OPERATING MARGIN % | 32% | 43% | 31% | 44% | 94 bp. | (92) bp. | 16 bp. | (135) bp.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -92,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Change in non-GAAP operating margin in US dollars",
+        "source_text": "OPERATING MARGIN % | 32% | 43% | 31% | 44% | 94 bp. | (92) bp. | 16 bp. | (135) bp.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 553,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": null,
+        "comparison": null,
+        "description": "Remaining Performance Obligations (RPO), the filing's own term; it does not use the word backlog",
+        "source_text": "Remaining Performance Obligations, or RPO, ended the quarter at $553 billion, up 325% from last year and up $29 billion from last quarter.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 325,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Growth in Remaining Performance Obligations from last year, in USD",
+        "source_text": "Remaining Performance Obligations, or RPO, ended the quarter at $553 billion, up 325% from last year and up $29 billion from last quarter.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 29,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": null,
+        "comparison": "qoq",
+        "description": "Dollar increase in Remaining Performance Obligations from last quarter",
+        "source_text": "Remaining Performance Obligations, or RPO, ended the quarter at $553 billion, up 325% from last year and up $29 billion from last quarter.",
+        "extraction_type": "explicit"
+      }
+    ]
+  },
+  "guidance_direction": {
+    "value": "raised",
+    "source_text": "For fiscal year 2027, we are raising total revenue guidance to $90 billion.",
+    "extraction_type": "explicit"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "On March 10, 2026, Oracle Corporation (“Oracle”) issued a press release announcing financial results for its fiscal third quarter ended February 28, 2026."
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance direction is labelled raised because fiscal 2027 revenue was raised and nothing was lowered, but fiscal 2026 revenue and capital expenditure guidance was unchanged and the Q4 guidance has no stated direction. The previous fiscal 2027 figure is not given, so magnitude is null. Q4 revenue guidance is given only as growth rates, and the year-over-year basis is implied rather than stated. Constant-currency operating margin changes (16 bp GAAP, -135 bp non-GAAP) are in the same row but not listed as separate facts. No gross profit or gross margin is reported."
+}

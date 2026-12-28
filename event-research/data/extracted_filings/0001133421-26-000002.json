@@ -1,0 +1,257 @@
+{
+  "accession": "0001133421-26-000002",
+  "ticker": "NOC",
+  "company": "Northrop Grumman Corporation",
+  "filing_date": "2026-01-27",
+  "reporting_period": {
+    "value": "fourth quarter 2025",
+    "period_end": "2025-12-31",
+    "source_text": "announcing its financial results for the quarter and year ended December 31, 2025, under the heading “Northrop Grumman Reports Fourth Quarter and Full-Year 2025 Financial Results.”"
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Northrop Grumman Reports Fourth Quarter and Full-Year 2025 Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 11712,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total sales",
+        "source_text": "Total sales | 11,712 | 10,686 | 10% | 41,954 | 41,033 | 2%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 43500,
+        "high": 44000,
+        "unit": "million",
+        "currency": "USD",
+        "period": "full year 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Sales guidance as of 1/27/2026",
+        "source_text": "2026 Guidance ... Sales | $43,500 — $44,000",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 9.99,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted; includes an after-tax mark-to-market benefit",
+        "source_text": "Fourth quarter 2025 net earnings totaled $1.4 billion, or $9.99 per diluted share",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 7.23,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "MTM-adjusted diluted EPS",
+        "source_text": "MTM-adjusted diluted EPS 1 | $7.23 | $6.39 | $26.34 | $26.08",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 27.40,
+        "high": 27.90,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "full year 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "MTM-adjusted EPS (diluted), as of 1/27/2026",
+        "source_text": "2026 Guidance ... MTM-adjusted EPS 1 | $27.40 — $27.90",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 10.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "fourth quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total operating margin rate",
+        "source_text": "Operating margin rate | 10.9% | 10.2% | 70 bps | 10.8% | 10.6% | 20 bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 11.2,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "fourth quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Segment operating margin rate, all four segments combined; excludes FAS pension service expense and unallocated corporate items",
+        "source_text": "Segment operating margin rate 1 | 11.2% | 11.2% | — bps | 10.4% | 11.1% | (70) bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 70,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "fourth quarter 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Total operating margin rate",
+        "source_text": "Operating margin rate | 10.9% | 10.2% | 70 bps | 10.8% | 10.6% | 20 bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "fourth quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Segment operating margin rate, all four segments combined; the change is printed as a dash and both quarters are 11.2%",
+        "source_text": "Segment operating margin rate 1 | 11.2% | 11.2% | — bps | 10.4% | 11.1% | (70) bps",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": [
+      {
+        "value": 4.0,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for restricted programs (group of programs, not one contract)",
+        "source_text": "Significant fourth quarter new awards include $4.0 billion for restricted programs",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.3,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for F-35",
+        "source_text": "Significant fourth quarter new awards include ... $1.3 billion for F-35 (at Aeronautics Systems and Mission Systems)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 2.5,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for Graphite Epoxy Motor 63 (GEM 63)",
+        "source_text": "Significant fourth quarter new awards include ... $2.5 billion for Graphite Epoxy Motor 63 (GEM 63)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.9,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for Virginia Class submarines",
+        "source_text": "Significant fourth quarter new awards include ... $0.9 billion for Virginia Class submarines",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.8,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for Space Development Agency (SDA) Tranche 3 Tracking Layer",
+        "source_text": "Significant fourth quarter new awards include ... $0.8 billion for Space Development Agency (SDA) Tranche 3 Tracking Layer",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog": [
+      {
+        "value": 95681,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "December 31, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total backlog, funded ($43,529 million) plus unfunded ($52,152 million)",
+        "source_text": "Total backlog | $43,529 | $52,152 | $95,681 | $91,468 | 5%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 5,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "December 31, 2025",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Change in total backlog from December 31, 2024",
+        "source_text": "Total backlog | $43,529 | $52,152 | $95,681 | $91,468 | 5%",
+        "extraction_type": "explicit"
+      }
+    ]
+  },
+  "guidance_direction": {
+    "value": "maintained",
+    "source_text": "2026 financial guidance projects mid-single digit sales growth and continued strong performance and free cash flow1 consistent with the outlook provided in October",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "Northrop Grumman Corporation (NYSE: NOC) reported fourth quarter 2025 sales increased 10 percent to $11.7 billion"
+  },
+  "extraction_confidence": "medium",
+  "notes": "Guidance direction is ambiguous: the release says 2026 guidance is \"consistent with the outlook provided in October\", but that phrase may cover only free cash flow, and the October figures are not shown. Read as maintained; unclear is the alternative. Gross margin and gross profit are not disclosed. Only fourth quarter awards are listed; the release also gives full-year 2025 award totals by program. Program awards may each combine several contracts."
+}

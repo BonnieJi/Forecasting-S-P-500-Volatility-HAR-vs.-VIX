@@ -1,0 +1,177 @@
+{
+  "accession": "0000950170-24-071916",
+  "ticker": "ORCL",
+  "company": "Oracle Corporation",
+  "filing_date": "2024-06-11",
+  "reporting_period": {
+    "value": "Q4 fiscal 2024",
+    "period_end": "2024-05-31",
+    "source_text": "announcing financial results for its fiscal fourth quarter ended May 31, 2024."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Oracle Announces Fiscal 2024 Fourth Quarter and Fiscal Full Year Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 14287,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenues",
+        "source_text": "Total revenues | 14,287 | 100% | 13,837 | 100% | 3% | 4%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": 1.11,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "DILUTED EARNINGS PER SHARE | $1.11 | $1.63 | $1.19 | $1.67 | (7%) | (2%) | (5%) | (1%)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.63,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "DILUTED EARNINGS PER SHARE | $1.11 | $1.63 | $1.19 | $1.67 | (7%) | (2%) | (5%) | (1%)",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 33,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin was 33%, and non-GAAP operating margin was 47%.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 47,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin was 33%, and non-GAAP operating margin was 47%.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 288,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "In US dollars; 311 bp in constant currency",
+        "source_text": "OPERATING MARGIN % | 33% | 47% | 30% | 44% | 288 bp. | 219 bp. | 311 bp. | 235 bp.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 219,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "In US dollars; 235 bp in constant currency",
+        "source_text": "OPERATING MARGIN % | 33% | 47% | 30% | 44% | 288 bp. | 219 bp. | 311 bp. | 235 bp.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": [
+      {
+        "value": 12.5,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": null,
+        "comparison": null,
+        "description": "Combined value of over 30 AI sales contracts, stated as more than $12.5 billion; no value is given for any single contract",
+        "source_text": "In Q4 alone, Oracle signed over 30 AI sales contracts totaling more than $12.5 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog": [
+      {
+        "value": 98,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": null,
+        "comparison": null,
+        "description": "Total Remaining Performance Obligations (RPO); the filing does not use the word backlog",
+        "source_text": "Q4 Total Remaining Performance Obligations up 44% to $98 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 44,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Change in Total Remaining Performance Obligations (RPO); the comparison period is not stated for this line and is taken as year over year like the other headline growth rates",
+        "source_text": "Q4 Total Remaining Performance Obligations up 44% to $98 billion",
+        "extraction_type": "explicit"
+      }
+    ]
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "Throughout fiscal year 2025, I expect continued strong AI demand to push Oracle sales and RPO even higher—and result in double-digit revenue growth this fiscal year.",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "Oracle Corporation (NYSE: ORCL) today announced fiscal 2024 Q4 and full-year 2024 results."
+  },
+  "extraction_confidence": "medium",
+  "notes": "The only outlook is qualitative (double-digit revenue growth in fiscal 2025, each quarter growing faster than the last), so revenue_guidance is null because no figure or range is given. RPO is recorded under backlog although the filing never calls it backlog, and its 44% growth is not explicitly labelled year over year. The $12.5 billion is a total across over 30 contracts, not one award. Gross margin and gross profit are not disclosed."
+}

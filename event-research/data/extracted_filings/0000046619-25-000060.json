@@ -1,0 +1,124 @@
+{
+  "accession": "0000046619-25-000060",
+  "ticker": "HEI",
+  "company": "HEICO Corporation",
+  "filing_date": "2025-08-25",
+  "reporting_period": {
+    "value": "third quarter of fiscal 2025",
+    "period_end": "2025-07-31",
+    "source_text": "issued a press release announcing its results of operations for the three and nine months ended July 31, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "HEICO CORPORATION REPORTS RECORD NET INCOME (UP 30%) ON RECORD OPERATING INCOME (UP 22%) AND RECORD NET SALES (UP 16%) FOR THE THIRD QUARTER OF FISCAL 2025"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 1147.6,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Consolidated net sales",
+        "source_text": "Net sales increased 16% to a record $1,147.6 million in the third quarter of fiscal 2025, up from $992.2 million in the third quarter of fiscal 2024.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": 1.26,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share attributable to HEICO shareholders",
+        "source_text": "an increase in net income of 30% to a record $177.3 million, or $1.26 per diluted share, in the third quarter of fiscal 2025",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 39.84,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Calculated as (net sales - cost of sales) / net sales; consolidated gross margin is not printed in the filing",
+        "source_text": "Net sales | $1,147,591 | $992,246 ... Cost of sales | 690,434 | 602,976",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 0.61,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated from net sales and cost of sales: 39.84% in Q3 fiscal 2025 versus 39.23% in Q3 fiscal 2024",
+        "source_text": "Net sales | $1,147,591 | $992,246 ... Cost of sales | 690,434 | 602,976",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 23.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Consolidated operating margin",
+        "source_text": "The Company's consolidated operating margin improved to 23.1% in the third quarter of fiscal 2025, up from 21.8% in the third quarter of fiscal 2024.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 1.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated as 23.1% minus 21.8%, both printed",
+        "source_text": "The Company's consolidated operating margin improved to 23.1% in the third quarter of fiscal 2025, up from 21.8% in the third quarter of fiscal 2024.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "As we look ahead, we remain confident in achieving net sales growth across both the Flight Support Group and Electronic Technologies Group segments",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "today reported an increase in net income of 30% to a record $177.3 million, or $1.26 per diluted share, in the third quarter of fiscal 2025"
+  },
+  "extraction_confidence": "high",
+  "notes": "The outlook is qualitative only (net sales growth in both segments and strong cash flow from operations for fiscal 2025), with no figures. The wording 'we remain confident' and 'we continue to forecast' could be read as maintained, but no guidance measure is stated, so direction is marked unclear. Gross margin is not printed and was calculated from net sales and cost of sales."
+}

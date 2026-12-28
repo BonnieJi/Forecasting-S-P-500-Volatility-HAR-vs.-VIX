@@ -1,0 +1,295 @@
+{
+  "accession": "0000723125-25-000019",
+  "ticker": "MU",
+  "company": "Micron Technology, Inc.",
+  "filing_date": "2025-06-25",
+  "reporting_period": {
+    "value": "third quarter of fiscal 2025",
+    "period_end": "2025-05-29",
+    "source_text": "today announced results for its third quarter of fiscal 2025, which ended May 29, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "MICRON TECHNOLOGY, INC. REPORTS RESULTS FOR THE ... THIRD QUARTER OF FISCAL 2025"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 9301,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Revenue | $9,301 | $8,053 | $6,811 | $9,301 | $8,053 | $6,811",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 10.7,
+        "low": 10.4,
+        "high": 11.0,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter of 2025 (FQ4-25)",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Range worked out from the printed plus or minus $300 million",
+        "source_text": "Revenue | $10.7 billion ± $300 million | $10.7 billion ± $300 million",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 10.7,
+        "low": 10.4,
+        "high": 11.0,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter of 2025 (FQ4-25)",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Range worked out from the printed plus or minus $300 million; same as the GAAP outlook",
+        "source_text": "Revenue | $10.7 billion ± $300 million | $10.7 billion ± $300 million",
+        "extraction_type": "calculated"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.68,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "GAAP net income of $1.89 billion, or $1.68 per diluted share",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.91,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "Non-GAAP net income of $2.18 billion, or $1.91 per diluted share",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": 2.29,
+        "low": 2.14,
+        "high": 2.44,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter of 2025 (FQ4-25)",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted; range worked out from the printed plus or minus $0.15",
+        "source_text": "Diluted earnings per share | $2.29 ± $0.15 | $2.50 ± $0.15",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 2.50,
+        "low": 2.35,
+        "high": 2.65,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter of 2025 (FQ4-25)",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted; range worked out from the printed plus or minus $0.15",
+        "source_text": "Diluted earnings per share | $2.29 ± $0.15 | $2.50 ± $0.15",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 37.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Gross margin | 3,508 | 2,963 | 1,832 | 3,623 | 3,053 | 1,917 ... percent of revenue | 37.7% | 36.8% | 26.9% | 39.0% | 37.9% | 28.1%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 39.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Gross margin | 3,508 | 2,963 | 1,832 | 3,623 | 3,053 | 1,917 ... percent of revenue | 37.7% | 36.8% | 26.9% | 39.0% | 37.9% | 28.1%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 10.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "37.7% less 26.9%",
+        "source_text": "percent of revenue | 37.7% | 36.8% | 26.9% | 39.0% | 37.9% | 28.1%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "37.7% less 36.8%",
+        "source_text": "percent of revenue | 37.7% | 36.8% | 26.9% | 39.0% | 37.9% | 28.1%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 10.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "39.0% less 28.1%",
+        "source_text": "percent of revenue | 37.7% | 36.8% | 26.9% | 39.0% | 37.9% | 28.1%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 1.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "39.0% less 37.9%",
+        "source_text": "percent of revenue | 37.7% | 36.8% | 26.9% | 39.0% | 37.9% | 28.1%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 23.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Operating income | 2,169 | 1,773 | 719 | 2,490 | 2,007 | 941 ... percent of revenue | 23.3% | 22.0% | 10.6% | 26.8% | 24.9% | 13.8%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 26.8,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Operating income | 2,169 | 1,773 | 719 | 2,490 | 2,007 | 941 ... percent of revenue | 23.3% | 22.0% | 10.6% | 26.8% | 24.9% | 13.8%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 12.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "23.3% less 10.6%",
+        "source_text": "percent of revenue | 23.3% | 22.0% | 10.6% | 26.8% | 24.9% | 13.8%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 1.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "23.3% less 22.0%",
+        "source_text": "percent of revenue | 23.3% | 22.0% | 10.6% | 26.8% | 24.9% | 13.8%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 13.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "26.8% less 13.8%",
+        "source_text": "percent of revenue | 23.3% | 22.0% | 10.6% | 26.8% | 24.9% | 13.8%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 1.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "26.8% less 24.9%",
+        "source_text": "percent of revenue | 23.3% | 22.0% | 10.6% | 26.8% | 24.9% | 13.8%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "The following table presents Micron’s guidance for the fourth quarter of 2025:",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "Micron Technology, Inc. (Nasdaq: MU) today announced results for its third quarter of fiscal 2025"
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance for FQ4-25 is given without any earlier guidance for that quarter, so direction is unclear; the headline 15% growth is against the prior quarter's result, not prior guidance. Margin changes are not printed and were calculated from the rounded margins in the table. The filing also guides gross margin (GAAP 41.0% ± 1.0%, non-GAAP 42.0% ± 1.0%) and operating expenses, which have no field here."
+}

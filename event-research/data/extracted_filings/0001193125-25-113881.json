@@ -1,0 +1,67 @@
+{
+  "accession": "0001193125-25-113881",
+  "ticker": "MRVL",
+  "company": "Marvell Technology, Inc.",
+  "filing_date": "2025-05-06",
+  "reporting_period": {
+    "value": "first quarter of fiscal 2026",
+    "period_end": null,
+    "source_text": "The Company also reaffirmed the midpoint of its revenue outlook for the first quarter of fiscal 2026, as previously provided on March 5, 2025"
+  },
+  "event_category": {
+    "value": "guidance_update",
+    "source_text": "Reaffirms Midpoint of Fiscal First Quarter 2026 Revenue Outlook; Narrows Guidance Range to +/- 2%"
+  },
+  "facts": {
+    "revenue_actual": null,
+    "revenue_guidance": [
+      {
+        "value": 1.875,
+        "low": 1.8375,
+        "high": 1.9125,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter of fiscal 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Midpoint reaffirmed; range narrowed from +/- 5% to +/- 2%. Low and high are calculated.",
+        "source_text": "Net revenue is now expected to be approximately $1.875 billion, within a range of +/- 2%, compared to the prior range of +/- 5%.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "eps_actual": null,
+    "eps_guidance": null,
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": null,
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "maintained",
+    "source_text": "Reaffirms Midpoint of Fiscal First Quarter 2026 Revenue Outlook; Narrows Guidance Range to +/- 2%",
+    "extraction_type": "explicit"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "revenue",
+      "period": "first quarter of fiscal 2026",
+      "previous_low": 1.78125,
+      "previous_high": 1.96875,
+      "new_low": 1.8375,
+      "new_high": 1.9125,
+      "unit": "billion",
+      "currency": "USD",
+      "source_text": "Net revenue is now expected to be approximately $1.875 billion, within a range of +/- 2%, compared to the prior range of +/- 5%.",
+      "extraction_type": "calculated"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "announced a narrower guidance range. Net revenue is now expected to be approximately $1.875 billion, within a range of +/- 2%, compared to the prior range of +/- 5%."
+  },
+  "extraction_confidence": "high",
+  "notes": "The midpoint restates guidance given on March 5, 2025, while the narrower range is new, so novelty could be read either way. Direction is maintained because the midpoint did not change; the low end rose and the high end fell. The filing does not state the quarter's end date and reports no actual results."
+}

@@ -1,0 +1,83 @@
+===== DOCUMENT: 8-K (d920821d8k.htm) =====
+8-K
+UNITED STATES
+SECURITIES AND EXCHANGE COMMISSION
+Washington, D.C. 20549
+FORM 8-K
+CURRENT REPORT
+Pursuant to Section 13 or 15(d)
+of the Securities Exchange Act of 1934
+Date of Report: May 6, 2025
+(Date of earliest event reported)
+MARVELL TECHNOLOGY, INC.
+(Exact name of registrant as specified in its charter)
+Delaware | 001-40357 | 85-3971597
+(State or other jurisdiction of incorporation) | (Commission File Number) | (IRS Employer Identification No.)
+1000 N. West Street, Suite 1200
+Wilmington, Delaware 19801
+(Address of principal executive offices, including Zip Code)
+(302) 295-4840
+(Registrant’s telephone number, including area code)
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+☐ | Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+☐ | Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+☐ | Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+☐ | Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+Securities registered pursuant to Section 12(b) of the Act:
+Title of each class | Trading Symbol(s) | Name of each exchange on which registered
+Common Stock | MRVL | The Nasdaq Stock Market, LLC
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).  Emerging growth company ☐
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
+Item 2.02 Results of Operations and Financial Condition.
+The information in Item 2.02 of this Current Report, including the accompanying Exhibit 99.1, is being furnished and shall not be deemed “filed” for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of Section 18. The information in Item 2.02 of this Current Report shall not be incorporated by reference into any registration statement or other document filed pursuant to the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language contained in such filing.
+On May 6, 2025, Marvell Technology, Inc. issued a press release reaffirming the midpoint of its revenue outlook for the first quarter of fiscal 2026, as previously provided on March 5, 2025, and announced a narrower guidance range; announcing a webinar on the future of custom silicon technology for AI infrastructure; and postponing its previously announced Investor Day to a future date in calendar 2026. A copy of the press release is furnished herewith as Exhibit 99.1.
+Item 9.01 Financial Statements and Exhibits.
+(d) Exhibits.
+99.1 | Press Release dated May 6, 2025, titled “Marvell to Host Webinar on the Future of Custom Silicon Technology for AI Infrastructure; Postpones Investor Day”
+104 | Cover Page Interactive Data File (the cover page XBRL tags are embedded within the Inline XBRL document)
+SIGNATURE
+Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+MARVELL TECHNOLOGY, INC.
+Date: May 6, 2025 | By: | /s/ Mark Casper
+Mark Casper
+EVP, Chief Legal Officer and Secretary
+
+===== DOCUMENT: EX-99.1 (d920821dex991.htm) =====
+EX-99.1
+Exhibit 99.1
+Marvell to Host Webinar on the Future of Custom Silicon Technology for AI Infrastructure; Postpones
+Investor Day
+Reaffirms Midpoint of Fiscal First Quarter 2026 Revenue Outlook; Narrows Guidance Range to +/- 2%
+SANTA CLARA, Calif., May 6, 2025 — Marvell Technology, Inc. (NASDAQ: MRVL), a leader in data infrastructure semiconductor solutions, today
+announced it will host a webinar focused on the future of custom silicon technology for AI infrastructure. The event aligns with Marvell’s previously scheduled annual internal senior technical leadership conference.
+In light of the dynamic macroeconomic environment, the company has decided to postpone its previously scheduled Investor Day from June 10, 2025, to a
+future date in calendar 2026.
+The upcoming webinar will showcase advances in Marvell’s comprehensive technology platform enabling the next
+generation of custom AI infrastructure. Marvell’s senior leadership team will share their perspective on the rapidly evolving AI technology landscape and discuss the growing opportunity for custom silicon.
+The event will take place from 10:00 am to 12:00 pm Pacific Time on Tuesday, June 17, 2025. Presentations will be followed by a Q&A session, and
+investors and analysts may ask questions using the “submit questions” link within the webcast window during the live event.
+The webinar will be
+streamed live and accessible via the Events section of Marvell’s Investor Relations website at http://investor.marvell.com/. A replay will be available following the event.
+“We have decided to postpone our investor day given the current uncertain macroeconomic environment. At the same time, we continue to make great progress
+in our custom AI silicon business and look forward to sharing updates on the expanded opportunities since our AI Day a year ago,” said Matt Murphy, Marvell’s Chairman and CEO. “This topic is central to our annual senior technical
+leadership conference in Santa Clara on June 17th and 18th, making it an ideal time to engage with the investment community through a focused
+webinar.”
+Reaffirming Midpoint of Fiscal First Quarter 2026 Revenue Outlook and Narrowing Guidance Range
+The Company also reaffirmed the midpoint of its revenue outlook for the first quarter of fiscal 2026, as previously provided on March 5, 2025, and
+announced a narrower guidance range. Net revenue is now expected to be approximately $1.875 billion, within a range of +/- 2%, compared to the prior range of +/- 5%.
+Forward-Looking Statements under the Private Securities Litigation Reform Act of 1995
+This press release contains forward-looking statements within the meaning of the federal securities laws that involve risks and uncertainties. Forward-looking
+statements include, without limitation, any statement that may predict, forecast, indicate or imply future events, results or achievements. Actual events, results or achievements may differ materially from those contemplated in this press release.
+Forward-looking statements are only predictions and are subject to risks, uncertainties and assumptions that are difficult to
+predict, including those described in the “Risk Factors” section of our Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q and other documents filed by us from time to time with the SEC. Forward-looking statements speak only as of the date they are made. Readers are cautioned not to put undue reliance on forward-looking statements,
+and no person assumes any obligation to update or revise any such forward-looking statements, whether as a result of new information, future events or otherwise.
+About Marvell
+To deliver the data infrastructure
+technology that connects the world, we’re building solutions on the most powerful foundation: our partnerships with our customers. Trusted by the world’s leading technology companies for over 25 years, we move, store, process and secure
+the world’s data with semiconductor solutions designed for our customers’ current needs and future ambitions. Through a process of deep collaboration and transparency, we’re ultimately changing the way tomorrow’s enterprise,
+cloud, automotive, and carrier architectures transform—for the better.
+For further information, contact:
+Ashish Saran
+Senior Vice President, Investor Relations
+408-222-0777
+ir@marvell.com

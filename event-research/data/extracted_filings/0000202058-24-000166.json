@@ -1,0 +1,200 @@
+{
+  "accession": "0000202058-24-000166",
+  "ticker": "LHX",
+  "company": "L3Harris Technologies, Inc.",
+  "filing_date": "2024-10-24",
+  "reporting_period": {
+    "value": "Q3 2024",
+    "period_end": "2024-09-27",
+    "source_text": "L3Harris Technologies Reports Strong Third Quarter 2024 Results ... (In millions) | September 27, 2024 | December 29, 2023"
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "On October 24, 2024, L3Harris Technologies, Inc. released its third quarter financial results in an earnings release."
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 5292,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "third quarter 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total company revenue",
+        "source_text": "Revenue | $5,292 | $4,915 | 8% | $15,802 | $14,079 | 12% | $21.1B - $21.3B (Prior: $21.0B - $21.3B)",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 21.1,
+        "high": 21.3,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Current full year 2024 guidance",
+        "source_text": "2024 revenue guidance range increased to $21.1B - $21.3B",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 2.10,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "Diluted earnings per share (EPS) of $2.10; non-GAAP diluted EPS of $3.34",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3.34,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted EPS",
+        "source_text": "Third quarter 2024 non-GAAP diluted EPS was $3.34, a 5% increase from third quarter 2023.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 12.95,
+        "high": 13.15,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Current full year 2024 non-GAAP diluted EPS guidance",
+        "source_text": "2024 non-GAAP diluted EPS guidance range increased to $12.95 - $13.15",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 9.4,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Operating margin",
+        "source_text": "Operating margin of 9.4%; adjusted segment operating margin of 15.7%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 15.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Adjusted segment operating margin, consolidated",
+        "source_text": "Operating margin of 9.4%; adjusted segment operating margin of 15.7%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -30,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "third quarter 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Change in operating margin",
+        "source_text": "Third quarter operating margin decreased 30 bps to 9.4%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 70,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "third quarter 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Change in adjusted segment operating margin",
+        "source_text": "Adjusted segment operating margin | 15.7% | 15.0% | 70 bps | 15.5% | 14.7% | 80 bps | ~15.5% (Prior: 15.2% - 15.4%)",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "raised",
+    "source_text": "2024 revenue guidance range increased to $21.1B - $21.3B",
+    "extraction_type": "explicit"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "revenue",
+      "period": "2024",
+      "previous_low": 21.0,
+      "previous_high": 21.3,
+      "new_low": 21.1,
+      "new_high": 21.3,
+      "unit": "billion",
+      "currency": "USD",
+      "source_text": "Revenue | $5,292 | $4,915 | 8% | $15,802 | $14,079 | 12% | $21.1B - $21.3B (Prior: $21.0B - $21.3B)",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "eps",
+      "period": "2024",
+      "previous_low": 12.85,
+      "previous_high": 13.15,
+      "new_low": 12.95,
+      "new_high": 13.15,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "Non-GAAP diluted EPS | $3.34 | $3.19 | 5% | $9.63 | $9.01 | 7% | $12.95 - $13.15 (Prior: $12.85 - $13.15)",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "adjusted segment operating margin",
+      "period": "2024",
+      "previous_low": 15.2,
+      "previous_high": 15.4,
+      "new_low": 15.5,
+      "new_high": 15.5,
+      "unit": "percent",
+      "currency": null,
+      "source_text": "Adjusted segment operating margin | 15.7% | 15.0% | 70 bps | 15.5% | 14.7% | 80 bps | ~15.5% (Prior: 15.2% - 15.4%)",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "On October 24, 2024, L3Harris Technologies, Inc. released its third quarter financial results in an earnings release."
+  },
+  "extraction_confidence": "high",
+  "notes": "For revenue and EPS only the low end of the 2024 range rose; the high ends are unchanged. The new margin guidance is a single approximate figure (~15.5%), entered as both low and high. The filing also gives a second adjusted EPS measure, pension adjusted non-GAAP diluted EPS of $2.94, which is not recorded as a separate fact. Orders of $7.2 billion are total quarterly orders, not a specific contract. Gross profit is not printed, so gross margin is null. The quarter-end date comes from the balance sheet header."
+}

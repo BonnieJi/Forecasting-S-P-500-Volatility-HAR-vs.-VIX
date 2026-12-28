@@ -1,0 +1,383 @@
+{
+  "accession": "0000813672-26-000044",
+  "ticker": "CDNS",
+  "company": "Cadence Design Systems, Inc.",
+  "filing_date": "2026-04-27",
+  "reporting_period": {
+    "value": "Q1 2026",
+    "period_end": "2026-03-31",
+    "source_text": "issued a press release announcing its financial results for the quarter ended March 31, 2026."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Cadence Reports First Quarter 2026 Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 1.474,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue of $1.474 billion, compared to revenue of $1.242 billion in Q1 2025",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 1.555,
+        "high": 1.595,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue outlook",
+        "source_text": "Q2 2026 Outlook • Revenue: $1.555 billion - $1.595 billion",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 6.125,
+        "high": 6.225,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue outlook",
+        "source_text": "Revenue in the range of $6.125 billion to $6.225 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.23,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "GAAP diluted net income per share of $1.23, compared to $1.00 in Q1 2025",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.96,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "Non-GAAP diluted net income per share of $1.96, compared to $1.57 in Q1 2025",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 1.07,
+        "high": 1.13,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Three Months Ending June 30, 2026 | Year Ending December 31, 2026 ... Diluted net income per share on a GAAP basis | $1.07 to $1.13 | $4.39 to $4.49",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 2.02,
+        "high": 2.08,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Three Months Ending June 30, 2026 | Year Ending December 31, 2026 ... Diluted net income per share on a non-GAAP basis† | $2.02 to $2.08 | $7.85 to $7.95",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 4.39,
+        "high": 4.49,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal year 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "GAAP diluted net income per share in the range of $4.39 to $4.49",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 7.85,
+        "high": 7.95,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal year 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Non-GAAP diluted net income per share in the range of $7.85 to $7.95",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 85.4,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP Gross Margin | 86.5% | 85.6% | 86.4% | 86.9% | 85.4%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 88.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP Gross Margin | 88.4% | 87.2% | 88.0% | 88.5% | 88.0%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -1.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "85.4% in Q1 2026 less 86.5% in Q1 2025",
+        "source_text": "GAAP Gross Margin | 86.5% | 85.6% | 86.4% | 86.9% | 85.4%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -0.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "88.0% in Q1 2026 less 88.4% in Q1 2025",
+        "source_text": "Non-GAAP Gross Margin | 88.4% | 87.2% | 88.0% | 88.5% | 88.0%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 29.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin of 29.3%, compared to 29.1% in Q1 2025",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 44.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin of 44.7%, compared to 41.7% in Q1 2025",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 0.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "29.3% in Q1 2026 less 29.1% in Q1 2025",
+        "source_text": "GAAP operating margin of 29.3%, compared to 29.1% in Q1 2025",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 3.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "44.7% in Q1 2026 less 41.7% in Q1 2025",
+        "source_text": "Non-GAAP operating margin of 44.7%, compared to 41.7% in Q1 2025",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 8.0,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Quarter-end backlog, described as a record",
+        "source_text": "Quarter-end backlog was $8.0 billion",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 4.0,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Revenue expected to be recognized in the next 12 months from remaining performance obligations; not total backlog",
+        "source_text": "revenue expected to be recognized in the next 12 months from remaining performance obligations was $4.0 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 0.2,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q1 2026 versus year-end 2025",
+        "basis": null,
+        "comparison": "qoq",
+        "description": "$8.0 billion at Q1 2026 less $7.8 billion at the end of 2025",
+        "source_text": "(In Billions) | 2022 | 2023 | 2024 | 2025 | Q1 2026 ... Backlog | $5.8 | $6.0 | $6.8 | $7.8 | $8.0",
+        "extraction_type": "calculated"
+      }
+    ]
+  },
+  "guidance_direction": {
+    "value": "mixed",
+    "source_text": "Raising 2026 Revenue Outlook to ~17% YoY Growth ... GAAP EPS | $4.06 | $4.95 - $5.05 | $4.39 - $4.49 ... Non-GAAP EPS | $7.14 | $8.05 - $8.15 | $7.85 - $7.95",
+    "extraction_type": "calculated"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "revenue",
+      "period": "fiscal year 2026",
+      "previous_low": 5900,
+      "previous_high": 6000,
+      "new_low": 6125,
+      "new_high": 6225,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Total Revenue ($ Millions) | $5,297 | $5,900 - $6,000 | $6,125 - $6,225",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "eps (GAAP)",
+      "period": "fiscal year 2026",
+      "previous_low": 4.95,
+      "previous_high": 5.05,
+      "new_low": 4.39,
+      "new_high": 4.49,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "GAAP EPS | $4.06 | $4.95 - $5.05 | $4.39 - $4.49",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "eps (non-GAAP)",
+      "period": "fiscal year 2026",
+      "previous_low": 8.05,
+      "previous_high": 8.15,
+      "new_low": 7.85,
+      "new_high": 7.95,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "Non-GAAP EPS | $7.14 | $8.05 - $8.15 | $7.85 - $7.95",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "operating margin (GAAP)",
+      "period": "fiscal year 2026",
+      "previous_low": 31.75,
+      "previous_high": 32.75,
+      "new_low": 27.5,
+      "new_high": 28.5,
+      "unit": "percent",
+      "currency": null,
+      "source_text": "GAAP Operating Margin | 28.2% | 31.75% - 32.75% | 27.5% - 28.5%",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "operating margin (non-GAAP)",
+      "period": "fiscal year 2026",
+      "previous_low": 44.75,
+      "previous_high": 45.75,
+      "new_low": 43.5,
+      "new_high": 44.5,
+      "unit": "percent",
+      "currency": null,
+      "source_text": "Non-GAAP Operating Margin | 44.6% | 44.75% - 45.75% | 43.5% - 44.5%",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "cash flow from operations",
+      "period": "fiscal year 2026",
+      "previous_low": 2000,
+      "previous_high": 2000,
+      "new_low": 1875,
+      "new_high": 1975,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Cash Flow from Operations ($ Millions) | $1,729 | ~$2,000 | $1,875 - $1,975",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "Cadence (Nasdaq: CDNS) today announced results for the first quarter of 2026."
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance direction is mixed. The headline mentions only the raised revenue outlook, but the previous/current table shows full-year GAAP and non-GAAP EPS, both operating margins and operating cash flow were lowered. The previous cash flow outlook was a single approximate figure (~$2,000 million), entered as both low and high. The filing mentions the close of the Hexagon D&E acquisition but does not say how much of the outlook change comes from it. The filing also guides Q2 2026 operating margin (GAAP 28.5% - 29.5%, non-GAAP 44.5% - 45.5%), which has no field here."
+}

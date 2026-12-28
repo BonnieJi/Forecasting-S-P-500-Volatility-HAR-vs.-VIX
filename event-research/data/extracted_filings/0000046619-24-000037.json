@@ -1,0 +1,124 @@
+{
+  "accession": "0000046619-24-000037",
+  "ticker": "HEI",
+  "company": "HEICO Corporation",
+  "filing_date": "2024-05-28",
+  "reporting_period": {
+    "value": "second quarter of fiscal 2024",
+    "period_end": "2024-04-30",
+    "source_text": "issued a press release announcing its results of operations for the three and six months ended April 30, 2024."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "HEICO CORPORATION REPORTS RECORD NET SALES (UP 39%), OPERATING INCOME (UP 33%) AND NET INCOME (UP 17%) FOR THE SECOND QUARTER OF FISCAL 2024"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 955.4,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "second quarter of fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Consolidated net sales",
+        "source_text": "Net sales increased 39% to a record $955.4 million in the second quarter of fiscal 2024, up from $687.8 million in the second quarter of fiscal 2023.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": 0.88,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "second quarter of fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share attributable to HEICO shareholders",
+        "source_text": "an increase in net income of 17% to a record $123.1 million, or $.88 per diluted share, in the second quarter of fiscal 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 38.92,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Calculated as (net sales - cost of sales) / net sales; consolidated gross margin is not printed in the filing",
+        "source_text": "Net sales | $955,395 | $687,841 ... Cost of sales | 583,600 | 421,329",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 0.17,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated from net sales and cost of sales: 38.92% in Q2 fiscal 2024 versus 38.75% in Q2 fiscal 2023",
+        "source_text": "Net sales | $955,395 | $687,841 ... Cost of sales | 583,600 | 421,329",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 21.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Consolidated operating margin",
+        "source_text": "The Company's consolidated operating margin was 21.9% in the second quarter of fiscal 2024, as compared to 22.8% in the second quarter of fiscal 2023.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -0.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated as 21.9% minus 22.8%, both printed",
+        "source_text": "The Company's consolidated operating margin was 21.9% in the second quarter of fiscal 2024, as compared to 22.8% in the second quarter of fiscal 2023.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "As we look ahead to the remainder of fiscal 2024, we continue to anticipate net sales growth in both the Flight Support Group and the Electronic Technologies Group",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "today reported an increase in net income of 17% to a record $123.1 million, or $.88 per diluted share, in the second quarter of fiscal 2024"
+  },
+  "extraction_confidence": "high",
+  "notes": "The outlook is qualitative only (continued net sales growth and strong cash flow from operations for fiscal 2024), with no figures. The wording 'we continue to anticipate' could be read as maintained, but no guidance measure is stated, so direction is marked unclear. Gross margin is not printed and was calculated from net sales and cost of sales."
+}

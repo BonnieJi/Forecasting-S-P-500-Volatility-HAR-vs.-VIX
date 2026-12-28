@@ -1,0 +1,291 @@
+{
+  "accession": "0001628280-25-035502",
+  "ticker": "LMT",
+  "company": "Lockheed Martin Corporation",
+  "filing_date": "2025-07-22",
+  "reporting_period": {
+    "value": "Second Quarter 2025",
+    "period_end": "2025-06-29",
+    "source_text": "On July 22, 2025, Lockheed Martin Corporation issued a news release reporting its financial results for the quarter ended June 29, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Lockheed Martin Reports Second Quarter 2025 Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 18155,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Sales",
+        "source_text": "Sales | $18,155 | $18,122 | $36,118 | $35,317",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 73750,
+        "high": 74750,
+        "unit": "million",
+        "currency": "USD",
+        "period": "full year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "2025 outlook for sales, current update; range is marked approximate",
+        "source_text": "Sales | ~$73,750 - $74,750 | ~$73,750 - $74,750",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.46,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share, including $5.83 per share of program losses and other charges",
+        "source_text": "Diluted earnings per share | $1.46 | $6.85 | $8.75 | $13.24",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 21.70,
+        "high": 22.00,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "full year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "2025 outlook for diluted earnings per share, current update; range is marked approximate",
+        "source_text": "Diluted earnings per share | ~$21.70 - $22.00 | ~$27.00 - $27.30",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 4.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Gross profit divided by sales; not printed in the filing",
+        "source_text": "Sales | $18,155 | $18,122 | $36,118 | $35,317 ... Gross profit | 734 | 2,130 | 3,057 | 4,123",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -7.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated from unrounded gross margins for the quarters ended June 29, 2025 and June 30, 2024",
+        "source_text": "Sales | $18,155 | $18,122 | $36,118 | $35,317 ... Gross profit | 734 | 2,130 | 3,057 | 4,123",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 4.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total consolidated operating margin",
+        "source_text": "Total consolidated operating margin | 4.1% | 11.9% | 8.6% | 11.8%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Total business segment operating margin, which excludes unallocated items",
+        "source_text": "Total business segment operating margin | 3.1% | 11.3% | 7.4% | 10.7%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -7.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Total consolidated operating margin versus the quarter ended June 30, 2024",
+        "source_text": "Total consolidated operating margin | 4.1% | 11.9% | 8.6% | 11.8%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -8.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Total business segment operating margin versus the quarter ended June 30, 2024",
+        "source_text": "Total business segment operating margin | 3.1% | 11.3% | 7.4% | 10.7%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 166530,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "June 29, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total backlog",
+        "source_text": "Total backlog | $166,530 | $176,040",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": -9510,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "June 29, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Change in total backlog from Dec. 31, 2024 to June 29, 2025 (six months, neither year-over-year nor quarter-over-quarter)",
+        "source_text": "Total backlog | $166,530 | $176,040",
+        "extraction_type": "calculated"
+      }
+    ]
+  },
+  "guidance_direction": {
+    "value": "lowered",
+    "source_text": "Diluted earnings per share | ~$21.70 - $22.00 | ~$27.00 - $27.30",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "revenue",
+      "period": "full year 2025",
+      "previous_low": 73750,
+      "previous_high": 74750,
+      "new_low": 73750,
+      "new_high": 74750,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Sales | ~$73,750 - $74,750 | ~$73,750 - $74,750",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "eps",
+      "period": "full year 2025",
+      "previous_low": 27.00,
+      "previous_high": 27.30,
+      "new_low": 21.70,
+      "new_high": 22.00,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "Diluted earnings per share | ~$21.70 - $22.00 | ~$27.00 - $27.30",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "business segment operating profit (non-GAAP)",
+      "period": "full year 2025",
+      "previous_low": 8100,
+      "previous_high": 8200,
+      "new_low": 6600,
+      "new_high": 6700,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Business segment operating profit 1 | ~$6,600 - $6,700 | ~$8,100 - $8,200",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "consolidated operating profit (GAAP)",
+      "period": "full year 2025",
+      "previous_low": 8915,
+      "previous_high": 9015,
+      "new_low": 7530,
+      "new_high": 7630,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Consolidated operating profit (GAAP) | ~$7,530 - $7,630 | ~$8,915 - $9,015",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "cash from operations",
+      "period": "full year 2025",
+      "previous_low": 8500,
+      "previous_high": 8700,
+      "new_low": 8500,
+      "new_high": 8700,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Cash from operations | ~$8,500 - $8,700 | ~$8,500 - $8,700",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "capital expenditures",
+      "period": "full year 2025",
+      "previous_low": 1900,
+      "previous_high": 1900,
+      "new_low": 1900,
+      "new_high": 1900,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Capital expenditures | ~$1,900 | ~$1,900",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "free cash flow (non-GAAP)",
+      "period": "full year 2025",
+      "previous_low": 6600,
+      "previous_high": 6800,
+      "new_low": 6600,
+      "new_high": 6800,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Free cash flow 1 | ~$6,600 - $6,800 | ~$6,600 - $6,800",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "Lockheed Martin Corporation [NYSE: LMT] today reported second quarter 2025 sales of $18.2 billion, compared to $18.1 billion in the second quarter of 2024."
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance direction is ambiguous: sales, cash from operations, capital expenditures and free cash flow were maintained, while EPS and operating profit were lowered. No measure shown was raised, so it is labelled lowered rather than mixed. The filing states the $5.83 per share impact of program losses and other charges but gives no adjusted EPS, so none is reported. The CEO quote says the U.S. Army has awarded more than $1 billion in missile-related contracts so far; this is a cumulative total over several contracts, not a specific award, so contract_order_value is null. The non-GAAP operating margin is the total business segment operating margin."
+}

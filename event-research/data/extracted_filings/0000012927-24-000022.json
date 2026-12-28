@@ -1,0 +1,136 @@
+{
+  "accession": "0000012927-24-000022",
+  "ticker": "BA",
+  "company": "The Boeing Company",
+  "filing_date": "2024-04-24",
+  "reporting_period": {
+    "value": "first quarter of 2024",
+    "period_end": "2024-03-31",
+    "source_text": "The Boeing Company issued a press release reporting its financial results for the first quarter of 2024. ... Three months ended March 31"
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Boeing Reports First Quarter Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 16569,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter of 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total company revenues",
+        "source_text": "Revenues | $16,569 | $17,921 | (8)%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": -0.56,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter of 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted loss per share",
+        "source_text": "Diluted loss per share (GAAP) | ($0.56) | ($0.69)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -1.13,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter of 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Core loss per share",
+        "source_text": "Core loss per share (non-GAAP) | ($1.13) | ($1.27)",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": -0.5,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Company-wide operating margin",
+        "source_text": "Operating margins (GAAP) | (0.5)% | (0.8)%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -2.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Company-wide core operating margin",
+        "source_text": "Core operating margins (non-GAAP) | (2.3)% | (2.5)%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 528749,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "March 31, 2024",
+        "basis": null,
+        "comparison": null,
+        "description": "Total company backlog, made up of contractual backlog of $505,918 million and unobligated backlog of $22,831 million",
+        "source_text": "Total backlog | $528,749 | $520,195",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 8554,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "March 31, 2024 versus December 31, 2023",
+        "basis": null,
+        "comparison": "qoq",
+        "description": "Increase in total company backlog, 528,749 less 520,195",
+        "source_text": "Total backlog (Dollars in millions) | March 31 2024 | December 31 2023 ... Total backlog | $528,749 | $520,195",
+        "extraction_type": "calculated"
+      }
+    ]
+  },
+  "guidance_direction": {
+    "value": "not_disclosed",
+    "source_text": null,
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "On April 24, 2024, The Boeing Company issued a press release reporting its financial results for the first quarter of 2024."
+  },
+  "extraction_confidence": "high",
+  "notes": "The filing marks the change in GAAP and core operating margins as NM, so operating_margin_change is null even though both periods are printed. No gross profit or gross margin is labelled; the income statement only shows an unlabelled subtotal of 1,876 after total costs and expenses, so gross margin is null. Orders and awards (for example 125 net commercial orders, 17 P-8A aircraft, 17 F/A-18s) are given in units with no dollar value. No numeric financial guidance is given."
+}

@@ -1,0 +1,124 @@
+{
+  "accession": "0001652044-26-000012",
+  "ticker": "GOOGL",
+  "company": "Alphabet Inc.",
+  "filing_date": "2026-02-04",
+  "reporting_period": {
+    "value": "Q4 2025",
+    "period_end": "2025-12-31",
+    "source_text": "today announced financial results for the quarter ended December 31, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Alphabet Announces Fourth Quarter and Fiscal Year 2025 Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 113828,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q4 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total consolidated revenues",
+        "source_text": "Revenues | $96,469 | $113,828 | $350,018 | $402,836",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": 2.82,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "Diluted net income per share | $2.15 | $2.82 | $8.04 | $10.81",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 59.79,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Calculated as (revenues - cost of revenues) / revenues; gross margin is not printed in the filing",
+        "source_text": "Revenues | $96,469 | $113,828 | $350,018 | $402,836 ... Cost of revenues | 40,613 | 45,766 | 146,306 | 162,535",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 1.89,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q4 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated from revenues and cost of revenues: 59.79% in Q4 2025 versus 57.90% in Q4 2024",
+        "source_text": "Revenues | $96,469 | $113,828 | $350,018 | $402,836 ... Cost of revenues | 40,613 | 45,766 | 146,306 | 162,535",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 31.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Operating margin; operating income included a $2.1 billion employee compensation charge for Waymo",
+        "source_text": "Consolidated Alphabet operating income increased 16% and operating margin was 31.6%.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -0.54,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q4 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated from operating income and revenues: 31.57% in Q4 2025 versus 32.11% in Q4 2024; the change is not printed in the filing",
+        "source_text": "Revenues | $96,469 | $113,828 | $350,018 | $402,836 ... Income from operations | 30,972 | 35,934 | 112,390 | 129,039",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "our 2026 CapEx investments are anticipated to be in the range of $175 to $185 billion.",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "today announced financial results for the quarter ended December 31, 2025."
+  },
+  "extraction_confidence": "high",
+  "notes": "The only numeric guidance is 2026 CapEx of $175 to $185 billion; there is no revenue or EPS guidance. The filing shows no earlier 2026 CapEx range, so direction is unclear. The highlights table rounds operating margin to 32% for both Q4 2024 and Q4 2025, so the year-over-year change was calculated from the unrounded rows. Gross margin is not printed and was calculated from revenues and cost of revenues."
+}

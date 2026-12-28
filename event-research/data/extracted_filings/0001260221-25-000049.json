@@ -1,0 +1,211 @@
+{
+  "accession": "0001260221-25-000049",
+  "ticker": "TDG",
+  "company": "TransDigm Group Incorporated",
+  "filing_date": "2025-08-05",
+  "reporting_period": {
+    "value": "third quarter of fiscal 2025",
+    "period_end": "2025-06-28",
+    "source_text": "today reported results for the third quarter ended June 28, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "TransDigm Group Reports Fiscal 2025 Third Quarter Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 2237,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "third quarter ended June 28, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "Net sales of $2,237 million, up 9% from $2,046 million in the prior year's quarter;",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 8760,
+        "high": 8820,
+        "unit": "million",
+        "currency": "USD",
+        "period": "fiscal 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "Net sales are anticipated to be in the range of $8,760 million to $8,820 million compared with $7,940 million in fiscal 2024, an increase of 10.7% at the midpoint;",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 8.47,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter ended June 28, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Basic and diluted earnings per share",
+        "source_text": "Earnings per share—Basic and diluted | $8.47 | $7.96 | $24.31 | $19.81",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 9.6,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter ended June 28, 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Adjusted earnings per share",
+        "source_text": "Adjusted earnings per share of $9.60, up 7% from $9.00 in the prior year's quarter; and",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 32.39,
+        "high": 33.21,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP earnings per share",
+        "source_text": "Earnings per share is expected to be in the range of $32.39 to $33.21 per share based upon weighted average shares outstanding of 58.175 million shares",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 36.33,
+        "high": 37.15,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Adjusted earnings per share",
+        "source_text": "Adjusted earnings per share is expected to be in the range of $36.33 to $37.15 per share compared with $33.99 per share in fiscal 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 59.54,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter ended June 28, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Gross profit of 1,332 divided by net sales of 2,237 (in millions)",
+        "source_text": "NET SALES | $2,237 | $2,046 | $6,394 | $5,754 ... GROSS PROFIT | 1,332 | 1,220 | 3,841 | 3,413",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 46.45,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter ended June 28, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Income from operations of 1,039 divided by net sales of 2,237 (in millions)",
+        "source_text": "NET SALES | $2,237 | $2,046 | $6,394 | $5,754 ... INCOME FROM OPERATIONS | 1,039 | 934 | 3,004 | 2,588",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "mixed",
+    "source_text": "At the mid-point we are decreasing sales guidance by $60 million, and increasing EBITDA As Defined guidance by $40 million and adjusted earnings per share guidance by $0.27 per share.",
+    "extraction_type": "explicit"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "revenue",
+      "period": "fiscal 2025",
+      "previous_low": 8750,
+      "previous_high": 8950,
+      "new_low": 8760,
+      "new_high": 8820,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Net Sales | $8,760 to $8,820 | $8,750 to $8,950 | $(60)",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "GAAP net income",
+      "period": "fiscal 2025",
+      "previous_low": 1925,
+      "previous_high": 2037,
+      "new_low": 1932,
+      "new_high": 1980,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "GAAP Net Income | $1,932 to $1,980 | $1,925 to $2,037 | $(25)",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "GAAP eps",
+      "period": "fiscal 2025",
+      "previous_low": 32.27,
+      "previous_high": 34.19,
+      "new_low": 32.39,
+      "new_high": 33.21,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "GAAP Earnings Per Share | $32.39 to $33.21 | $32.27 to $34.19 | $(0.43)",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "EBITDA As Defined",
+      "period": "fiscal 2025",
+      "previous_low": 4615,
+      "previous_high": 4755,
+      "new_low": 4695,
+      "new_high": 4755,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "EBITDA As Defined | $4,695 to $4,755 | $4,615 to $4,755 | $40",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "adjusted eps",
+      "period": "fiscal 2025",
+      "previous_low": 35.51,
+      "previous_high": 37.43,
+      "new_low": 36.33,
+      "new_high": 37.15,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "Adjusted Earnings Per Share | $36.33 to $37.15 | $35.51 to $37.43 | $0.27",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "today reported results for the third quarter ended June 28, 2025."
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance is mixed at the midpoint: sales, GAAP net income and GAAP EPS were lowered, while EBITDA As Defined and adjusted EPS were raised. Most ranges were narrowed, so the low end rose even where the midpoint fell. The company's headline margin is EBITDA As Defined margin (54.4%, up approximately 110 basis points), which is not a gross or operating margin and is not listed as one. Gross and operating margins are not printed and were calculated. The Simmonds and Servotronics amounts are acquisition prices, not contracts or orders."
+}

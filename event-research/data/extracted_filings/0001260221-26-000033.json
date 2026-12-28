@@ -1,0 +1,54 @@
+{
+  "accession": "0001260221-26-000033",
+  "ticker": "TDG",
+  "company": "TransDigm Group Incorporated",
+  "filing_date": "2026-04-14",
+  "reporting_period": {
+    "value": "thirteen-week period ended March 28, 2026",
+    "period_end": "2026-03-28",
+    "source_text": "TransDigm Group is providing the below selected preliminary results for the thirteen-week period ended March 28, 2026."
+  },
+  "event_category": {
+    "value": "preliminary_results",
+    "source_text": "TransDigm Group is providing the below selected preliminary results for the thirteen-week period ended March 28, 2026. These results are unaudited estimates, while TransDigm Group finalizes its financial results for the same period."
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 2542.5,
+        "low": 2540,
+        "high": 2545,
+        "unit": "million",
+        "currency": "USD",
+        "period": "thirteen-week period ended March 28, 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Preliminary, unaudited net sales range; value is the midpoint",
+        "source_text": "Net sales of approximately $2,540 million to $2,545 million; and",
+        "extraction_type": "calculated"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": null,
+    "eps_guidance": null,
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": null,
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "not_disclosed",
+    "source_text": null,
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "is hereby furnishing the following information regarding its business, which has not been previously reported"
+  },
+  "extraction_confidence": "high",
+  "notes": "The filing also gives preliminary EBITDA As Defined (non-GAAP) of approximately $1,330 million to $1,335 million, which has no field here. The preliminary figures are for a completed quarter, so they are treated as actual results, not guidance. The filing also announces a planned $1,250 million debt offering, about $800 million of share repurchases completed in March 2026, and funding for the Stellant Systems acquisition; none of these is a contract or order."
+}

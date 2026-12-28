@@ -1,0 +1,282 @@
+{
+  "accession": "0001835632-26-000014",
+  "ticker": "MRVL",
+  "company": "Marvell Technology, Inc.",
+  "filing_date": "2026-05-27",
+  "reporting_period": {
+    "value": "first quarter of fiscal year 2027",
+    "period_end": "2026-05-02",
+    "source_text": "On May 27, 2026, Marvell Technology, Inc. (“Marvell”) issued a press release reporting its financial results for the first quarter of fiscal year 2027 ended May 2, 2026."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Marvell Technology, Inc. Reports First Quarter of Fiscal Year 2027"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 2.418,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Net revenue for the first quarter of fiscal 2027 was $2.418 billion, $18.0 million above the mid-point of the Company’s guidance provided on March 5, 2026.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 2.700,
+        "low": 2.565,
+        "high": 2.835,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Second Quarter of Fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Low and high are calculated from +/- 5%. The outlook table shows the same figure for non-GAAP net revenue.",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... Net revenue is expected to be $2.700 billion +/- 5%.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.04,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "GAAP net income for the first quarter of fiscal 2027 was $34.5 million, or $0.04 per diluted share.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.80,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "Non-GAAP net income for the first quarter of fiscal 2027 was $718.0 million, or $0.80 per diluted share.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": 0.37,
+        "low": 0.32,
+        "high": 0.42,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Second Quarter of Fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS. Low and high are calculated from +/- $0.05.",
+        "source_text": "GAAP diluted net income per share is expected to be $0.37 +/- $0.05 per share.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.93,
+        "low": 0.88,
+        "high": 0.98,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Second Quarter of Fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted EPS. Low and high are calculated from +/- $0.05.",
+        "source_text": "Non-GAAP diluted net income per share is expected to be $0.93 +/- $0.05 per share.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 52.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Q1 Gross Margin: 52.1% GAAP gross margin; 58.9% non-GAAP gross margin",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 58.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Q1 Gross Margin: 52.1% GAAP gross margin; 58.9% non-GAAP gross margin",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 1.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "52.1% less 50.3%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... GAAP gross margin | 52.1% | 51.7% | 50.3%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "52.1% less 51.7%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... GAAP gross margin | 52.1% | 51.7% | 50.3%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -0.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "58.9% less 59.8%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... Non-GAAP gross margin | 58.9% | 59.0% | 59.8%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -0.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "58.9% less 59.0%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... Non-GAAP gross margin | 58.9% | 59.0% | 59.8%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 14.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin | 14.0% | 18.2% | 14.3%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 35.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin | 35.0% | 35.7% | 34.2%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -0.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "14.0% less 14.3%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... GAAP operating margin | 14.0% | 18.2% | 14.3%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -4.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "14.0% less 18.2%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... GAAP operating margin | 14.0% | 18.2% | 14.3%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "35.0% less 34.2%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... Non-GAAP operating margin | 35.0% | 35.7% | 34.2%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -0.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "35.0% less 35.7%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... Non-GAAP operating margin | 35.0% | 35.7% | 34.2%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "raised",
+    "source_text": "we are significantly raising Marvell’s revenue outlook for both fiscal 2027 and fiscal 2028 compared with the guidance we provided last quarter.",
+    "extraction_type": "explicit"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "today reported financial results for the first quarter of fiscal year 2027."
+  },
+  "extraction_confidence": "high",
+  "notes": "Raised applies to the fiscal 2027 and fiscal 2028 revenue outlook, for which the filing gives no figures, old or new. The numeric guidance is for Q2 fiscal 2027 only, and the filing does not say whether that was raised. Q2 gross margin guidance (GAAP 52.1% to 53.1%, non-GAAP 58.25% to 59.25%) has no field in the schema. AI-related bookings are mentioned without an amount."
+}

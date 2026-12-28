@@ -1,0 +1,255 @@
+{
+  "accession": "0001437749-24-014156",
+  "ticker": "MPWR",
+  "company": "Monolithic Power Systems, Inc.",
+  "filing_date": "2024-05-01",
+  "reporting_period": {
+    "value": "First Quarter Ended March 31, 2024",
+    "period_end": "2024-03-31",
+    "source_text": "On May 1, 2024, Monolithic Power Systems, Inc. (the “Company”) issued a press release regarding its financial results for the quarter ended March 31, 2024."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Results for the First Quarter Ended March 31, 2024"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 457.9,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue was $457.9 million for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 480.0,
+        "high": 500.0,
+        "unit": "million",
+        "currency": "USD",
+        "period": "second quarter ending June 30, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue in the range of $480.0 million to $500.0 million.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.89,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "GAAP net income was $92.5 million and $1.89 per diluted share for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 2.81,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted net income per share",
+        "source_text": "Non-GAAP net income (1) was $137.5 million and $2.81 per diluted share for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 55.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP gross margin",
+        "source_text": "GAAP gross margin was 55.1% for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 55.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP gross margin",
+        "source_text": "Non-GAAP gross margin (1) was 55.7% for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -0.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "GAAP gross margin versus Q4'23",
+        "source_text": "Gross Margin | 55.1% | 55.3% | 57.4% | Down 0.2 pts | Down 2.3 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -2.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "GAAP gross margin versus Q1'23",
+        "source_text": "Gross Margin | 55.1% | 55.3% | 57.4% | Down 0.2 pts | Down 2.3 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "Non-GAAP gross margin versus Q4'23; printed as flat",
+        "source_text": "Gross Margin | 55.7% | 55.7% | 57.7% | Flat | Down 2.0 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -2.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Non-GAAP gross margin versus Q1'23",
+        "source_text": "Gross Margin | 55.7% | 55.7% | 57.7% | Flat | Down 2.0 pts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 20.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP operating margin",
+        "source_text": "Operating Margin | 20.9% | 24.1% | 27.6% | Down 3.2 pts | Down 6.7 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 33.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP operating margin",
+        "source_text": "Operating Margin | 33.1% | 34.4% | 36.4% | Down 1.3 pts | Down 3.3 pts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -3.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "GAAP operating margin versus Q4'23",
+        "source_text": "Operating Margin | 20.9% | 24.1% | 27.6% | Down 3.2 pts | Down 6.7 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -6.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "GAAP operating margin versus Q1'23",
+        "source_text": "Operating Margin | 20.9% | 24.1% | 27.6% | Down 3.2 pts | Down 6.7 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -1.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "Non-GAAP operating margin versus Q4'23",
+        "source_text": "Operating Margin | 33.1% | 34.4% | 36.4% | Down 1.3 pts | Down 3.3 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -3.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Non-GAAP operating margin versus Q1'23",
+        "source_text": "Operating Margin | 33.1% | 34.4% | 36.4% | Down 1.3 pts | Down 3.3 pts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "Revenue in the range of $480.0 million to $500.0 million.",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "today announced financial results for the quarter ended March 31, 2024."
+  },
+  "extraction_confidence": "high",
+  "notes": "The filing gives second quarter 2024 guidance but shows no previous guidance for that quarter, so the direction is unclear. It also guides second quarter gross margin (GAAP 55.1% to 55.7%, non-GAAP 55.4% to 56.0%) and operating expenses, which have no field here. No EPS guidance is given. Margin changes and operating margins come from the Exhibit 99.2 earnings commentary."
+}

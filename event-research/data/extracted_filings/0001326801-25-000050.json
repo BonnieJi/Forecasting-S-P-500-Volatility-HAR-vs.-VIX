@@ -1,0 +1,163 @@
+{
+  "accession": "0001326801-25-000050",
+  "ticker": "META",
+  "company": "Meta Platforms, Inc.",
+  "filing_date": "2025-04-30",
+  "reporting_period": {
+    "value": "First Quarter 2025",
+    "period_end": "2025-03-31",
+    "source_text": "Meta Platforms, Inc. (Nasdaq: META) today reported financial results for the quarter ended March 31, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Meta Reports First Quarter 2025 Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 42314,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue | $42,314 | $36,455 | 16%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 42.5,
+        "high": 45.5,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "second quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue; assumes foreign currency is an approximately 1% tailwind to year-over-year growth",
+        "source_text": "We expect second quarter 2025 total revenue to be in the range of $42.5-45.5 billion.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 6.43,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share",
+        "source_text": "Diluted earnings per share (EPS) | $6.43 | $4.71 | 37%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 82.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Revenue less cost of revenue, divided by revenue; neither gross profit nor gross margin is printed in the filing",
+        "source_text": "Revenue | $42,314 | $36,455 ... Cost of revenue | 7,572 | 6,640",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 0.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated gross margin of 82.1% versus 81.8% in the first quarter of 2024",
+        "source_text": "Revenue | $42,314 | $36,455 ... Cost of revenue | 7,572 | 6,640",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 41,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Operating margin",
+        "source_text": "Operating margin | 41% | 38%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Difference between the printed whole-percent margins; about 3.6 points if worked out from unrounded income from operations and revenue",
+        "source_text": "Operating margin | 41% | 38%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "mixed",
+    "source_text": "We expect full year 2025 total expenses to be in the range of $113-118 billion, lowered from our prior outlook of $114-119 billion. ... We anticipate our full year 2025 capital expenditures, including principal payments on finance leases, will be in the range of $64-72 billion, increased from our prior outlook of $60-65 billion.",
+    "extraction_type": "explicit"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "total expenses",
+      "period": "full year 2025",
+      "previous_low": 114,
+      "previous_high": 119,
+      "new_low": 113,
+      "new_high": 118,
+      "unit": "billion",
+      "currency": "USD",
+      "source_text": "We expect full year 2025 total expenses to be in the range of $113-118 billion, lowered from our prior outlook of $114-119 billion.",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "capital expenditures, including principal payments on finance leases",
+      "period": "full year 2025",
+      "previous_low": 60,
+      "previous_high": 65,
+      "new_low": 64,
+      "new_high": 72,
+      "unit": "billion",
+      "currency": "USD",
+      "source_text": "We anticipate our full year 2025 capital expenditures, including principal payments on finance leases, will be in the range of $64-72 billion, increased from our prior outlook of $60-65 billion.",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "Meta Platforms, Inc. (Nasdaq: META) today reported financial results for the quarter ended March 31, 2025."
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance direction is mixed because the expense outlook was lowered and the capital expenditure outlook was raised; both are spending measures. The filing shows no previous second quarter 2025 revenue guidance, so the direction of revenue guidance is unknown. The filing also gives non-GAAP revenue excluding foreign exchange effect of $43,551 million, which is not listed as a revenue fact."
+}

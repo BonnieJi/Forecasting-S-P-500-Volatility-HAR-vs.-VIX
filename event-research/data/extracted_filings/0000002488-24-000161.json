@@ -1,0 +1,49 @@
+{
+  "accession": "0000002488-24-000161",
+  "ticker": "AMD",
+  "company": "Advanced Micro Devices, Inc.",
+  "filing_date": "2024-10-29",
+  "reporting_period": {"value": "third quarter of 2024", "period_end": "2024-09-28", "source_text": "announced its financial results for its third quarter ended September 28, 2024"},
+  "event_category": {"value": "earnings_release", "source_text": "AMD Reports Third Quarter 2024 Financial Results"},
+  "facts": {
+    "revenue_actual": [
+      {"value": 6819, "low": null, "high": null, "unit": "million", "currency": "USD", "period": "Q3 2024", "basis": "GAAP", "comparison": null, "description": null, "source_text": "Revenue ($M) | $6,819 | $5,800 | Up 18% | $5,835 | Up 17%", "extraction_type": "explicit"}
+    ],
+    "revenue_guidance": [
+      {"value": 7.5, "low": 7.2, "high": 7.8, "unit": "billion", "currency": "USD", "period": "fourth quarter of 2024", "basis": "GAAP", "comparison": null, "description": "Approximately $7.5 billion, plus or minus $300 million; low and high calculated", "source_text": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million.", "extraction_type": "calculated"}
+    ],
+    "eps_actual": [
+      {"value": 0.47, "low": null, "high": null, "unit": "per_share", "currency": "USD", "period": "Q3 2024", "basis": "GAAP", "comparison": null, "description": "Diluted earnings per share", "source_text": "Diluted earnings per share | $0.47 | $0.18 | Up 161% | $0.16 | Up 194%", "extraction_type": "explicit"},
+      {"value": 0.92, "low": null, "high": null, "unit": "per_share", "currency": "USD", "period": "Q3 2024", "basis": "non-GAAP", "comparison": null, "description": "Non-GAAP diluted earnings per share", "source_text": "Diluted earnings per share | $0.92 | $0.70 | Up 31% | $0.69 | Up 33%", "extraction_type": "explicit"}
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {"value": 50, "low": null, "high": null, "unit": "percent", "currency": null, "period": "Q3 2024", "basis": "GAAP", "comparison": null, "description": null, "source_text": "GAAP gross margin | 50% | 49% | 47%", "extraction_type": "explicit"},
+      {"value": 54, "low": null, "high": null, "unit": "percent", "currency": null, "period": "Q3 2024", "basis": "non-GAAP", "comparison": null, "description": null, "source_text": "Non-GAAP gross margin | 54% | 53% | 51%", "extraction_type": "explicit"}
+    ],
+    "gross_margin_change": [
+      {"value": 3, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q3 2024", "basis": "GAAP", "comparison": "yoy", "description": null, "source_text": "Gross margin | 50% | 47% | Up 3 ppts | 49% | Up 1 ppt", "extraction_type": "explicit"},
+      {"value": 1, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q3 2024", "basis": "GAAP", "comparison": "qoq", "description": null, "source_text": "Gross margin | 50% | 47% | Up 3 ppts | 49% | Up 1 ppt", "extraction_type": "explicit"},
+      {"value": 3, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q3 2024", "basis": "non-GAAP", "comparison": "yoy", "description": null, "source_text": "Gross margin | 54% | 51% | Up 3 ppts | 53% | Up 1 ppt", "extraction_type": "explicit"},
+      {"value": 1, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q3 2024", "basis": "non-GAAP", "comparison": "qoq", "description": null, "source_text": "Gross margin | 54% | 51% | Up 3 ppts | 53% | Up 1 ppt", "extraction_type": "explicit"}
+    ],
+    "operating_margin_actual": [
+      {"value": 11, "low": null, "high": null, "unit": "percent", "currency": null, "period": "Q3 2024", "basis": "GAAP", "comparison": null, "description": null, "source_text": "GAAP operating margin | 11% | 5% | 4%", "extraction_type": "explicit"},
+      {"value": 25, "low": null, "high": null, "unit": "percent", "currency": null, "period": "Q3 2024", "basis": "non-GAAP", "comparison": null, "description": null, "source_text": "Non-GAAP operating margin | 25% | 22% | 22%", "extraction_type": "explicit"}
+    ],
+    "operating_margin_change": [
+      {"value": 7, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q3 2024", "basis": "GAAP", "comparison": "yoy", "description": null, "source_text": "Operating margin | 11% | 4% | Up 7 ppts | 5% | Up 6 ppts", "extraction_type": "explicit"},
+      {"value": 6, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q3 2024", "basis": "GAAP", "comparison": "qoq", "description": null, "source_text": "Operating margin | 11% | 4% | Up 7 ppts | 5% | Up 6 ppts", "extraction_type": "explicit"},
+      {"value": 3, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q3 2024", "basis": "non-GAAP", "comparison": "yoy", "description": null, "source_text": "Operating margin | 25% | 22% | Up 3 ppts | 22% | Up 3 ppts", "extraction_type": "explicit"},
+      {"value": 3, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "Q3 2024", "basis": "non-GAAP", "comparison": "qoq", "description": null, "source_text": "Operating margin | 25% | 22% | Up 3 ppts | 22% | Up 3 ppts", "extraction_type": "explicit"}
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {"value": "unclear", "source_text": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million.", "extraction_type": "inferred"},
+  "guidance_magnitude": null,
+  "novelty": {"value": "new", "source_text": "AMD (NASDAQ:AMD) today announced revenue for the third quarter of 2024 of $6.8 billion"},
+  "extraction_confidence": "high",
+  "notes": "The filing gives fourth quarter 2024 guidance but does not say whether it was raised, maintained or lowered. Non-GAAP gross margin guidance for the fourth quarter of 2024 (approximately 54%) has no field in the schema. The CFO's statement that AMD is on track for record annual revenue for 2024 has no figure and is not recorded as guidance."
+}

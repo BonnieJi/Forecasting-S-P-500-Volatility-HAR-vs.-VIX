@@ -1,0 +1,230 @@
+{
+  "accession": "0000050863-25-000107",
+  "ticker": "INTC",
+  "company": "Intel Corporation",
+  "filing_date": "2025-07-24",
+  "reporting_period": {
+    "value": "Q2 2025",
+    "period_end": "2025-06-28",
+    "source_text": "issued a press release announcing the financial results of its second quarter ended June 28, 2025 and forward-looking statements relating to its third quarter of 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Intel Reports Second-Quarter 2025 Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 12859,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total net revenue",
+        "source_text": "Net revenue | $12,859 | $12,833",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 12.6,
+        "high": 13.6,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Forecasting third-quarter 2025 revenue of $12.6 billion to $13.6 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": -0.67,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted loss per share attributable to Intel",
+        "source_text": "Earnings (loss) per share attributable to Intel—diluted | $(0.67) | $(0.38)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -0.10,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted loss per share attributable to Intel",
+        "source_text": "Non-GAAP earnings (loss) per share attributable to Intel—diluted | $(0.10) | $0.02",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": -0.24,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted, attributable to Intel, based on the midpoint of the revenue range",
+        "source_text": "Earnings (Loss) Per Share Attributable to Intel—Diluted | $(0.24) | $0.00",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.00,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted, attributable to Intel, based on the midpoint of the revenue range",
+        "source_text": "Earnings (Loss) Per Share Attributable to Intel—Diluted | $(0.24) | $0.00",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 27.5,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP gross margin percentage | 27.5% | 35.4%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 29.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP gross margin percentage | 29.7% | 38.7%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -7.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Gross margin | 27.5% | 35.4% | down 7.9 ppts | 29.7% | 38.7% | down 9 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Gross margin | 27.5% | 35.4% | down 7.9 ppts | 29.7% | 38.7% | down 9 ppts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": -24.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin (loss) | (24.7)% | (15.3)%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -3.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin (loss) | (3.9)% | 0.2%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -9.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating margin (loss) | (24.7)% | (15.3)% | down 9.4 ppts | (3.9)% | 0.2% | down 4.1 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -4.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating margin (loss) | (24.7)% | (15.3)% | down 9.4 ppts | (3.9)% | 0.2% | down 4.1 ppts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "Forecasting third-quarter 2025 revenue of $12.6 billion to $13.6 billion; expecting third-quarter EPS attributable to Intel of $(0.24) and non-GAAP EPS attributable to Intel of $0.00.",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "Intel Corporation today reported second-quarter 2025 financial results."
+  },
+  "extraction_confidence": "high",
+  "notes": "Q3 2025 revenue and EPS guidance is given without any previous Q3 2025 guidance, so direction is unclear. Separately, the filing says it will 'continue to target $17 billion of non-GAAP operating expenses in 2025 and $16 billion in 2026', which reads as maintained for expenses only. The outlook table shows one revenue range across the GAAP and non-GAAP columns; it is recorded once as GAAP. Q3 2025 gross margin guidance (34.1% GAAP, 36.0% non-GAAP) has no field. The 8-K also reports restructuring under Item 2.05."
+}

@@ -1,0 +1,49 @@
+{
+  "accession": "0001730168-24-000077",
+  "ticker": "AVGO",
+  "company": "Broadcom Inc.",
+  "filing_date": "2024-06-12",
+  "reporting_period": {"value": "second quarter of fiscal year 2024", "period_end": "2024-05-05", "source_text": "today reported financial results for its second quarter of fiscal year 2024, ended May 5, 2024"},
+  "event_category": {"value": "earnings_release", "source_text": "Broadcom Inc. Announces Second Quarter Fiscal Year 2024 Financial Results and Quarterly Dividend"},
+  "facts": {
+    "revenue_actual": [
+      {"value": 12487, "low": null, "high": null, "unit": "million", "currency": "USD", "period": "second quarter of fiscal year 2024", "basis": "GAAP", "comparison": null, "description": null, "source_text": "Revenue of $12,487 million for the second quarter, up 43 percent from the prior year period", "extraction_type": "explicit"}
+    ],
+    "revenue_guidance": [
+      {"value": 51.0, "low": null, "high": null, "unit": "billion", "currency": "USD", "period": "fiscal year 2024", "basis": null, "comparison": null, "description": "Approximate figure for continuing operations, including the contribution from VMware", "source_text": "Fiscal year 2024 revenue guidance of approximately $51.0 billion", "extraction_type": "explicit"}
+    ],
+    "eps_actual": [
+      {"value": 4.42, "low": null, "high": null, "unit": "per_share", "currency": "USD", "period": "second quarter of fiscal year 2024", "basis": "GAAP", "comparison": null, "description": "Diluted EPS, before the ten-for-one stock split", "source_text": "GAAP diluted EPS of $4.42 for the second quarter", "extraction_type": "explicit"},
+      {"value": 10.96, "low": null, "high": null, "unit": "per_share", "currency": "USD", "period": "second quarter of fiscal year 2024", "basis": "non-GAAP", "comparison": null, "description": "Non-GAAP diluted EPS, before the ten-for-one stock split", "source_text": "Non-GAAP diluted EPS of $10.96 for the second quarter", "extraction_type": "explicit"}
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {"value": 62.27, "low": null, "high": null, "unit": "percent", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "GAAP", "comparison": null, "description": "7,776 divided by 12,487; the filing prints gross margin in dollars only", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin | 7,776 | 7,375 | 6,115 | 15,151 | 12,119", "extraction_type": "calculated"},
+      {"value": 76.22, "low": null, "high": null, "unit": "percent", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "non-GAAP", "comparison": null, "description": "9,518 divided by 12,487; the filing prints gross margin in dollars only", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin on non-GAAP basis | $9,518 | $9,014 | $6,606 | $18,532 | $13,184", "extraction_type": "calculated"}
+    ],
+    "gross_margin_change": [
+      {"value": -7.75, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "GAAP", "comparison": "yoy", "description": "7,776 / 12,487 less 6,115 / 8,733", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin | 7,776 | 7,375 | 6,115 | 15,151 | 12,119", "extraction_type": "calculated"},
+      {"value": 0.61, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "GAAP", "comparison": "qoq", "description": "7,776 / 12,487 less 7,375 / 11,961", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin | 7,776 | 7,375 | 6,115 | 15,151 | 12,119", "extraction_type": "calculated"},
+      {"value": 0.58, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "non-GAAP", "comparison": "yoy", "description": "9,518 / 12,487 less 6,606 / 8,733", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin on non-GAAP basis | $9,518 | $9,014 | $6,606 | $18,532 | $13,184", "extraction_type": "calculated"},
+      {"value": 0.86, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "non-GAAP", "comparison": "qoq", "description": "9,518 / 12,487 less 9,014 / 11,961", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin on non-GAAP basis | $9,518 | $9,014 | $6,606 | $18,532 | $13,184", "extraction_type": "calculated"}
+    ],
+    "operating_margin_actual": [
+      {"value": 23.74, "low": null, "high": null, "unit": "percent", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "GAAP", "comparison": null, "description": "2,965 divided by 12,487", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income | 2,965 | 2,083 | 4,008 | 5,048 | 8,111", "extraction_type": "calculated"},
+      {"value": 57.23, "low": null, "high": null, "unit": "percent", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "non-GAAP", "comparison": null, "description": "7,146 divided by 12,487", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income on non-GAAP basis | $7,146 | $6,831 | $5,412 | $13,977 | $10,842", "extraction_type": "calculated"}
+    ],
+    "operating_margin_change": [
+      {"value": -22.15, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "GAAP", "comparison": "yoy", "description": "2,965 / 12,487 less 4,008 / 8,733", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income | 2,965 | 2,083 | 4,008 | 5,048 | 8,111", "extraction_type": "calculated"},
+      {"value": 6.33, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "GAAP", "comparison": "qoq", "description": "2,965 / 12,487 less 2,083 / 11,961", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income | 2,965 | 2,083 | 4,008 | 5,048 | 8,111", "extraction_type": "calculated"},
+      {"value": -4.74, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "non-GAAP", "comparison": "yoy", "description": "7,146 / 12,487 less 5,412 / 8,733", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income on non-GAAP basis | $7,146 | $6,831 | $5,412 | $13,977 | $10,842", "extraction_type": "calculated"},
+      {"value": 0.12, "low": null, "high": null, "unit": "percentage_points", "currency": null, "period": "second quarter of fiscal year 2024", "basis": "non-GAAP", "comparison": "qoq", "description": "7,146 / 12,487 less 6,831 / 11,961", "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income on non-GAAP basis | $7,146 | $6,831 | $5,412 | $13,977 | $10,842", "extraction_type": "calculated"}
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {"value": "raised", "source_text": "We are raising our fiscal year 2024 guidance for consolidated revenue to $51 billion and adjusted EBITDA to 61% of revenue.", "extraction_type": "explicit"},
+  "guidance_magnitude": null,
+  "novelty": {"value": "new", "source_text": "today reported financial results for its second quarter of fiscal year 2024, ended May 5, 2024, provided guidance for its fiscal year 2024 and announced its quarterly dividend."},
+  "extraction_confidence": "high",
+  "notes": "Guidance is stated as raised, but the previous guidance figures are not in the filing, so guidance_magnitude is null. Adjusted EBITDA guidance for fiscal year 2024 (approximately 61 percent of projected revenue) has no field in the schema. The filing prints 'Gross margin' as a dollar amount, so all margin percentages and margin changes are calculated. EPS is before the announced ten-for-one stock split, with split-adjusted trading expected to commence on July 15, 2024. Year-over-year comparisons are affected by VMware, which is included in the current quarter."
+}

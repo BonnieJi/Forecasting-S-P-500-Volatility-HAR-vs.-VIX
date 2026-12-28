@@ -1,0 +1,230 @@
+{
+  "accession": "0000050863-24-000147",
+  "ticker": "INTC",
+  "company": "Intel Corporation",
+  "filing_date": "2024-10-31",
+  "reporting_period": {
+    "value": "Q3 2024",
+    "period_end": "2024-09-28",
+    "source_text": "issued a press release announcing the financial results of its third quarter ended September 28, 2024 and forward-looking statements relating to its fourth quarter of 2024."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Intel Reports Third-Quarter 2024 Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 13284,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total net revenue",
+        "source_text": "Net revenue | $13,284 | $14,158",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 13.3,
+        "high": 14.3,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q4 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Forecasting fourth-quarter 2024 revenue of $13.3 billion to $14.3 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": -3.88,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted loss per share attributable to Intel",
+        "source_text": "Earnings (loss) per share attributable to Intel—diluted | $(3.88) | $0.07",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -0.46,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted loss per share attributable to Intel",
+        "source_text": "Non-GAAP earnings (loss) per share attributable to Intel—diluted | $(0.46) | $0.41",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": -0.24,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted, attributable to Intel, based on the mid-point of the revenue range",
+        "source_text": "Earnings (Loss) Per Share Attributable to Intel—Diluted | $(0.24) | $0.12",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.12,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted, attributable to Intel, based on the mid-point of the revenue range",
+        "source_text": "Earnings (Loss) Per Share Attributable to Intel—Diluted | $(0.24) | $0.12",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 15.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP gross margin percentage | 15.0% | 42.5%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 18.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP gross margin percentage | 18.0% | 45.8%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -27.5,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Gross Margin | 15.0% | 42.5% | down 27.5 ppts | 18.0% | 45.8% | down 27.8 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -27.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Gross Margin | 15.0% | 42.5% | down 27.5 ppts | 18.0% | 45.8% | down 27.8 ppts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": -68.2,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin | (68.2)% | (0.1)%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -17.8,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin | (17.8)% | 13.6%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -68.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating Margin | (68.2)% | (0.1)% | down 68.1 ppts | (17.8)% | 13.6% | down 31.4 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -31.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating Margin | (68.2)% | (0.1)% | down 68.1 ppts | (17.8)% | 13.6% | down 31.4 ppts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "unclear",
+    "source_text": "Forecasting fourth-quarter 2024 revenue of $13.3 billion to $14.3 billion; expecting fourth-quarter GAAP EPS attributable to Intel of $(0.24); non-GAAP EPS attributable to Intel of $0.12.",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "Intel Corporation today reported third-quarter 2024 financial results."
+  },
+  "extraction_confidence": "high",
+  "notes": "Q4 2024 guidance is given without any previous Q4 2024 guidance, so direction is unclear. The outlook table shows one revenue range across the GAAP and non-GAAP columns; it is recorded once as GAAP. Q4 2024 gross margin guidance (36.5% GAAP, 39.5% non-GAAP) has no field. The award of up to $3 billion in direct funding under the CHIPS and Science Act for the Secure Enclave program is government funding and is not recorded as a contract; the AWS multi-billion-dollar commitment has no stated amount and is still being finalized. The 8-K also reports restructuring under Item 2.05."
+}

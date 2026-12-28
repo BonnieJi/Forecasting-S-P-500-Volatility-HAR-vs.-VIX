@@ -1,0 +1,383 @@
+{
+  "accession": "0000813672-25-000108",
+  "ticker": "CDNS",
+  "company": "Cadence Design Systems, Inc.",
+  "filing_date": "2025-07-28",
+  "reporting_period": {
+    "value": "Q2 2025",
+    "period_end": "2025-06-30",
+    "source_text": "issued a press release announcing its financial results for the quarter ended June 30, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Cadence Reports Second Quarter 2025 Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 1.275,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue of $1.275 billion, compared to revenue of $1.061 billion in Q2 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 1.305,
+        "high": 1.335,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue outlook",
+        "source_text": "Q3 2025 Outlook • Revenue: 1.305 billion - $1.335 billion",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 5.21,
+        "high": 5.27,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue outlook",
+        "source_text": "Revenue in the range of $5.21 billion to $5.27 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.59,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share; includes a one-time charge related to the DOJ and BIS settlements",
+        "source_text": "GAAP diluted net income per share of $0.59, compared to $0.84 in Q2 2024",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.65,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "Non-GAAP diluted net income per share of $1.65, compared to $1.28 in Q2 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 1.14,
+        "high": 1.2,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Three Months Ending September 30, 2025 | Year Ending December 31, 2025 ... Diluted net income per share on a GAAP basis | $1.14 to $1.20 | $3.97 to $4.07",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 1.75,
+        "high": 1.81,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Three Months Ending September 30, 2025 | Year Ending December 31, 2025 ... Diluted net income per share on a non-GAAP basis† | $1.75 to $1.81 | $6.85 to $6.95",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 3.97,
+        "high": 4.07,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "GAAP diluted net income per share in the range of $3.97 to $4.07",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 6.85,
+        "high": 6.95,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Non-GAAP diluted net income per share in the range of $6.85 to $6.95",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 85.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP Gross Margin | 86.9% | 86.6% | 83.8% | 86.5% | 85.6%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 87.2,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP Gross Margin | 88.5% | 88.6% | 85.5% | 88.4% | 87.2%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -1.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "85.6% in Q2 2025 less 86.9% in Q2 2024",
+        "source_text": "GAAP Gross Margin | 86.9% | 86.6% | 83.8% | 86.5% | 85.6%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -1.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "87.2% in Q2 2025 less 88.5% in Q2 2024",
+        "source_text": "Non-GAAP Gross Margin | 88.5% | 88.6% | 85.5% | 88.4% | 87.2%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 19.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Includes a one-time charge related to the DOJ and BIS settlements",
+        "source_text": "GAAP operating margin of 19.0%, compared to 27.7% in Q2 2024",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 42.8,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin of 42.8%, compared to 40.1% in Q2 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -8.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "19.0% in Q2 2025 less 27.7% in Q2 2024",
+        "source_text": "GAAP operating margin of 19.0%, compared to 27.7% in Q2 2024",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 2.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "42.8% in Q2 2025 less 40.1% in Q2 2024",
+        "source_text": "Non-GAAP operating margin of 42.8%, compared to 40.1% in Q2 2024",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 6.4,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Quarter-end backlog",
+        "source_text": "Quarter-end backlog was $6.4 billion",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3.1,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Current remaining performance obligations (cRPO), contract revenue expected to be recognized in the next 12 months; not total backlog",
+        "source_text": "current remaining performance obligations (“cRPO”), contract revenue expected to be recognized as revenue in the next 12 months, was $3.1 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": -0.4,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2025 versus year-end 2024",
+        "basis": null,
+        "comparison": null,
+        "description": "$6.4 billion at Q2 2025 less $6.8 billion at the end of 2024; a two-quarter change, neither yoy nor qoq",
+        "source_text": "(In Billions) | 2021 | 2022 | 2023 | 2024 | Q2 2025 ... Backlog | $4.4 | $5.8 | $6.0 | $6.8 | $6.4",
+        "extraction_type": "calculated"
+      }
+    ]
+  },
+  "guidance_direction": {
+    "value": "mixed",
+    "source_text": "Raising 2025 Revenue, Non-GAAP EPS & Cash Flow Outlook ... GAAP Operating Margin | 29.1% | 30.25% - 31.25% | 28.5% - 29.5% ... GAAP EPS | $3.85 | $4.21 - $4.31 | $3.97 - $4.07",
+    "extraction_type": "calculated"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "revenue",
+      "period": "fiscal year 2025",
+      "previous_low": 5150,
+      "previous_high": 5230,
+      "new_low": 5210,
+      "new_high": 5270,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Total Revenue ($ Millions) | $4,641 | $5,150 - $5,230 | $5,210 - $5,270",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "eps (GAAP)",
+      "period": "fiscal year 2025",
+      "previous_low": 4.21,
+      "previous_high": 4.31,
+      "new_low": 3.97,
+      "new_high": 4.07,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "GAAP EPS | $3.85 | $4.21 - $4.31 | $3.97 - $4.07",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "eps (non-GAAP)",
+      "period": "fiscal year 2025",
+      "previous_low": 6.73,
+      "previous_high": 6.83,
+      "new_low": 6.85,
+      "new_high": 6.95,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "Non-GAAP EPS | $5.97 | $6.73 - $6.83 | $6.85 - $6.95",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "operating margin (GAAP)",
+      "period": "fiscal year 2025",
+      "previous_low": 30.25,
+      "previous_high": 31.25,
+      "new_low": 28.5,
+      "new_high": 29.5,
+      "unit": "percent",
+      "currency": null,
+      "source_text": "GAAP Operating Margin | 29.1% | 30.25% - 31.25% | 28.5% - 29.5%",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "operating margin (non-GAAP)",
+      "period": "fiscal year 2025",
+      "previous_low": 43.25,
+      "previous_high": 44.25,
+      "new_low": 43.5,
+      "new_high": 44.5,
+      "unit": "percent",
+      "currency": null,
+      "source_text": "Non-GAAP Operating Margin | 42.5% | 43.25% - 44.25% | 43.5% - 44.5%",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "cash flow from operations",
+      "period": "fiscal year 2025",
+      "previous_low": 1600,
+      "previous_high": 1700,
+      "new_low": 1650,
+      "new_high": 1750,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Cash Flow from Operations ($ Millions) | $1,261 | $1,600 - $1,700 | $1,650 - $1,750",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "Cadence (Nasdaq: CDNS) today announced results for the second quarter of 2025."
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance direction is ambiguous. The headline says 2025 revenue, non-GAAP EPS and cash flow outlook were raised, but the previous/current table shows GAAP EPS and GAAP operating margin were lowered, so it is labelled mixed. GAAP results and the GAAP full-year outlook include a loss related to the DOJ and BIS settlements. The filing also guides Q3 2025 operating margin (GAAP 32% - 33%, non-GAAP 45% - 46%), which has no field here."
+}

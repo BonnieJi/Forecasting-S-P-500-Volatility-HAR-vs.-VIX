@@ -1,0 +1,269 @@
+{
+  "accession": "0001133421-25-000022",
+  "ticker": "NOC",
+  "company": "Northrop Grumman Corporation",
+  "filing_date": "2025-04-22",
+  "reporting_period": {
+    "value": "first quarter 2025",
+    "period_end": "2025-03-31",
+    "source_text": "announcing its financial results for the quarter ended March 31, 2025, under the heading “Northrop Grumman Reports First Quarter 2025 Financial Results.”"
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "Northrop Grumman Reports First Quarter 2025 Financial Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 9468,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total sales",
+        "source_text": "Total sales | 9,468 | 10,133 | (7%)",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 42000,
+        "high": 42500,
+        "unit": "million",
+        "currency": "USD",
+        "period": "full year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Sales guidance as of 4/22/2025, reaffirmed",
+        "source_text": "2025 Guidance ... Sales | $42,000 — $42,500",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 3.32,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted; includes a B-21 loss provision of $2.74 per diluted share",
+        "source_text": "First quarter 2025 net earnings totaled $481 million, or $3.32 per diluted share",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 24.95,
+        "high": 25.35,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "full year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "MTM-adjusted EPS (diluted), as of 4/22/2025",
+        "source_text": "2025 Guidance ... MTM-adjusted EPS 1 | $24.95 — $25.35",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 6.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total operating margin rate",
+        "source_text": "Operating margin rate | 6.1% | 10.6% | (450) bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 6.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Segment operating margin rate, all four segments combined; excludes FAS pension service expense and unallocated corporate items",
+        "source_text": "Segment operating margin rate 1 | 6.0% | 10.9% | (490) bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -450,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Total operating margin rate",
+        "source_text": "Operating margin rate | 6.1% | 10.6% | (450) bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -490,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Segment operating margin rate, all four segments combined",
+        "source_text": "Segment operating margin rate 1 | 6.0% | 10.9% | (490) bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": [
+      {
+        "value": 4.6,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for restricted programs (group of programs, not one contract)",
+        "source_text": "Significant first quarter new awards include $4.6 billion for restricted programs",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.1,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for F-35 programs",
+        "source_text": "Significant first quarter new awards include ... $1.1 billion for F-35 programs",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.5,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for the Integrated Battle Command System (IBCS) program",
+        "source_text": "Significant first quarter new awards include ... $0.5 billion for the Integrated Battle Command System (IBCS) program",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.3,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for Triton",
+        "source_text": "Significant first quarter new awards include ... $0.3 billion for Triton",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.3,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for E-2",
+        "source_text": "Significant first quarter new awards include ... $0.3 billion for E-2",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog": [
+      {
+        "value": 92797,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "March 31, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total backlog, funded ($39,942 million) plus unfunded ($52,855 million)",
+        "source_text": "Total backlog | $39,942 | $52,855 | $92,797 | $91,468 | 1%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "March 31, 2025",
+        "basis": null,
+        "comparison": "qoq",
+        "description": "Change in total backlog from December 31, 2024",
+        "source_text": "Total backlog | $39,942 | $52,855 | $92,797 | $91,468 | 1%",
+        "extraction_type": "explicit"
+      }
+    ]
+  },
+  "guidance_direction": {
+    "value": "lowered",
+    "source_text": "MTM-adjusted EPS 1 | $24.95 — $25.35 ... Prior: $27.85 - $28.25",
+    "extraction_type": "inferred"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "eps",
+      "period": "full year 2025",
+      "previous_low": 27.85,
+      "previous_high": 28.25,
+      "new_low": 24.95,
+      "new_high": 25.35,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "MTM-adjusted EPS 1 | $24.95 — $25.35 ... Prior: $27.85 - $28.25",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "segment operating income",
+      "period": "full year 2025",
+      "previous_low": 4650,
+      "previous_high": 4800,
+      "new_low": 4200,
+      "new_high": 4350,
+      "unit": "million",
+      "currency": "USD",
+      "source_text": "Segment operating income 1 | $4,200 — $4,350 ... Prior: $4,650 - $4,800",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "Northrop Grumman Corporation (NYSE: NOC) reported first quarter 2025 sales decreased 7 percent to $9.5 billion"
+  },
+  "extraction_confidence": "high",
+  "notes": "Guidance moved unevenly: sales and free cash flow were reaffirmed (\"Reaffirming 2025 guidance for sales and free cash flow\") while MTM-adjusted EPS and segment operating income were cut. Nothing was raised, so direction is given as lowered rather than mixed. No first quarter MTM-adjusted EPS is reported. Gross margin and gross profit are not disclosed. Program awards may each combine several contracts."
+}

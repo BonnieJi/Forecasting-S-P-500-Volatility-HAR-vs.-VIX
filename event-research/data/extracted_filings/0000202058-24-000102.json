@@ -1,0 +1,200 @@
+{
+  "accession": "0000202058-24-000102",
+  "ticker": "LHX",
+  "company": "L3Harris Technologies, Inc.",
+  "filing_date": "2024-04-25",
+  "reporting_period": {
+    "value": "Q1 2024",
+    "period_end": "2024-03-29",
+    "source_text": "L3Harris Technologies Reports Strong First Quarter 2024 Results ... Quarter Ended\n(In millions, except per share amounts) | March 29, 2024 | March 31, 2023"
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "On April 25, 2024, L3Harris Technologies, Inc. released its first quarter financial results in an earnings release."
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 5211,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total company revenue",
+        "source_text": "Revenue | $5,211 | $4,471 | 17% | $20.8B - $21.3B | $20.7B - $21.3B",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 20.8,
+        "high": 21.3,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Current full year 2024 guidance",
+        "source_text": "Revenue | $5,211 | $4,471 | 17% | $20.8B - $21.3B | $20.7B - $21.3B",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.48,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "reported first quarter 2024 net income attributable to L3Harris of $283 million, or diluted earnings per share (EPS) of $1.48, on first quarter revenue of $5.2 billion.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3.06,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted EPS",
+        "source_text": "First quarter 2024 non-GAAP1 net income attributable to L3Harris was $584 million, or non-GAAP1 diluted EPS of $3.06.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 12.70,
+        "high": 13.05,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Current full year 2024 non-GAAP EPS guidance",
+        "source_text": "2024 non-GAAP EPS guidance range increases from $12.40 - $12.80 to $12.70 - $13.05*",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 7.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Operating margin",
+        "source_text": "Operating margin of 7.3%; Adjusted segment operating margin1 of 15.1%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 15.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Adjusted segment operating margin, consolidated",
+        "source_text": "Operating margin of 7.3%; Adjusted segment operating margin1 of 15.1%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -150,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Change in operating margin",
+        "source_text": "Operating margin | 7.3% | 8.8% | (150) bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 80,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Change in adjusted segment operating margin",
+        "source_text": "Adjusted segment operating margin 1 | 15.1% | 14.3% | 80 bps | > 15% | ~15%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "raised",
+    "source_text": "Given the strength of our first quarter, we are increasing 2024 profitability guidance, while reaffirming revenue and free cash flow commitments.",
+    "extraction_type": "explicit"
+  },
+  "guidance_magnitude": [
+    {
+      "metric": "revenue",
+      "period": "2024",
+      "previous_low": 20.7,
+      "previous_high": 21.3,
+      "new_low": 20.8,
+      "new_high": 21.3,
+      "unit": "billion",
+      "currency": "USD",
+      "source_text": "Revenue | $5,211 | $4,471 | 17% | $20.8B - $21.3B | $20.7B - $21.3B",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "eps",
+      "period": "2024",
+      "previous_low": 12.40,
+      "previous_high": 12.80,
+      "new_low": 12.70,
+      "new_high": 13.05,
+      "unit": "per_share",
+      "currency": "USD",
+      "source_text": "2024 non-GAAP EPS guidance range increases from $12.40 - $12.80 to $12.70 - $13.05*",
+      "extraction_type": "explicit"
+    },
+    {
+      "metric": "adjusted segment operating margin",
+      "period": "2024",
+      "previous_low": 15,
+      "previous_high": 15,
+      "new_low": 15,
+      "new_high": null,
+      "unit": "percent",
+      "currency": null,
+      "source_text": "2024 adjusted segment operating margin1 guidance increases from ~15% to >15%*",
+      "extraction_type": "explicit"
+    }
+  ],
+  "novelty": {
+    "value": "new",
+    "source_text": "On April 25, 2024, L3Harris Technologies, Inc. released its first quarter financial results in an earnings release."
+  },
+  "extraction_confidence": "high",
+  "notes": "The CEO says revenue guidance is being reaffirmed, but the table shows the low end moving from $20.7B to $20.8B with the high end unchanged. EPS and margin guidance were raised and adjusted free cash flow guidance was unchanged at ~$2.2B, so overall direction is recorded as raised. Margin guidance moved from '~15%' to '>15%', so the new figure is a lower bound with no upper bound. Orders of $5.5 billion are total quarterly orders, not a specific contract. Gross profit is not printed, so gross margin is null."
+}

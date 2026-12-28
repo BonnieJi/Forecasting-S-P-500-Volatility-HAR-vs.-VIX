@@ -1,0 +1,190 @@
+{
+  "accession": "0001501585-25-000035",
+  "ticker": "HII",
+  "company": "Huntington Ingalls Industries, Inc.",
+  "filing_date": "2025-05-01",
+  "reporting_period": {
+    "value": "first quarter of 2025",
+    "period_end": "2025-03-31",
+    "source_text": "issued a press release announcing its financial results for the quarter ended March 31, 2025."
+  },
+  "event_category": {
+    "value": "earnings_release",
+    "source_text": "HII Reports First Quarter 2025 Results"
+  },
+  "facts": {
+    "revenue_actual": [
+      {
+        "value": 2734,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total sales and service revenues",
+        "source_text": "Sales and service revenues | $2,734 | $2,805 | $(71) | (2.5)%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 15,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "by 2030",
+        "basis": null,
+        "comparison": null,
+        "description": "Long-term enterprise revenue target from the investment thesis slide, not annual guidance",
+        "source_text": "Mid to Long Term: Top line growth of 4%+; $15B enterprise revenue by 2030",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 3.79,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share",
+        "source_text": "Diluted earnings per share | $3.79 | $3.87 | $(0.08) | (2.1)%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 5.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Consolidated operating margin",
+        "source_text": "Operating margin % | 5.9% | 5.5% | 40 bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 6.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Company-wide segment operating margin (total segment operating income as a percentage of sales and service revenues)",
+        "source_text": "Segment operating margin % 1 | 6.3% | 6.1% | 19 bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 40,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter of 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Change in consolidated operating margin",
+        "source_text": "Operating margin % | 5.9% | 5.5% | 40 bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 19,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter of 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Change in company-wide segment operating margin",
+        "source_text": "Segment operating margin % 1 | 6.3% | 6.1% | 19 bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": [
+      {
+        "value": 296,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Mission Technologies task order supporting USAFE-AFAFRICA air and space operations; value is approximate",
+        "source_text": "Awarded a task order valued at approximately $296 million to support U.S. Air Forces in Europe-Air Forces in Africa’s (USAFE-AFAFRICA) air and space operations around the globe",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 182,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Mission Technologies task order for logistics support of U.S. Air Force F-16 pilot training devices; value is approximate",
+        "source_text": "Awarded a task order valued at approximately $182 million to provide logistics support for U.S. Air Force F-16 pilot training devices",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 147,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Mission Technologies contract for shipboard and shore-based combat training services for the U.S. Navy",
+        "source_text": "Awarded a $147 million contract to support shipboard and shore-based combat training services for the U.S. Navy",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog": [
+      {
+        "value": 48.0,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "as of March 31, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total backlog; the filing says approximately",
+        "source_text": "New contract awards in the first quarter of 2025 were $2.1 billion, bringing total backlog to approximately $48.0 billion as of March 31, 2025.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": null
+  },
+  "guidance_direction": {
+    "value": "maintained",
+    "source_text": "Company reaffirms previously issued financial guidance",
+    "extraction_type": "explicit"
+  },
+  "guidance_magnitude": null,
+  "novelty": {
+    "value": "new",
+    "source_text": "today reported results for the first quarter of fiscal 2025."
+  },
+  "extraction_confidence": "high",
+  "notes": "FY25 revenue guidance is given only by business: shipbuilding revenue (non-GAAP) of $8.9 to $9.1 billion and Mission Technologies revenue of $2.9 to $3.1 billion. No company-wide FY25 revenue total is given, so these are not recorded as revenue_guidance; the only company-wide revenue figure is the $15B by 2030 target, which may be considered an aspiration rather than guidance. The filing also gives a mid to long term growth rate of 4%+. New contract awards of $2.1 billion are a quarterly total, not a specific contract. The results are new, while the FY25 outlook is reaffirmed. Gross margin is not printed and cost of sales is split between product sales and service revenues, so it was left null."
+}
