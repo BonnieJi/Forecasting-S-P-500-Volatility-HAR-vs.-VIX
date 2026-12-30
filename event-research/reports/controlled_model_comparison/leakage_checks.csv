@@ -1,0 +1,14 @@
+check,violations,checked,status,detail
+Primary filing public before decision,0,278,pass,SEC public time must precede the decision close.
+Pipeline availability before decision,0,278,pass,Historical availability is the SEC public time plus an assumed 15 minutes.
+SEC header agrees with recorded acceptance,0,278,pass,Acceptance timestamp inside each cached SEC submission.
+Decision before entry and entry before exit,0,278,pass,"Decision close, next open, scheduled exit close."
+Training outcomes matured before decision,0,54032,pass,Counts event-by-training-observation pairs.
+Training windows overlap the predicted holding window,0,54032,pass,Training exits must precede the new entry.
+Entry and exit sessions,0,341,pass,Checked against the SPY trading calendar.
+Raw and adjusted target reconstruction,0,341,pass,Both targets recomputed directly from cached prices.
+Saved fundamentals match cached primary filings,0,386,pass,Re-extracted with the existing fundamental extractor.
+Novelty uses earlier releases only,0,386,pass,Recomputed in acceptance order from the same issuer's earlier releases.
+Historical company guidance comparisons,0,772,pass,Recomputed from earlier releases of the same issuer.
+Earlier company releases available before decision,0,278,pass,Every earlier release used for novelty.
+Linked filings public before decision,1,278,fail,Later linked filings can affect event identity metadata; model inputs come from the primary filing.

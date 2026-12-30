@@ -1,0 +1,481 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001730168-25-000094",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 15952,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q3 FY2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total net revenue",
+        "source_text": "Revenue of $15,952 million for the third quarter, up 22 percent from the prior year period",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 17.4,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q4 FY2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Approximate figure for the quarter ending November 2, 2025",
+        "source_text": "Fourth quarter fiscal year 2025 revenue guidance of approximately $17.4 billion, an increase of 24 percent from the prior year period",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.85,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 FY2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "GAAP diluted EPS of $0.85 for the third quarter",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.69,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 FY2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "Non-GAAP diluted EPS of $1.69 for the third quarter",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 67.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "10,703 divided by 15,952; percentage not printed in the filing",
+        "source_text": "Net revenue | $15,952 | $15,004 | $13,072 | $45,872 | $37,520 ... Gross margin | 10,703 | 10,197 | 8,356 | 31,045 | 23,507",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 78.4,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "12,499 divided by 15,952; percentage not printed in the filing",
+        "source_text": "Net revenue | $15,952 | $15,004 | $13,072 | $45,872 | $37,520 ... Gross margin on non-GAAP basis | $12,499 | $11,911 | $10,113 | $36,206 | $28,645",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 36.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "5,887 divided by 15,952; percentage not printed in the filing",
+        "source_text": "Net revenue | $15,952 | $15,004 | $13,072 | $45,872 | $37,520 ... Operating income | 5,887 | 5,829 | 3,788 | 17,976 | 8,836",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 65.5,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "10,455 divided by 15,952; percentage not printed in the filing",
+        "source_text": "Net revenue | $15,952 | $15,004 | $13,072 | $45,872 | $37,520 ... Operating income on non-GAAP basis | $10,455 | $9,793 | $7,948 | $30,076 | $21,925",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 17.4,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Fourth quarter fiscal 2025 revenue expected to be approximately $17.4 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-25-000094",
+        "source_text": "Fourth Quarter Fiscal Year 2025 Business Outlook ... •Fourth quarter revenue guidance of approximately $17.4 billion;",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_yoy",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 24,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fourth quarter fiscal 2025 revenue guidance represents an increase of 24 percent from the prior year period.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-25-000094",
+        "source_text": "Fourth quarter fiscal year 2025 revenue guidance of approximately $17.4 billion, an increase of 24 percent from the prior year period",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "adjusted_ebitda_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 67,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fourth quarter fiscal 2025 Adjusted EBITDA expected to be 67% of projected revenue.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-25-000094",
+        "source_text": "Fourth Quarter Fiscal Year 2025 Business Outlook ... •Fourth quarter Adjusted EBITDA guidance of 67 percent of projected revenue.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "AI semiconductors",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 6.2,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "AI semiconductor revenue expected to grow to $6.2 billion in Q4 fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-25-000094",
+        "source_text": "We expect growth in AI semiconductor revenue to accelerate to $6.2 billion in Q4, delivering eleven consecutive quarters of growth, as our customers continue to strongly invest.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_share_count",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4881000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Expected average diluted share count on a GAAP basis is 4,881 million shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0001730168-25-000094",
+        "source_text": "FINANCIAL RECONCILIATION: GAAP TO NON-GAAP — UNAUDITED ... (IN MILLIONS) ... Fiscal Quarter Ending ... November 2, ... 2025 ... Weighted-average shares used in per share calculation - diluted on GAAP basis | 4,881",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share count converted to an absolute count because the schema requires a currency for million and billion units. Excludes the effects of potential share repurchases.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_share_count",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4970000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Expected average diluted share count on a non-GAAP basis is 4,970 million shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0001730168-25-000094",
+        "source_text": "FINANCIAL RECONCILIATION: GAAP TO NON-GAAP — UNAUDITED ... (IN MILLIONS) ... Fiscal Quarter Ending ... November 2, ... 2025 ... Weighted-average shares used in per share calculation - diluted on non-GAAP basis | 4,970",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share count converted to an absolute count because the schema requires a currency for million and billion units. Excludes the effects of potential share repurchases.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001730168-25-000094",
+    "sec_filing_date": "2025-09-04",
+    "sec_acceptance_utc": "2025-09-04T20:19:50+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

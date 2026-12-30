@@ -1,0 +1,846 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001375365-25-000013",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 4599913,
+        "low": null,
+        "high": null,
+        "unit": "thousand",
+        "currency": "USD",
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "Net sales | $4,599,913 | $3,850,066 | $16,215,131 | $9,634,662",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 5.6,
+        "high": 6.4,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter of fiscal year 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 21.8,
+        "high": 22.6,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Revenue, updated from a previous range of $23.5 billion to $25.0 billion",
+        "source_text": "For fiscal year 2025, the Company is updating its revenue guidance from a range of $23.5 billion to $25.0 billion to a new range of $21.8 billion to $22.6 billion.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.17,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per common share",
+        "source_text": "Diluted net income per common share of $0.17 versus $0.51 in Q2'25 and $0.66 in Q3'24.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.31,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted net income per common share",
+        "source_text": "The non-GAAP diluted net income per common share for the third quarter of fiscal year 2025 was $0.31.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 0.3,
+        "high": 0.4,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP net income per diluted share",
+        "source_text": "for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 0.4,
+        "high": 0.5,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP net income per diluted share",
+        "source_text": "for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 9.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP gross margin",
+        "source_text": "Gross margin of 9.6% versus 11.8% in Q2'25 and 15.5% in Q3'24.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 9.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP gross margin",
+        "source_text": "The non-GAAP gross margin for the third quarter of fiscal year 2025 was 9.7% with adjustments for stock-based compensation expenses of $7 million.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -5.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "9.6% less 15.5% in Q3'24",
+        "source_text": "Gross margin of 9.6% versus 11.8% in Q2'25 and 15.5% in Q3'24.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -2.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "9.6% less 11.8% in Q2'25",
+        "source_text": "Gross margin of 9.6% versus 11.8% in Q2'25 and 15.5% in Q3'24.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -5.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "9.7% less 15.6% in Q3 2024",
+        "source_text": "Non-GAAP gross margin (%) | 17.0% | 15.5% | 15.6% | 10.3% | 13.1% | 11.9% | 9.7%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -2.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "9.7% less 11.9% in Q2 2025",
+        "source_text": "Non-GAAP gross margin (%) | 17.0% | 15.5% | 15.6% | 10.3% | 13.1% | 11.9% | 9.7%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 3.19,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Income from operations of 146,780 divided by net sales of 4,599,913 (in thousands)",
+        "source_text": "Net sales | $4,599,913 | $3,850,066 | $16,215,131 | $9,634,662 ... Income from operations | 146,780 | 378,314 | 1,024,603 | 922,288",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 5.6,
+        "high": 6.4,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50.",
+        "midpoint": {
+          "value": 6.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 0.3,
+        "high": 0.4,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2025 GAAP diluted EPS expected to be $0.30 to $0.40.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50.",
+        "midpoint": {
+          "value": 0.35,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 0.4,
+        "high": 0.5,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2025 non-GAAP diluted EPS expected to be $0.40 to $0.50.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50.",
+        "midpoint": {
+          "value": 0.45,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 14.9,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Q4 fiscal 2025 GAAP diluted EPS projection assumes a tax rate of approximately 14.9%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 14.9% and 16.5%, respectively, and a fully diluted share count of 628 million shares for GAAP and fully diluted share count of 642 million shares for non-GAAP. The outlook for fourth quarter of fiscal year 2025 GAAP net income per diluted share includes approximately $63 million in expected stock-based compensation, net of related tax effects of $18 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 16.5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Q4 fiscal 2025 non-GAAP diluted EPS projection assumes a tax rate of approximately 16.5%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 14.9% and 16.5%, respectively, and a fully diluted share count of 628 million shares for GAAP and fully diluted share count of 642 million shares for non-GAAP. The outlook for fourth quarter of fiscal year 2025 GAAP net income per diluted share includes approximately $63 million in expected stock-based compensation, net of related tax effects of $18 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_shares",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 628000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2025 GAAP diluted EPS projection assumes 628 million fully diluted shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 14.9% and 16.5%, respectively, and a fully diluted share count of 628 million shares for GAAP and fully diluted share count of 642 million shares for non-GAAP. The outlook for fourth quarter of fiscal year 2025 GAAP net income per diluted share includes approximately $63 million in expected stock-based compensation, net of related tax effects of $18 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Printed as 628 million shares; converted to an absolute count because the schema has no scaled count unit.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_shares",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 642000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2025 non-GAAP diluted EPS projection assumes 642 million fully diluted shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 14.9% and 16.5%, respectively, and a fully diluted share count of 628 million shares for GAAP and fully diluted share count of 642 million shares for non-GAAP. The outlook for fourth quarter of fiscal year 2025 GAAP net income per diluted share includes approximately $63 million in expected stock-based compensation, net of related tax effects of $18 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Printed as 642 million shares; converted to an absolute count because the schema has no scaled count unit.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "stock_based_compensation",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 63.0,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Q4 fiscal 2025 GAAP diluted EPS outlook includes approximately $63 million in expected stock-based compensation.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "The Company expects net sales of $5.6 billion to $6.4 billion for the fourth quarter of fiscal year 2025 ending June 30, 2025, GAAP net income per diluted share of $0.30 to $0.40 and non-GAAP net income per diluted share of $0.40 to $0.50. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 14.9% and 16.5%, respectively, and a fully diluted share count of 628 million shares for GAAP and fully diluted share count of 642 million shares for non-GAAP. The outlook for fourth quarter of fiscal year 2025 GAAP net income per diluted share includes approximately $63 million in expected stock-based compensation, net of related tax effects of $18 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 21.8,
+        "high": 22.6,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 revenue expected to be $21.8 billion to $22.6 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "For fiscal year 2025, the Company is updating its revenue guidance from a range of $23.5 billion to $25.0 billion to a new range of $21.8 billion to $22.6 billion.",
+        "midpoint": {
+          "value": 22.200000000000003,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 23.5,
+        "high": 25,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 revenue expected to be $23.5 billion to $25 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000001",
+        "source_text": "For fiscal year 2025, the Company is updating its revenue guidance from a range of $26 billion to $30 billion to a new range of $23.5 billion to $25 billion.",
+        "midpoint": {
+          "value": 24.25,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The company describes the revision as an update; the numerical decrease is determined by comparing the ranges.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -2.049999999999997,
+        "unit": "billion",
+        "extraction_type": "calculated"
+      },
+      "range_change": "narrowed",
+      "conflicts": []
+    },
+    {
+      "metric": "customer_commitments",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q4 fiscal 2025 and Q1 fiscal 2026",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Supermicro expects many delayed customer commitments to land in the June and September 2025 quarters.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "We do expect many of those commitments to land in the June and September quarters, reinforcing my confidence in our ability to meet our long-term targets, however economic uncertainty and tariff impacts may have a short-term impact.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "long_term_targets",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "long-term",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Supermicro's CEO is confident in the company's ability to meet its long-term targets.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-25-000013",
+        "source_text": "We do expect many of those commitments to land in the June and September quarters, reinforcing my confidence in our ability to meet our long-term targets, however economic uncertainty and tariff impacts may have a short-term impact.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001375365-25-000013",
+    "sec_filing_date": "2025-05-06",
+    "sec_acceptance_utc": "2025-05-06T20:07:05+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

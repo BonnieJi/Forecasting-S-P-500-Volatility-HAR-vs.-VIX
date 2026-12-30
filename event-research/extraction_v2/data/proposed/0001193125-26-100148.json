@@ -1,0 +1,939 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001193125-26-100148",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 17190,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenues",
+        "source_text": "Total revenues | 17,190 | 100% | 14,130 | 100% | 22% | 18%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 19,
+        "high": 21,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 FY26",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Expected growth in total revenues in USD; no dollar amount is given",
+        "source_text": "Total revenues are expected to grow from 18% to 20% in constant currency and are expected to grow from 19% to 21% in USD.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 18,
+        "high": 20,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 FY26",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Expected growth in total revenues in constant currency; no dollar amount is given",
+        "source_text": "Total revenues are expected to grow from 18% to 20% in constant currency and are expected to grow from 19% to 21% in USD.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 67,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Revenue guidance, stated as unchanged from the most recent previous guidance",
+        "source_text": "For fiscal year 2026, we expect revenue of $67 billion and capital expenditures of $50 billion. This is unchanged from our most recent previous guidance.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 90,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2027",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue guidance, stated as raised; the previous figure is not given",
+        "source_text": "For fiscal year 2027, we are raising total revenue guidance to $90 billion.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.27,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share",
+        "source_text": "Diluted | $1.27 | $1.02",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.79,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted earnings per share",
+        "source_text": "Non-GAAP earnings per share was $1.79, up 21% in USD and up 16% in constant currency.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 1.96,
+        "high": 2.0,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 FY26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP earnings per share in USD (growth of 15% to 17%)",
+        "source_text": "Non-GAAP earnings per share is expected to grow between 15% to 17% and be between $1.92 and $1.96 in constant currency and grow between 15% to 17% and be between $1.96 and $2.00 in USD.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 1.92,
+        "high": 1.96,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 FY26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP earnings per share in constant currency (growth of 15% to 17%)",
+        "source_text": "Non-GAAP earnings per share is expected to grow between 15% to 17% and be between $1.92 and $1.96 in constant currency and grow between 15% to 17% and be between $1.96 and $2.00 in USD.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 32,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP operating margin",
+        "source_text": "OPERATING MARGIN % | 32% | 43% | 31% | 44% | 94 bp. | (92) bp. | 16 bp. | (135) bp.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 43,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP operating margin",
+        "source_text": "OPERATING MARGIN % | 32% | 43% | 31% | 44% | 94 bp. | (92) bp. | 16 bp. | (135) bp.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 94,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Change in GAAP operating margin in US dollars",
+        "source_text": "OPERATING MARGIN % | 32% | 43% | 31% | 44% | 94 bp. | (92) bp. | 16 bp. | (135) bp.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -92,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Change in non-GAAP operating margin in US dollars",
+        "source_text": "OPERATING MARGIN % | 32% | 43% | 31% | 44% | 94 bp. | (92) bp. | 16 bp. | (135) bp.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 553,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": null,
+        "comparison": null,
+        "description": "Remaining Performance Obligations (RPO), the filing's own term; it does not use the word backlog",
+        "source_text": "Remaining Performance Obligations, or RPO, ended the quarter at $553 billion, up 325% from last year and up $29 billion from last quarter.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 325,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 FY26",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Growth in Remaining Performance Obligations from last year, in USD",
+        "source_text": "Remaining Performance Obligations, or RPO, ended the quarter at $553 billion, up 325% from last year and up $29 billion from last quarter.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 29,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q3 FY26",
+        "basis": null,
+        "comparison": "qoq",
+        "description": "Dollar increase in Remaining Performance Obligations from last quarter",
+        "source_text": "Remaining Performance Obligations, or RPO, ended the quarter at $553 billion, up 325% from last year and up $29 billion from last quarter.",
+        "extraction_type": "explicit"
+      }
+    ]
+  },
+  "guidance": [
+    {
+      "metric": "revenue_growth_constant_currency",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 18,
+        "high": 20,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 total revenue expected to grow 18% to 20% in constant currency.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "Guidance for Q4 FY26 ... The company is providing the following forward-looking guidance for Q4 2026: ... •Total revenues are expected to grow from 18% to 20% in constant currency and are expected to grow from 19% to 21% in USD.",
+        "midpoint": {
+          "value": 19.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 19,
+        "high": 21,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 total revenue expected to grow 19% to 21% in USD.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "Guidance for Q4 FY26 ... The company is providing the following forward-looking guidance for Q4 2026: ... •Total revenues are expected to grow from 18% to 20% in constant currency and are expected to grow from 19% to 21% in USD.",
+        "midpoint": {
+          "value": 20.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_constant_currency",
+      "scope": "Cloud",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 44,
+        "high": 48,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 total Cloud revenue expected to grow 44% to 48% in constant currency.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "Guidance for Q4 FY26 ... The company is providing the following forward-looking guidance for Q4 2026: ... •Total Cloud revenue is expected to grow between 44% to 48% in constant currency and is expected to grow from 46% to 50% in USD.",
+        "midpoint": {
+          "value": 46.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Cloud",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 46,
+        "high": 50,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 total Cloud revenue expected to grow 46% to 50% in USD.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "Guidance for Q4 FY26 ... The company is providing the following forward-looking guidance for Q4 2026: ... •Total Cloud revenue is expected to grow between 44% to 48% in constant currency and is expected to grow from 46% to 50% in USD.",
+        "midpoint": {
+          "value": 48.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "eps_growth_constant_currency",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 15,
+        "high": 17,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 non-GAAP EPS expected to grow 15% to 17% in constant currency.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "Guidance for Q4 FY26 ... The company is providing the following forward-looking guidance for Q4 2026: ... •Non-GAAP earnings per share is expected to grow between 15% to 17% and be between $1.92 and $1.96 in constant currency and grow between 15% to 17% and be between $1.96 and $2.00 in USD.",
+        "midpoint": {
+          "value": 16.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "eps_constant_currency",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1.92,
+        "high": 1.96,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 non-GAAP EPS expected to be $1.92 to $1.96 in constant currency.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "Guidance for Q4 FY26 ... The company is providing the following forward-looking guidance for Q4 2026: ... •Non-GAAP earnings per share is expected to grow between 15% to 17% and be between $1.92 and $1.96 in constant currency and grow between 15% to 17% and be between $1.96 and $2.00 in USD.",
+        "midpoint": {
+          "value": 1.94,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "eps_growth",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 15,
+        "high": 17,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 non-GAAP EPS expected to grow 15% to 17% in USD.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "Guidance for Q4 FY26 ... The company is providing the following forward-looking guidance for Q4 2026: ... •Non-GAAP earnings per share is expected to grow between 15% to 17% and be between $1.92 and $1.96 in constant currency and grow between 15% to 17% and be between $1.96 and $2.00 in USD.",
+        "midpoint": {
+          "value": 16.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1.96,
+        "high": 2.0,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 non-GAAP EPS expected to be $1.96 to $2.00 in USD.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "Guidance for Q4 FY26 ... The company is providing the following forward-looking guidance for Q4 2026: ... •Non-GAAP earnings per share is expected to grow between 15% to 17% and be between $1.92 and $1.96 in constant currency and grow between 15% to 17% and be between $1.96 and $2.00 in USD.",
+        "midpoint": {
+          "value": 1.98,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 67,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2026 revenue expected to be $67 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "For fiscal year 2026, we expect revenue of $67 billion and capital expenditures of $50 billion. This is unchanged from our most recent previous guidance.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 67,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Most recent previous fiscal 2026 revenue guidance was $67 billion.",
+        "extraction_type": "inferred",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "For fiscal year 2026, we expect revenue of $67 billion and capital expenditures of $50 billion. This is unchanged from our most recent previous guidance.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "For fiscal year 2026, we expect revenue of $67 billion and capital expenditures of $50 billion. This is unchanged from our most recent previous guidance."
+      },
+      "notes": "No supplied earlier filing contains this guidance. Previous value is derived from the current filing's statement that the guidance is unchanged from the most recent previous guidance.",
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "capital_expenditures",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 50,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2026 capital expenditures expected to be $50 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "For fiscal year 2026, we expect revenue of $67 billion and capital expenditures of $50 billion. This is unchanged from our most recent previous guidance.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 50,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Most recent previous fiscal 2026 capital expenditures guidance was $50 billion.",
+        "extraction_type": "inferred",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "For fiscal year 2026, we expect revenue of $67 billion and capital expenditures of $50 billion. This is unchanged from our most recent previous guidance.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "For fiscal year 2026, we expect revenue of $67 billion and capital expenditures of $50 billion. This is unchanged from our most recent previous guidance."
+      },
+      "notes": "No supplied earlier filing contains this guidance. Previous value is derived from the current filing's statement that the guidance is unchanged from the most recent previous guidance.",
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2027",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 90,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2027 total revenue expected to be $90 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "For fiscal year 2027, we are raising total revenue guidance to $90 billion.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "For fiscal year 2027, we are raising total revenue guidance to $90 billion."
+      },
+      "notes": "The company says it is raising this guidance, but neither the supplied earlier filings nor the current filing gives the previous value.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2027 and beyond",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Oracle expects to comfortably meet and likely exceed its revenue growth rate forecast for fiscal 2027 and beyond.",
+        "extraction_type": "explicit",
+        "source_accession": "0001193125-26-100148",
+        "source_text": "These market dynamics enable Oracle to comfortably meet and likely exceed our revenue growth rate forecast for FY27 and beyond.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001193125-26-100148",
+    "sec_filing_date": "2026-03-10",
+    "sec_acceptance_utc": "2026-03-10T20:12:51+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

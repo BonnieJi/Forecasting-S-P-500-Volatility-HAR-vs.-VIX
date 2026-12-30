@@ -1,0 +1,288 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000046619-25-000060",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 1147.6,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Consolidated net sales",
+        "source_text": "Net sales increased 16% to a record $1,147.6 million in the third quarter of fiscal 2025, up from $992.2 million in the third quarter of fiscal 2024.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": 1.26,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share attributable to HEICO shareholders",
+        "source_text": "an increase in net income of 30% to a record $177.3 million, or $1.26 per diluted share, in the third quarter of fiscal 2025",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 39.84,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Calculated as (net sales - cost of sales) / net sales; consolidated gross margin is not printed in the filing",
+        "source_text": "Net sales | $1,147,591 | $992,246 ... Cost of sales | 690,434 | 602,976",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 0.61,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated from net sales and cost of sales: 39.84% in Q3 fiscal 2025 versus 39.23% in Q3 fiscal 2024",
+        "source_text": "Net sales | $1,147,591 | $992,246 ... Cost of sales | 690,434 | 602,976",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 23.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Consolidated operating margin",
+        "source_text": "The Company's consolidated operating margin improved to 23.1% in the third quarter of fiscal 2025, up from 21.8% in the third quarter of fiscal 2024.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 1.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated as 23.1% minus 21.8%, both printed",
+        "source_text": "The Company's consolidated operating margin improved to 23.1% in the third quarter of fiscal 2025, up from 21.8% in the third quarter of fiscal 2024.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "operating_cash_flow",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO forecasts strong operating cash flow for fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000060",
+        "source_text": "We continue to forecast strong cash flow from operations for fiscal 2025.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO forecasts strong operating cash flow for fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000042",
+        "source_text": "We continue to forecast strong cash flow from operations for fiscal 2025.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "We continue to forecast strong cash flow from operations for fiscal 2025."
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Flight Support Group",
+      "basis": null,
+      "fiscal_period": "unspecified future period",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO is confident of achieving net sales growth for the Flight Support Group.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000060",
+        "source_text": "As we look ahead, we remain confident in achieving net sales growth across both the Flight Support Group and Electronic Technologies Group segments, driven by continued organic demand for most of our products.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO is confident of achieving net sales growth for the Flight Support Group during the remainder of fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000042",
+        "source_text": "As we look ahead to the remainder of fiscal 2025, we remain confident in achieving net sales growth across both the Flight Support Group and Electronic Technologies Group segments, driven primarily by strong organic demand for most of our products.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "not_comparable",
+      "stated_change": null,
+      "notes": "The current statement does not specify a fiscal period, whereas the previous statement refers to the remainder of fiscal 2025.",
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Electronic Technologies Group",
+      "basis": null,
+      "fiscal_period": "unspecified future period",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO is confident of achieving net sales growth for the Electronic Technologies Group.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000060",
+        "source_text": "As we look ahead, we remain confident in achieving net sales growth across both the Flight Support Group and Electronic Technologies Group segments, driven by continued organic demand for most of our products.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO is confident of achieving net sales growth for the Electronic Technologies Group during the remainder of fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000042",
+        "source_text": "As we look ahead to the remainder of fiscal 2025, we remain confident in achieving net sales growth across both the Flight Support Group and Electronic Technologies Group segments, driven primarily by strong organic demand for most of our products.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "not_comparable",
+      "stated_change": null,
+      "notes": "The current statement does not specify a fiscal period, whereas the previous statement refers to the remainder of fiscal 2025.",
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000046619-25-000060",
+    "sec_filing_date": "2025-08-25",
+    "sec_acceptance_utc": "2025-08-25T21:15:03+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

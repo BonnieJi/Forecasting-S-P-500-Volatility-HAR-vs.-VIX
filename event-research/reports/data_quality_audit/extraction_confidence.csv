@@ -1,0 +1,3 @@
+confidence,filings,numeric_facts,numeric_errors,numeric_minor_issues,numeric_uncertain,guidance_correct_under_prompt,guidance_incorrect_under_prompt,guidance_incorrect_against_reference,filings_with_llm_issue_under_prompt,filings_with_llm_issue_against_reference,full_review_facts,full_review_captured
+high,38,433,0,7,1,35,0,4,0,4,187,35
+medium,2,26,0,2,1,1,1,1,1,1,0,0

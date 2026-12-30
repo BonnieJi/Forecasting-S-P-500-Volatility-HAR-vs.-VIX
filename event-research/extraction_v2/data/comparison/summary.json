@@ -1,0 +1,80 @@
+{
+  "filings": 40,
+  "guidance_items": 501,
+  "guidance_directions": {
+    "unknown": 229,
+    "unclear": 97,
+    "raised": 70,
+    "lowered": 61,
+    "reaffirmed": 44
+  },
+  "comparison_types": {
+    "unavailable": 267,
+    "calculated": 170,
+    "explicit": 64
+  },
+  "period_types": {
+    "quarterly": 154,
+    "annual": 306,
+    "unspecified": 12,
+    "long_term": 28,
+    "half_year": 1
+  },
+  "previous_available": 272,
+  "previous_from_earlier_filing": 268,
+  "previous_from_current_filing": 4,
+  "conflicts": 1,
+  "old_filing_directions": {
+    "unclear": 18,
+    "raised": 5,
+    "not_disclosed": 6,
+    "mixed": 4,
+    "maintained": 4,
+    "lowered": 3
+  },
+  "proposed_filing_summaries": {
+    "unclear": 5,
+    "unknown": 10,
+    "raised": 4,
+    "not_disclosed": 5,
+    "mixed": 8,
+    "reaffirmed": 6,
+    "lowered": 2
+  },
+  "old_matches_previous_audit": 21,
+  "proposed_matches_previous_audit": 19,
+  "qualitative_filings": 5,
+  "qualitative_items": 69,
+  "qualitative_by_filing": {
+    "BA 2024-10-11": 14,
+    "GOOGL 2026-02-04": 15,
+    "LHX 2024-10-24": 22,
+    "MRVL 2025-05-06": 5,
+    "SMCI 2026-05-05": 13
+  },
+  "qualitative_categories": {
+    "operational_constraints": 5,
+    "material_risks": 13,
+    "capacity_and_utilization": 4,
+    "management_outlook": 6,
+    "changes_in_business_conditions": 20,
+    "demand_acceleration_or_deterioration": 17,
+    "customer_orders_and_cancellations": 1,
+    "supply_chain_developments": 2,
+    "backlog_changes": 1
+  },
+  "qualitative_novelty": {
+    "new": 24,
+    "updated": 34,
+    "repeated": 10,
+    "unknown": 1
+  },
+  "qualitative_confidence": {
+    "high": 40,
+    "medium": 29
+  },
+  "qualitative_types": {
+    "explicit": 68,
+    "inferred": 1
+  }
+}

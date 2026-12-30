@@ -1,0 +1,2272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proposed Version 2 earnings filing extraction schema",
+  "description": "Design proposal only. Cross-record integrity and semantic rules are listed in x-semantic-rules.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "2.0-proposal"
+    },
+    "filing": {
+      "$ref": "#/$defs/filing"
+    },
+    "extracted": {
+      "type": "object",
+      "properties": {
+        "financial_facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/financial_fact"
+          }
+        },
+        "guidance": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/guidance"
+          }
+        },
+        "unusual_items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/unusual_item"
+          }
+        },
+        "developments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/development"
+          }
+        },
+        "risks_and_outlook": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/risk_outlook"
+          }
+        }
+      },
+      "required": [
+        "financial_facts",
+        "guidance",
+        "unusual_items",
+        "developments",
+        "risks_and_outlook"
+      ],
+      "additionalProperties": false
+    },
+    "normalized_facts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/normalized_fact"
+      }
+    },
+    "calculated_metrics": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/calculated_metric"
+      }
+    },
+    "interpretations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/interpretation"
+      }
+    },
+    "assessments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/assessment"
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relationship"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "filing",
+    "extracted",
+    "normalized_facts",
+    "calculated_metrics",
+    "interpretations",
+    "assessments",
+    "relationships"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "accession": {
+          "type": "string",
+          "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+        },
+        "document": {
+          "type": "string",
+          "minLength": 1,
+          "description": "8-K, Exhibit 99.1, or another identified document."
+        },
+        "section": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "line": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Verbatim source quotation."
+        },
+        "original_label": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "table_context": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "description": "Table header, column and unit context needed to interpret a table row."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "accession",
+        "document",
+        "section",
+        "line",
+        "quote",
+        "original_label",
+        "table_context"
+      ],
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "extraction_type": {
+          "enum": [
+            "explicit",
+            "derived"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        },
+        "calculation_formula": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "input_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "extraction_type",
+        "evidence",
+        "calculation_formula",
+        "input_refs"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "extraction_type": {
+                "const": "derived"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "calculation_formula": {
+                "type": "string",
+                "minLength": 1
+              },
+              "input_refs": {
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "calculation_formula": {
+                "type": "null"
+              },
+              "input_refs": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "explicit_provenance": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/provenance"
+        },
+        {
+          "properties": {
+            "extraction_type": {
+              "const": "explicit"
+            }
+          }
+        }
+      ]
+    },
+    "derived_provenance": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/provenance"
+        },
+        {
+          "properties": {
+            "extraction_type": {
+              "const": "derived"
+            }
+          }
+        }
+      ]
+    },
+    "period": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Period as written in the source, or 'unspecified'."
+        },
+        "type": {
+          "enum": [
+            "quarterly",
+            "annual",
+            "half_year",
+            "year_to_date",
+            "trailing_twelve_months",
+            "instant",
+            "multi_year",
+            "run_rate",
+            "date_range",
+            "unspecified"
+          ]
+        },
+        "fiscal_year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fiscal_quarter": {
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            null
+          ]
+        },
+        "start_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "end_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "label",
+        "type",
+        "fiscal_year",
+        "fiscal_quarter",
+        "start_date",
+        "end_date"
+      ],
+      "additionalProperties": false
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "company",
+            "segment",
+            "product",
+            "program",
+            "geography",
+            "other"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Company name or the source's name for the scope."
+        },
+        "parent_name": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "additional_dimensions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "segment",
+                  "product",
+                  "program",
+                  "geography",
+                  "other"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "type",
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "type",
+        "name",
+        "parent_name",
+        "additional_dimensions"
+      ],
+      "additionalProperties": false,
+      "description": "Use the names disclosed by each company. Additional dimensions represent intersections, such as a product sold in a particular geography."
+    },
+    "accounting_basis": {
+      "enum": [
+        "GAAP",
+        "non-GAAP",
+        "unknown"
+      ]
+    },
+    "eps_type": {
+      "enum": [
+        "basic",
+        "diluted",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "reporting_status": {
+      "enum": [
+        "preliminary",
+        "final",
+        "unknown"
+      ]
+    },
+    "unit": {
+      "enum": [
+        "one",
+        "thousand",
+        "million",
+        "billion",
+        "percent",
+        "percentage_points",
+        "basis_points",
+        "per_share",
+        "shares",
+        "ratio",
+        "count",
+        "days",
+        "other"
+      ]
+    },
+    "qualifier": {
+      "enum": [
+        "exact",
+        "approximate",
+        "greater_than",
+        "at_least",
+        "less_than",
+        "at_most",
+        "unknown"
+      ]
+    },
+    "currency": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "metric": {
+      "enum": [
+        "revenue",
+        "revenue_growth",
+        "revenue_change",
+        "revenue_run_rate",
+        "eps",
+        "eps_growth",
+        "eps_change",
+        "net_income",
+        "net_income_growth",
+        "operating_income",
+        "operating_income_growth",
+        "gross_profit",
+        "cost_of_revenue",
+        "operating_margin",
+        "gross_margin",
+        "margin_change",
+        "ebitda",
+        "adjusted_ebitda",
+        "ebitda_margin",
+        "operating_cash_flow",
+        "free_cash_flow",
+        "capital_expenditure",
+        "cash_and_equivalents",
+        "marketable_securities",
+        "cash_and_investments",
+        "debt",
+        "debt_issuance",
+        "debt_repayment",
+        "interest_expense",
+        "accounts_receivable",
+        "inventory",
+        "accounts_payable",
+        "working_capital",
+        "working_capital_cash_flow",
+        "dividend_per_share",
+        "dividends_paid",
+        "share_repurchases",
+        "investment",
+        "operating_expense",
+        "research_and_development",
+        "other_income",
+        "tax_rate",
+        "shares",
+        "orders",
+        "book_to_bill",
+        "backlog",
+        "operating_kpi",
+        "cost_savings",
+        "other",
+        "metric_growth",
+        "metric_change",
+        "current_assets",
+        "current_liabilities",
+        "repurchase_authorization",
+        "guidance_midpoint",
+        "guidance_low",
+        "guidance_high",
+        "guidance_width_change"
+      ]
+    },
+    "comparison": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "year_over_year",
+            "quarter_over_quarter",
+            "sequential",
+            "versus_prior_balance",
+            "other"
+          ]
+        },
+        "period": {
+          "$ref": "#/$defs/period"
+        },
+        "comparative_fact_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "type",
+        "period",
+        "comparative_fact_id"
+      ],
+      "additionalProperties": false
+    },
+    "financial_fact": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metric": {
+          "$ref": "#/$defs/metric"
+        },
+        "underlying_metric": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/metric"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "original_metric_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "range": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "low": {
+                  "type": "number"
+                },
+                "high": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "low",
+                "high"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reported_text": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "qualifier": {
+          "$ref": "#/$defs/qualifier"
+        },
+        "sign_convention": {
+          "enum": [
+            "signed",
+            "magnitude",
+            "not_applicable"
+          ]
+        },
+        "unit": {
+          "$ref": "#/$defs/unit"
+        },
+        "unit_detail": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "period": {
+          "$ref": "#/$defs/period"
+        },
+        "comparison": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/comparison"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "accounting_basis": {
+          "$ref": "#/$defs/accounting_basis"
+        },
+        "basis_detail": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "description": "Distinguishes variants such as organic, constant-currency or pension-adjusted measures."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "eps_type": {
+          "$ref": "#/$defs/eps_type"
+        },
+        "reporting_status": {
+          "$ref": "#/$defs/reporting_status"
+        },
+        "observation_role": {
+          "enum": [
+            "current",
+            "comparative",
+            "calculation_input"
+          ]
+        },
+        "value_origin": {
+          "const": "reported"
+        },
+        "qualifiers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "provenance": {
+          "$ref": "#/$defs/explicit_provenance"
+        }
+      },
+      "required": [
+        "id",
+        "metric",
+        "underlying_metric",
+        "original_metric_label",
+        "value",
+        "range",
+        "reported_text",
+        "qualifier",
+        "sign_convention",
+        "unit",
+        "unit_detail",
+        "currency",
+        "period",
+        "comparison",
+        "scope",
+        "accounting_basis",
+        "basis_detail",
+        "eps_type",
+        "reporting_status",
+        "observation_role",
+        "value_origin",
+        "qualifiers",
+        "provenance"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "range": {
+                "type": "object",
+                "properties": {
+                  "low": {
+                    "type": "number"
+                  },
+                  "high": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "low",
+                  "high"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "range": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "metric": {
+                "const": "eps"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "unit": {
+                "const": "per_share"
+              },
+              "currency": {
+                "type": "string"
+              },
+              "eps_type": {
+                "enum": [
+                  "basic",
+                  "diluted",
+                  "unknown"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "calculated_metric": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metric": {
+          "$ref": "#/$defs/metric"
+        },
+        "underlying_metric": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/metric"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "original_metric_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "number"
+        },
+        "range": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "low": {
+                  "type": "number"
+                },
+                "high": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "low",
+                "high"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reported_text": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "qualifier": {
+          "$ref": "#/$defs/qualifier"
+        },
+        "sign_convention": {
+          "enum": [
+            "signed",
+            "magnitude",
+            "not_applicable"
+          ]
+        },
+        "unit": {
+          "$ref": "#/$defs/unit"
+        },
+        "unit_detail": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "period": {
+          "$ref": "#/$defs/period"
+        },
+        "comparison": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/comparison"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "accounting_basis": {
+          "$ref": "#/$defs/accounting_basis"
+        },
+        "basis_detail": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "description": "Distinguishes variants such as organic, constant-currency or pension-adjusted measures."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "eps_type": {
+          "$ref": "#/$defs/eps_type"
+        },
+        "reporting_status": {
+          "$ref": "#/$defs/reporting_status"
+        },
+        "observation_role": {
+          "enum": [
+            "current",
+            "comparative",
+            "calculation_input"
+          ]
+        },
+        "value_origin": {
+          "const": "calculated"
+        },
+        "qualifiers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "provenance": {
+          "$ref": "#/$defs/derived_provenance"
+        },
+        "reported_counterpart_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "metric",
+        "underlying_metric",
+        "original_metric_label",
+        "value",
+        "range",
+        "reported_text",
+        "qualifier",
+        "sign_convention",
+        "unit",
+        "unit_detail",
+        "currency",
+        "period",
+        "comparison",
+        "scope",
+        "accounting_basis",
+        "basis_detail",
+        "eps_type",
+        "reporting_status",
+        "observation_role",
+        "value_origin",
+        "qualifiers",
+        "provenance",
+        "reported_counterpart_id"
+      ],
+      "additionalProperties": false
+    },
+    "amount": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "low": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "high": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "form": {
+          "enum": [
+            "point",
+            "range",
+            "lower_bound",
+            "upper_bound",
+            "qualitative",
+            "withdrawn",
+            "unknown"
+          ]
+        },
+        "qualitative_text": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/unit"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit_detail": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "qualifier": {
+          "$ref": "#/$defs/qualifier"
+        },
+        "tolerance": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "number"
+                },
+                "unit": {
+                  "enum": [
+                    "percent",
+                    "percentage_points",
+                    "absolute"
+                  ]
+                }
+              },
+              "required": [
+                "value",
+                "unit"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "provenance": {
+          "$ref": "#/$defs/explicit_provenance"
+        }
+      },
+      "required": [
+        "value",
+        "low",
+        "high",
+        "form",
+        "qualitative_text",
+        "unit",
+        "unit_detail",
+        "currency",
+        "qualifier",
+        "tolerance",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "guidance_direction": {
+      "enum": [
+        "raised",
+        "lowered",
+        "reaffirmed",
+        "narrowed",
+        "widened",
+        "withdrawn",
+        "newly_issued",
+        "updated_with_unknown_direction",
+        "not_applicable",
+        "unknown"
+      ]
+    },
+    "guidance": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metric": {
+          "$ref": "#/$defs/metric"
+        },
+        "original_metric_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "period": {
+          "$ref": "#/$defs/period"
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "accounting_basis": {
+          "$ref": "#/$defs/accounting_basis"
+        },
+        "basis_detail": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "eps_type": {
+          "$ref": "#/$defs/eps_type"
+        },
+        "current": {
+          "$ref": "#/$defs/amount"
+        },
+        "previous": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/amount"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reported_midpoint": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/amount"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "calculated_value_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "comparability": {
+          "enum": [
+            "comparable",
+            "not_comparable",
+            "unknown"
+          ]
+        },
+        "explicit_revision_status": {
+          "enum": [
+            "raised",
+            "lowered",
+            "reaffirmed",
+            "narrowed",
+            "widened",
+            "withdrawn",
+            "initiated",
+            "updated",
+            "none_stated"
+          ]
+        },
+        "explicit_revision_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "direction": {
+          "$ref": "#/$defs/guidance_direction"
+        },
+        "additional_directions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/guidance_direction"
+          }
+        },
+        "direction_basis": {
+          "enum": [
+            "explicit",
+            "calculated",
+            "unavailable"
+          ]
+        },
+        "direction_provenance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/provenance"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "amount": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/amount"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "provenance": {
+                "$ref": "#/$defs/explicit_provenance"
+              }
+            },
+            "required": [
+              "description",
+              "amount",
+              "provenance"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "qualifiers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "provenance": {
+          "$ref": "#/$defs/explicit_provenance"
+        }
+      },
+      "required": [
+        "id",
+        "metric",
+        "original_metric_label",
+        "period",
+        "scope",
+        "accounting_basis",
+        "basis_detail",
+        "eps_type",
+        "current",
+        "previous",
+        "reported_midpoint",
+        "calculated_value_ids",
+        "comparability",
+        "explicit_revision_status",
+        "explicit_revision_evidence",
+        "direction",
+        "additional_directions",
+        "direction_basis",
+        "direction_provenance",
+        "assumptions",
+        "qualifiers",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "unusual_item": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "effect": {
+          "enum": [
+            "charge",
+            "gain",
+            "mixed"
+          ]
+        },
+        "type": {
+          "enum": [
+            "restructuring",
+            "impairment",
+            "contract_loss",
+            "litigation",
+            "acquisition_related",
+            "divestiture",
+            "program",
+            "compensation",
+            "inventory_write_down",
+            "investment_gain_loss",
+            "other"
+          ]
+        },
+        "amount": {
+          "$ref": "#/$defs/amount"
+        },
+        "cause": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "period": {
+          "$ref": "#/$defs/period"
+        },
+        "tax_basis": {
+          "enum": [
+            "pre_tax",
+            "after_tax",
+            "tax_effect",
+            "unknown"
+          ]
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "reporting_status": {
+          "$ref": "#/$defs/reporting_status"
+        },
+        "hierarchy_role": {
+          "enum": [
+            "total",
+            "subtotal",
+            "component",
+            "standalone"
+          ]
+        },
+        "parent_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "breakdown_completeness": {
+          "enum": [
+            "complete",
+            "partial",
+            "none",
+            "unknown"
+          ]
+        },
+        "related_financial_fact_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "impacts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "metric": {
+                "$ref": "#/$defs/metric"
+              },
+              "original_label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "value": {
+                "type": "number"
+              },
+              "unit": {
+                "$ref": "#/$defs/unit"
+              },
+              "currency": {
+                "$ref": "#/$defs/currency"
+              },
+              "tax_basis": {
+                "enum": [
+                  "pre_tax",
+                  "after_tax",
+                  "tax_effect",
+                  "unknown"
+                ]
+              },
+              "eps_type": {
+                "$ref": "#/$defs/eps_type"
+              },
+              "provenance": {
+                "$ref": "#/$defs/explicit_provenance"
+              }
+            },
+            "required": [
+              "metric",
+              "original_label",
+              "value",
+              "unit",
+              "currency",
+              "tax_basis",
+              "eps_type",
+              "provenance"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "provenance": {
+          "$ref": "#/$defs/explicit_provenance"
+        }
+      },
+      "required": [
+        "id",
+        "original_label",
+        "effect",
+        "type",
+        "amount",
+        "cause",
+        "period",
+        "tax_basis",
+        "scope",
+        "reporting_status",
+        "hierarchy_role",
+        "parent_id",
+        "breakdown_completeness",
+        "related_financial_fact_ids",
+        "impacts",
+        "provenance"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "hierarchy_role": {
+                "const": "component"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parent_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "hierarchy_role": {
+                "enum": [
+                  "total",
+                  "standalone"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "parent_id": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "development": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "orders",
+            "book_to_bill",
+            "backlog",
+            "cancellation",
+            "demand_change",
+            "customer_win",
+            "customer_loss",
+            "production_change",
+            "delivery_delay",
+            "certification_delay",
+            "capacity_constraint",
+            "capacity_expansion",
+            "labor_disruption",
+            "supply_chain",
+            "product_launch",
+            "product_discontinuation",
+            "acquisition",
+            "divestiture",
+            "pricing",
+            "financing",
+            "segment_performance",
+            "cost_savings",
+            "other"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "period": {
+          "$ref": "#/$defs/period"
+        },
+        "direction": {
+          "enum": [
+            "increase",
+            "decrease",
+            "mixed",
+            "unchanged",
+            "started",
+            "ended",
+            "delayed",
+            "unclear",
+            "not_applicable"
+          ]
+        },
+        "event_status": {
+          "enum": [
+            "occurred",
+            "ongoing",
+            "planned",
+            "anticipated",
+            "completed",
+            "pending",
+            "cancelled",
+            "unknown"
+          ]
+        },
+        "related_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "provenance": {
+          "$ref": "#/$defs/explicit_provenance"
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "description",
+        "scope",
+        "period",
+        "direction",
+        "event_status",
+        "related_ids",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "risk_outlook": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "risk",
+            "management_outlook",
+            "strategic_change",
+            "reporting_reliability"
+          ]
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "period": {
+          "$ref": "#/$defs/period"
+        },
+        "related_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "provenance": {
+          "$ref": "#/$defs/explicit_provenance"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "statement",
+        "scope",
+        "period",
+        "related_ids",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "normalized_fact": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_component": {
+          "enum": [
+            "value",
+            "current_low",
+            "current_high",
+            "current_value",
+            "previous_low",
+            "previous_high",
+            "previous_value",
+            "amount"
+          ]
+        },
+        "metric": {
+          "$ref": "#/$defs/metric"
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "enum": [
+            "currency_units",
+            "percent",
+            "percentage_points",
+            "per_share",
+            "shares",
+            "ratio",
+            "count",
+            "days",
+            "other"
+          ]
+        },
+        "currency": {
+          "$ref": "#/$defs/currency"
+        },
+        "period": {
+          "$ref": "#/$defs/period"
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "accounting_basis": {
+          "$ref": "#/$defs/accounting_basis"
+        },
+        "basis_detail": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "provenance": {
+          "$ref": "#/$defs/derived_provenance"
+        }
+      },
+      "required": [
+        "id",
+        "source_id",
+        "source_component",
+        "metric",
+        "value",
+        "unit",
+        "currency",
+        "period",
+        "scope",
+        "accounting_basis",
+        "basis_detail",
+        "rules",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "interpretation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "business_implication": {
+          "enum": [
+            "positive",
+            "negative",
+            "mixed",
+            "unclear",
+            "not_applicable"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "type": "object",
+          "properties": {
+            "extraction_type": {
+              "const": "derived"
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidence"
+              },
+              "minItems": 1
+            },
+            "calculation_formula": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "input_refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "extraction_type",
+            "evidence",
+            "calculation_formula",
+            "input_refs"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "subject_ids",
+        "statement",
+        "business_implication",
+        "rationale",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "assessment": {
+      "type": "object",
+      "properties": {
+        "subject_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "object",
+          "properties": {
+            "level": {
+              "enum": [
+                "high",
+                "medium",
+                "low"
+              ]
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "level",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "novelty": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "new",
+                "updated",
+                "repeated",
+                "resolved",
+                "no_longer_disclosed",
+                "unknown"
+              ]
+            },
+            "compared_accessions": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+              }
+            },
+            "previous_evidence": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidence"
+              }
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "compared_accessions",
+            "previous_evidence",
+            "rationale"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "subject_id",
+        "confidence",
+        "novelty"
+      ],
+      "additionalProperties": false
+    },
+    "relationship": {
+      "type": "object",
+      "properties": {
+        "from_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "duplicate_of",
+            "rounded_version_of",
+            "component_of",
+            "included_in_financial_result",
+            "causes",
+            "related_to",
+            "conflicts_with",
+            "supersedes"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "from_id",
+        "to_id",
+        "type",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "filing": {
+      "type": "object",
+      "properties": {
+        "accession": {
+          "type": "string",
+          "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+        },
+        "cik": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ticker": {
+          "type": "string",
+          "minLength": 1
+        },
+        "company": {
+          "type": "string",
+          "minLength": 1
+        },
+        "form": {
+          "type": "string",
+          "minLength": 1
+        },
+        "amendment_of": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sec_filing_date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "sec_acceptance_timestamp": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verified_public_availability_timestamp": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verified_public_availability_source": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "public_availability_status": {
+          "enum": [
+            "verified",
+            "unknown"
+          ]
+        },
+        "pipeline_first_seen_timestamp": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reporting_period": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/period"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reporting_status": {
+          "enum": [
+            "preliminary",
+            "final",
+            "mixed",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "reporting_status_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "event_category": {
+          "enum": [
+            "earnings_release",
+            "preliminary_results",
+            "guidance_update",
+            "other"
+          ]
+        },
+        "documents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "document": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "document",
+              "name",
+              "sha256"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "accession",
+        "cik",
+        "ticker",
+        "company",
+        "form",
+        "amendment_of",
+        "sec_filing_date",
+        "sec_acceptance_timestamp",
+        "verified_public_availability_timestamp",
+        "verified_public_availability_source",
+        "public_availability_status",
+        "pipeline_first_seen_timestamp",
+        "reporting_period",
+        "reporting_status",
+        "reporting_status_evidence",
+        "event_category",
+        "documents"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "public_availability_status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verified_public_availability_timestamp": {
+                "type": "null"
+              },
+              "verified_public_availability_source": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "public_availability_status": {
+                "const": "verified"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verified_public_availability_timestamp": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "verified_public_availability_source": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "x-calculation-policy": [
+    {
+      "result": "gross_profit",
+      "formula": "revenue - cost_of_revenue"
+    },
+    {
+      "result": "gross_margin",
+      "formula": "gross_profit / revenue * 100; or (revenue - cost_of_revenue) / revenue * 100"
+    },
+    {
+      "result": "operating_income",
+      "formula": "gross_profit - operating_expenses"
+    },
+    {
+      "result": "operating_margin",
+      "formula": "operating_income / revenue * 100"
+    },
+    {
+      "result": "revenue_growth",
+      "formula": "(current_revenue - prior_revenue) / prior_revenue * 100"
+    },
+    {
+      "result": "eps_growth",
+      "formula": "(current_eps - prior_eps) / prior_eps * 100"
+    },
+    {
+      "result": "margin_change",
+      "formula": "current_margin - prior_margin, in percentage points; multiply by 100 for basis points"
+    },
+    {
+      "result": "free_cash_flow",
+      "formula": "operating_cash_flow - capital_expenditure_magnitude"
+    },
+    {
+      "result": "guidance_bounds",
+      "formula": "center - tolerance; center + tolerance"
+    },
+    {
+      "result": "guidance_midpoint",
+      "formula": "(low + high) / 2, for bounded ranges only"
+    },
+    {
+      "result": "guidance_width_change",
+      "formula": "(current_high - current_low) - (previous_high - previous_low)"
+    },
+    {
+      "result": "metric_growth",
+      "formula": "(current - prior) / prior * 100, for like-for-like financial metrics"
+    },
+    {
+      "result": "working_capital",
+      "formula": "current_assets - current_liabilities"
+    },
+    {
+      "result": "book_to_bill",
+      "formula": "orders / revenue"
+    },
+    {
+      "result": "actual_range_midpoint",
+      "formula": "(low + high) / 2"
+    }
+  ],
+  "x-semantic-rules": [
+    "All record IDs are unique; every reference resolves to an existing record.",
+    "Evidence belongs to the current filing or an eligible earlier filing of the same company.",
+    "Monetary values require currency; non-monetary values have null currency.",
+    "Low must not exceed high. Midpoints are calculated only for bounded ranges.",
+    "Calculations require compatible metric definitions, accounting basis, EPS type, scope, currency and periods.",
+    "Charge hierarchies are acyclic. Aggregate either a parent or its components, never both.",
+    "Each extracted, normalized and calculated record and each interpretation has one assessment.",
+    "Preliminary results for a completed period are financial facts, not guidance.",
+    "No trading decisions are permitted.",
+    "A later filing may supersede a preliminary result through a supersedes relationship; retain both versions.",
+    "Previous-filing evidence must have been available before the current filing's decision time.",
+    "Generic boilerplate risk disclosures are excluded from risks_and_outlook.",
+    "No longer disclosed is distinct from resolved and requires comparison with an earlier filing."
+  ],
+  "x-guidance-direction-rules": {
+    "explicit_statement": "An explicit statement in the filing is sufficient, even if previous numerical values are unavailable.",
+    "newly_issued": "Only when the company explicitly initiates or first issues the guidance.",
+    "updated_with_unknown_direction": "The company states that guidance changed or was updated, and the direction cannot be established.",
+    "unknown": "No revision status is stated and no comparable previous guidance is available.",
+    "not_applicable": "The record is a forward-looking target for which a revision comparison does not apply; explain in qualifiers."
+  }
+}

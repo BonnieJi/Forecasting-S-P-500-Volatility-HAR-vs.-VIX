@@ -1,0 +1,43 @@
+{
+  "accession": "0001652044-26-000012",
+  "guidance": [
+    {
+      "metric": "capital_expenditures",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 175,
+        "high": 185,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Alphabet anticipates 2026 capital expenditures of $175 billion to $185 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001652044-26-000012",
+        "source_text": "our 2026 CapEx investments are anticipated to be in the range of $175 to $185 billion."
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Earlier supplied filings contain capital expenditure guidance only for 2025."
+    }
+  ]
+}

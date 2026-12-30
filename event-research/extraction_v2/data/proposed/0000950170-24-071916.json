@@ -1,0 +1,395 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000950170-24-071916",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 14287,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenues",
+        "source_text": "Total revenues | 14,287 | 100% | 13,837 | 100% | 3% | 4%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": 1.11,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "DILUTED EARNINGS PER SHARE | $1.11 | $1.63 | $1.19 | $1.67 | (7%) | (2%) | (5%) | (1%)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.63,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "DILUTED EARNINGS PER SHARE | $1.11 | $1.63 | $1.19 | $1.67 | (7%) | (2%) | (5%) | (1%)",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 33,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin was 33%, and non-GAAP operating margin was 47%.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 47,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin was 33%, and non-GAAP operating margin was 47%.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 288,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "In US dollars; 311 bp in constant currency",
+        "source_text": "OPERATING MARGIN % | 33% | 47% | 30% | 44% | 288 bp. | 219 bp. | 311 bp. | 235 bp.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 219,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "In US dollars; 235 bp in constant currency",
+        "source_text": "OPERATING MARGIN % | 33% | 47% | 30% | 44% | 288 bp. | 219 bp. | 311 bp. | 235 bp.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": [
+      {
+        "value": 12.5,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": null,
+        "comparison": null,
+        "description": "Combined value of over 30 AI sales contracts, stated as more than $12.5 billion; no value is given for any single contract",
+        "source_text": "In Q4 alone, Oracle signed over 30 AI sales contracts totaling more than $12.5 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog": [
+      {
+        "value": 98,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q4 fiscal 2024",
+        "basis": null,
+        "comparison": null,
+        "description": "Total Remaining Performance Obligations (RPO); the filing does not use the word backlog",
+        "source_text": "Q4 Total Remaining Performance Obligations up 44% to $98 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 44,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q4 fiscal 2024",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Change in Total Remaining Performance Obligations (RPO); the comparison period is not stated for this line and is taken as year over year like the other headline growth rates",
+        "source_text": "Q4 Total Remaining Performance Obligations up 44% to $98 billion",
+        "extraction_type": "explicit"
+      }
+    ]
+  },
+  "guidance": [
+    {
+      "metric": "revenue_growth",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Oracle expects double-digit revenue growth in fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000950170-24-071916",
+        "source_text": "Throughout fiscal year 2025, I expect continued strong AI demand to push Oracle sales and RPO even higher—and result in double-digit revenue growth this fiscal year.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "remaining_performance_obligations",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Oracle expects continued strong AI demand to push remaining performance obligations higher throughout fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000950170-24-071916",
+        "source_text": "Throughout fiscal year 2025, I expect continued strong AI demand to push Oracle sales and RPO even higher—and result in double-digit revenue growth this fiscal year.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_acceleration",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Oracle expects each successive quarter of fiscal 2025 to grow faster than the previous quarter as OCI capacity begins to catch up with demand.",
+        "extraction_type": "explicit",
+        "source_accession": "0000950170-24-071916",
+        "source_text": "Throughout fiscal year 2025, I expect continued strong AI demand to push Oracle sales and RPO even higher—and result in double-digit revenue growth this fiscal year. ... I also expect that each successive quarter should grow faster than the previous quarter—as OCI capacity begins to catch up with demand.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Cloud database",
+      "basis": null,
+      "fiscal_period": "unspecified",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Oracle expects Azure/OCI cloud capacity to accelerate cloud database growth.",
+        "extraction_type": "explicit",
+        "source_accession": "0000950170-24-071916",
+        "source_text": "As this Azure/OCI cloud capacity becomes available to the large installed base of Microsoft and Oracle customers, it will turbocharge our cloud database growth.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000950170-24-071916",
+    "sec_filing_date": "2024-06-11",
+    "sec_acceptance_utc": "2024-06-11T20:15:50+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

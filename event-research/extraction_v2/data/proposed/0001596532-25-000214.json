@@ -1,0 +1,390 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001596532-25-000214",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 2204.8,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Printed as $2.205 billion in the highlights",
+        "source_text": "Total revenue | 2,204.8 | 1,690.4 | 4,209.6 | 3,261.8",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 2.25,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "third quarter of 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Approximate figure",
+        "source_text": "For the third quarter of 2025, we expect: ... Revenue of approximately $2.25 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.7,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "GAAP net income of $888.8 million, or $0.70 per diluted share",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.73,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended June 30, 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted net income per share",
+        "source_text": "Non-GAAP net income of $923.5 million, or $0.73 per diluted share",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 65.2,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP gross margin | 65.2% | 64.9% | 64.5% | 64.3%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 65.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP gross margin | 65.6% | 65.4% | 64.9% | 64.8%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 0.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "65.2% less 64.9%",
+        "source_text": "GAAP gross margin of 65.2%, compared to GAAP gross margin of 63.7% in the first quarter of 2025 and 64.9% in the second quarter of 2024.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 1.5,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "65.2% less 63.7%",
+        "source_text": "GAAP gross margin of 65.2%, compared to GAAP gross margin of 63.7% in the first quarter of 2025 and 64.9% in the second quarter of 2024.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "65.6% less 65.4%",
+        "source_text": "Non-GAAP gross margin of 65.6%, compared to non-GAAP gross margin of 64.1% in the first quarter of 2025 and 65.4% in the second quarter of 2024.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 1.5,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "65.6% less 64.1%",
+        "source_text": "Non-GAAP gross margin of 65.6%, compared to non-GAAP gross margin of 64.1% in the first quarter of 2025 and 65.4% in the second quarter of 2024.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 44.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin | 44.7% | 41.4% | 43.8% | 41.7%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 48.8,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin | 48.8% | 46.5% | 48.3% | 46.9%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 3.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "44.7% less 41.4%",
+        "source_text": "GAAP operating margin | 44.7% | 41.4% | 43.8% | 41.7%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 2.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 30, 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "48.8% less 46.5%",
+        "source_text": "Non-GAAP operating margin | 48.8% | 46.5% | 48.3% | 46.9%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2.25,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Revenue expected to be approximately $2.25 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001596532-25-000214",
+        "source_text": "For the third quarter of 2025, we expect: ... •Revenue of approximately $2.25 billion",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 64,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Non-GAAP gross margin expected to be approximately 64%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001596532-25-000214",
+        "source_text": "For the third quarter of 2025, we expect: ... •Non-GAAP gross margin of approximately 64%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 47,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Non-GAAP operating margin expected to be approximately 47%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001596532-25-000214",
+        "source_text": "For the third quarter of 2025, we expect: ... •Non-GAAP operating margin of approximately 47%.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001596532-25-000214",
+    "sec_filing_date": "2025-08-05",
+    "sec_acceptance_utc": "2025-08-05T20:09:13+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

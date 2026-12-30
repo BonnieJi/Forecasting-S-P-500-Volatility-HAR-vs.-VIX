@@ -1,0 +1,954 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001375365-26-000013",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 10243014,
+        "low": null,
+        "high": null,
+        "unit": "thousand",
+        "currency": "USD",
+        "period": "third quarter of fiscal year 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Net sales; the release describes its unaudited figures as preliminary",
+        "source_text": "Net sales | $10,243,014 | $4,599,913 | $27,943,295 | $16,215,131",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 11.0,
+        "high": 12.5,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter of fiscal year 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 38.9,
+        "high": 40.4,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "For fiscal year 2026, the Company expects net sales in the range of $38.9 billion to $40.4 billion.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.72,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal year 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per common share",
+        "source_text": "Diluted net income per common share of $0.72 versus $0.60 in Q2'26 and $0.17 in Q3'25.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.84,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of fiscal year 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted net income per common share",
+        "source_text": "Non-GAAP diluted net income per common share of $0.84 versus $0.31 in Q3'25.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 0.53,
+        "high": 0.67,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter of fiscal year 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP net income per diluted share",
+        "source_text": "for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 0.65,
+        "high": 0.79,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter of fiscal year 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP net income per diluted share",
+        "source_text": "for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 9.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal year 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP gross margin",
+        "source_text": "Gross margin of 9.9% versus 6.3% in Q2'26 and 9.6% in Q3'25.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 10.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal year 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP gross margin",
+        "source_text": "Non-GAAP gross margin of 10.1% versus 9.7% in Q3'25.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 0.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "9.9% less 9.6% in Q3'25",
+        "source_text": "Gross margin of 9.9% versus 6.3% in Q2'26 and 9.6% in Q3'25.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 3.6,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2026",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "9.9% less 6.3% in Q2'26",
+        "source_text": "Gross margin of 9.9% versus 6.3% in Q2'26 and 9.6% in Q3'25.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "third quarter of fiscal year 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "10.1% less 9.7% in Q3'25",
+        "source_text": "Non-GAAP gross margin of 10.1% versus 9.7% in Q3'25.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 6.11,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter of fiscal year 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Income from operations of 625,868 divided by net sales of 10,243,014 (in thousands)",
+        "source_text": "Net sales | $10,243,014 | $4,599,913 | $27,943,295 | $16,215,131 ... Income from operations | 625,868 | 146,780 | 1,282,422 | 1,024,603",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 11.0,
+        "high": 12.5,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-26-000013",
+        "source_text": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79.",
+        "midpoint": {
+          "value": 11.75,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 0.53,
+        "high": 0.67,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 GAAP diluted EPS expected to be $0.53 to $0.67.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-26-000013",
+        "source_text": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79.",
+        "midpoint": {
+          "value": 0.6000000000000001,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 0.65,
+        "high": 0.79,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 non-GAAP diluted EPS expected to be $0.65 to $0.79.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-26-000013",
+        "source_text": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79.",
+        "midpoint": {
+          "value": 0.72,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 19.4,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Q4 fiscal 2026 GAAP diluted EPS projection assumes a tax rate of approximately 19.4%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-26-000013",
+        "source_text": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 19.4% and 20.4%, respectively, and a fully diluted share count of 695 million shares for GAAP and fully diluted share count of 712 million shares for non-GAAP. The outlook for the fourth quarter of fiscal year 2026 GAAP net income per diluted share includes approximately $95 million in expected stock-based compensation, net of related tax effects of $30 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 20.4,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Q4 fiscal 2026 non-GAAP diluted EPS projection assumes a tax rate of approximately 20.4%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-26-000013",
+        "source_text": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 19.4% and 20.4%, respectively, and a fully diluted share count of 695 million shares for GAAP and fully diluted share count of 712 million shares for non-GAAP. The outlook for the fourth quarter of fiscal year 2026 GAAP net income per diluted share includes approximately $95 million in expected stock-based compensation, net of related tax effects of $30 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_shares",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 695000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 GAAP diluted EPS projection assumes 695 million fully diluted shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0001375365-26-000013",
+        "source_text": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 19.4% and 20.4%, respectively, and a fully diluted share count of 695 million shares for GAAP and fully diluted share count of 712 million shares for non-GAAP. The outlook for the fourth quarter of fiscal year 2026 GAAP net income per diluted share includes approximately $95 million in expected stock-based compensation, net of related tax effects of $30 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Printed as 695 million shares; converted to an absolute count because the schema has no scaled count unit.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_shares",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 712000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Q4 fiscal 2026 non-GAAP diluted EPS projection assumes 712 million fully diluted shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0001375365-26-000013",
+        "source_text": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 19.4% and 20.4%, respectively, and a fully diluted share count of 695 million shares for GAAP and fully diluted share count of 712 million shares for non-GAAP. The outlook for the fourth quarter of fiscal year 2026 GAAP net income per diluted share includes approximately $95 million in expected stock-based compensation, net of related tax effects of $30 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Printed as 712 million shares; converted to an absolute count because the schema has no scaled count unit.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "stock_based_compensation",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 95.0,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Q4 fiscal 2026 GAAP diluted EPS outlook includes approximately $95 million in expected stock-based compensation.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-26-000013",
+        "source_text": "The Company expects net sales in the range of $11.0 billion and $12.5 billion for the fourth quarter of fiscal year 2026 ending June 30, 2026, GAAP net income per diluted share of $0.53 to $0.67 and non-GAAP net income per diluted share of $0.65 to $0.79. The Company’s projections for GAAP and non-GAAP net income per diluted share assume a tax rate of approximately 19.4% and 20.4%, respectively, and a fully diluted share count of 695 million shares for GAAP and fully diluted share count of 712 million shares for non-GAAP. The outlook for the fourth quarter of fiscal year 2026 GAAP net income per diluted share includes approximately $95 million in expected stock-based compensation, net of related tax effects of $30 million that are excluded from non-GAAP net income per diluted share.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 38.9,
+        "high": 40.4,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "For fiscal year 2026, the Company expects net sales in the range of $38.9 billion to $40.4 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-26-000013",
+        "source_text": "For fiscal year 2026, the Company expects net sales in the range of $38.9 billion to $40.4 billion.",
+        "midpoint": {
+          "value": 39.65,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "lower_bound",
+        "low": 40.0,
+        "high": null,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "inclusive_bound",
+        "statement": "Fiscal 2026 net sales expected to be at least $40.0 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001375365-26-000006",
+        "source_text": "For fiscal year 2026, the Company expects net sales of at least $40.0 billion.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Previous guidance was a lower bound of at least $40.0 billion; current guidance is a bounded range that overlaps that bound.",
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": [
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Supermicro's CEO said the company's transformation into a total datacenter infrastructure provider is accelerating.",
+      "source_text": "Supermicro's transformation into a total datacenter infrastructure provider is accelerating,",
+      "extraction_type": "explicit",
+      "period": "Q3 fiscal 2026",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001375365-25-000029",
+        "previous_source_text": "Powered by DCBBS, Supermicro is expanding/transforming into a leading AI and datacenter infrastructure company",
+        "explanation": "The November 2025 filing described Supermicro as expanding and transforming into a leading AI and datacenter infrastructure company; the current filing says this transformation is accelerating."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The CEO directly states the acceleration; the positive direction and the association with the reported quarter are contextual."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Supermicro's DCBBS business is growing rapidly, which the CEO cited as evidence that the business remains robust.",
+      "source_text": "Our margin recovery and the rapid growth of our DCBBS business demonstrate that our business remains robust.",
+      "extraction_type": "explicit",
+      "period": "Q3 fiscal 2026",
+      "direction": "positive",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "Earlier supplied filings discussed DCBBS products and their benefits, but none of the supplied earlier filings described rapid growth of the DCBBS business."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Supermicro reported a margin recovery, with GAAP gross margin rising to 9.9% from 6.3% in the previous quarter.",
+      "source_text": "Gross margin of 9.9% versus 6.3% in Q2'26 and 9.6% in Q3'25. ... Our margin recovery and the rapid growth of our DCBBS business demonstrate that our business remains robust.",
+      "extraction_type": "explicit",
+      "period": "Q3 fiscal 2026",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001375365-26-000006",
+        "previous_source_text": "Gross margin of 6.3% versus 9.3% in Q1'26 and 11.8% in Q2'25",
+        "explanation": "The February 2026 filing reported a decline in gross margin to 6.3% from 9.3%; the current filing reports a recovery in the following quarter."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Net sales declined sequentially to $10.2 billion from $12.7 billion in the previous quarter, while remaining well above $4.6 billion a year earlier.",
+      "source_text": "Net sales of $10.2 billion versus $12.7 billion in Q2'26 and $4.6 billion in Q3'25.",
+      "extraction_type": "inferred",
+      "period": "Q3 fiscal 2026",
+      "direction": "mixed",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "This is a disclosure for the third quarter of fiscal 2026; the supplied earlier filings contain only forecasts for that quarter."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The sales figures are explicit, but using them as an indicator of demand requires interpretation, and sequential and year-over-year movements differ."
+      }
+    },
+    {
+      "category": "capacity_and_utilization",
+      "statement": "Supermicro added new US manufacturing facilities in Silicon Valley.",
+      "source_text": "With the addition of our new US manufacturing facilities in Silicon Valley, we are exceptionally well-positioned to meet the massive demand for various AI and enterprise verticals.",
+      "extraction_type": "explicit",
+      "period": "unspecified",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001375365-26-000006",
+        "previous_source_text": "With our leading AI server and storage technology foundation, strong customer engagements, and expanding global manufacturing footprint, we are scaling rapidly to support large AI and enterprise deployments",
+        "explanation": "The February 2026 filing referred generally to an expanding global manufacturing footprint; the current filing specifically reports the addition of new Silicon Valley facilities."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The addition of facilities is directly stated, but the filing does not specify when they were added."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Supermicro's CEO described demand across various AI and enterprise verticals as massive.",
+      "source_text": "we are exceptionally well-positioned to meet the massive demand for various AI and enterprise verticals.",
+      "extraction_type": "explicit",
+      "period": "unspecified",
+      "direction": "positive",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0001375365-26-000006",
+        "previous_source_text": "we are scaling rapidly to support large AI and enterprise deployments while continuing to strengthen our operational and financial execution",
+        "explanation": "Earlier supplied filings also described strong demand for AI and enterprise deployments, including the February 2026 filing."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The demand characterization is direct, but no specific period is given."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "Operations used $6.6 billion of cash in the third quarter of fiscal 2026.",
+      "source_text": "Cash flow used in operations for Q3'26 of $6.6 billion and capital expenditures and investments of $97 million.",
+      "extraction_type": "explicit",
+      "period": "Q3 fiscal 2026",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001375365-26-000006",
+        "previous_source_text": "Cash flow used in operations for Q2'26 of $24 million",
+        "explanation": "The February 2026 filing reported operating cash use of $24 million in the second quarter; the current quarter's operating cash use is substantially larger."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The cash outflow is directly reported; classifying it as a negative liquidity development involves some interpretation."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "At March 31, 2026, Supermicro had $1.3 billion in cash and cash equivalents and $8.8 billion in bank debt and convertible notes.",
+      "source_text": "As of March 31, 2026, total cash and cash equivalents was $1.3 billion and total bank debt and convertible notes were $8.8 billion.",
+      "extraction_type": "explicit",
+      "period": "March 31, 2026",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001375365-26-000006",
+        "previous_source_text": "As of December 31, 2025, total cash and cash equivalents was $4.1 billion and total bank debt and convertible notes were $4.9 billion.",
+        "explanation": "The February 2026 filing reported $4.1 billion of cash and $4.9 billion of bank debt and convertible notes at December 31, 2025; cash has since fallen and debt has risen."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The balances are directly reported; the negative direction reflects the decline in cash and increase in debt relative to the prior quarter."
+      }
+    },
+    {
+      "category": "supply_chain_developments",
+      "statement": "Inventories increased to $11.10 billion at March 31, 2026 from $4.68 billion at June 30, 2025.",
+      "source_text": "CONDENSED CONSOLIDATED BALANCE SHEETS ... (in thousands) ... March 31, | June 30, ... 2026 | 2025 ... Inventories | 11,103,376 | 4,680,375",
+      "extraction_type": "explicit",
+      "period": "June 30, 2025 to March 31, 2026",
+      "direction": "unclear",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001375365-26-000006",
+        "previous_source_text": "CONDENSED CONSOLIDATED BALANCE SHEETS ... (in thousands) ... December 31, | June 30, ... 2025 | 2025 ... Inventories | 10,595,448 | 4,680,375",
+        "explanation": "The February 2026 filing reported inventories of $10.60 billion at December 31, 2025; inventories increased further by March 31, 2026."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The inventory balances are explicit, but the filing does not explain the increase or its business implications."
+      }
+    },
+    {
+      "category": "supply_chain_developments",
+      "statement": "Inventory valuation write-downs were $239.3 million in the first nine months of fiscal 2026, compared with $159.1 million a year earlier.",
+      "source_text": "CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS ... (in thousands) ... Nine Months Ended March 31, ... 2026 | 2025 ... Inventory valuation adjustment write-down | 239,255 | 159,050",
+      "extraction_type": "explicit",
+      "period": "first nine months of fiscal 2026",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001375365-26-000006",
+        "previous_source_text": "CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS ... Inventory valuation adjustment write-down | 169,100 | 34,032",
+        "explanation": "The February 2026 filing reported $169.1 million of inventory write-downs for the first six months of fiscal 2026; the current filing updates this to nine months."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The amounts are directly reported; the negative business implication is a reasonable interpretation."
+      }
+    },
+    {
+      "category": "backlog_changes",
+      "statement": "Current deferred revenue increased to $1.47 billion at March 31, 2026 from $369 million at June 30, 2025, and non-current deferred revenue increased to $663 million from $363 million.",
+      "source_text": "CONDENSED CONSOLIDATED BALANCE SHEETS ... (in thousands) ... March 31, | June 30, ... 2026 | 2025 ... Deferred revenue | 1,472,235 | 368,737 ... Deferred revenue, non-current | 663,410 | 362,645",
+      "extraction_type": "explicit",
+      "period": "June 30, 2025 to March 31, 2026",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001375365-26-000006",
+        "previous_source_text": "Deferred revenue | 774,846 | 368,737 ... Deferred revenue, non-current | 527,909 | 362,645",
+        "explanation": "The February 2026 filing reported lower deferred revenue at December 31, 2025: $775 million current and $528 million non-current."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The balances are explicit, but the filing does not explain why deferred revenue increased."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "The Board is conducting an independent review of certain transactions involving export-control issues, and the outcome could affect forecasts, current preliminary results and prior-period results.",
+      "source_text": "In addition, as the Company has disclosed, the Board is conducting an independent review of certain transactions in connection with export-control issues. The outcome of that investigation could affect our forecasts, these preliminary results and prior period results.",
+      "extraction_type": "explicit",
+      "period": "unspecified",
+      "direction": "negative",
+      "novelty": {
+        "status": "unknown",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "The current filing says the company has previously disclosed this review, but none of the supplied earlier filings mentions it, so the earlier disclosure itself cannot be compared."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly describes the review and its potential effects."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "The reported third-quarter financial results are preliminary because the quarterly closing procedures are incomplete, and final results may differ materially.",
+      "source_text": "The Company has provided preliminary estimates of financial results primarily because its financial closing procedures for the quarter ended March 31, 2026 are not yet complete. The data are not a comprehensive statement of the Company's results for such periods, and the actual results may differ materially from these preliminary estimated data.",
+      "extraction_type": "explicit",
+      "period": "Q3 fiscal 2026",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "The immediately preceding February 2026 earnings release did not describe its results as preliminary. Earlier supplied filings presented preliminary results for other periods, but none disclosed the preliminary status of the quarter ended March 31, 2026."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The preliminary status is directly stated; treating this accounting uncertainty as negative involves some interpretation."
+      }
+    }
+  ],
+  "timestamps": {
+    "accession": "0001375365-26-000013",
+    "sec_filing_date": "2026-05-05",
+    "sec_acceptance_utc": "2026-05-05T20:08:27+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

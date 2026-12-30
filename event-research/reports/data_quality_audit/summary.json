@@ -1,0 +1,151 @@
+{
+  "manual_audit": {
+    "rows": 852,
+    "completed_verdicts": 0,
+    "correct_value_entries": 0,
+    "comments": 0,
+    "verdict_counts": {
+      "(blank)": 852
+    }
+  },
+  "sec_metadata_retrieved_at_utc": "2026-12-28T06:46:06.268456+00:00",
+  "extraction": {
+    "filings": 40,
+    "numeric_facts": 459,
+    "guidance_magnitudes": 38,
+    "source_hashes_match": 40,
+    "automated_numeric_problems": 0,
+    "review_numeric_checked": 472,
+    "numeric_verdicts": {
+      "no_error_found": 448,
+      "minor_issue": 9,
+      "uncertain": 2
+    },
+    "extraction_types": {
+      "explicit": 336,
+      "calculated": 123
+    },
+    "actual_or_guidance": {
+      "actual": 358,
+      "guidance": 73,
+      "orders_or_backlog": 28
+    },
+    "units": {
+      "percentage_points": 119,
+      "percent": 116,
+      "per_share": 97,
+      "billion": 58,
+      "million": 50,
+      "basis_points": 17,
+      "thousand": 2
+    },
+    "currencies": {
+      "(unavailable)": 252,
+      "USD": 207
+    },
+    "guidance_llm": {
+      "unclear": 18,
+      "not_disclosed": 6,
+      "raised": 5,
+      "mixed": 4,
+      "maintained": 4,
+      "lowered": 3
+    },
+    "guidance_reference": {
+      "newly_issued": 14,
+      "raised": 7,
+      "not_disclosed": 6,
+      "reaffirmed": 5,
+      "mixed": 4,
+      "lowered": 4
+    },
+    "guidance_evidence_types": {
+      "inferred": 14,
+      "explicit": 12,
+      "calculated": 8,
+      "unavailable": 6
+    },
+    "guidance_prompt_verdicts": {
+      "correct": 36,
+      "uncertain": 3,
+      "incorrect": 1
+    },
+    "guidance_reference_verdicts": {
+      "correct": 21,
+      "schema_limitation": 14,
+      "incorrect": 5
+    },
+    "novelty": {
+      "correct": 40
+    },
+    "event_type": {
+      "correct": 39,
+      "uncertain": 1
+    },
+    "tone": {
+      "correct": 19,
+      "incorrect": 16,
+      "uncertain": 5
+    },
+    "deterministic_disagreements": 7,
+    "completeness_status": {
+      "missed": 140,
+      "captured": 35,
+      "partial": 12
+    },
+    "review_guidance_quotes_not_found": [],
+    "review_completeness_quotes_not_found": []
+  },
+  "timestamps": {
+    "events": 386,
+    "unique_accessions": 386,
+    "in_panel": 341,
+    "evaluated": 278,
+    "status": {
+      "session_consistent_publication_time_uncertain": 376,
+      "specific_concern": 10
+    },
+    "sessions": {
+      "after_hours": 252,
+      "pre_market": 134
+    },
+    "flags": {
+      "within_30_minutes_of_close": 225,
+      "multiple_company_filings_same_day": 23,
+      "announcement_date_before_sec_filing": 15,
+      "marked_stale_and_excluded": 11,
+      "linked_filing_after_decision": 2,
+      "spans_weekend": 2,
+      "within_30_minutes_of_open": 1
+    },
+    "events_with_errors": 0,
+    "specific_concerns": 10,
+    "specific_concerns_in_panel": 9,
+    "specific_concerns_evaluated": 6,
+    "decision_precedes_acceptance": 0,
+    "decision_precedes_recorded_availability": 0,
+    "minimum_hours_acceptance_to_decision": 6.849,
+    "median_hours_acceptance_to_decision": 23.713,
+    "calendar": {
+      "price_start": "2023-06-01",
+      "price_end": "2026-12-24",
+      "spy_days_not_in_nyse_calendar": [],
+      "nyse_days_missing_from_spy": []
+    },
+    "original_panels": {
+      "method_a_panel": {
+        "rows": 375,
+        "entry_equals_open_after_reaction_day": 375,
+        "entry_equals_first_open_after_filing": 0,
+        "reaction_day_mismatches": 0
+      },
+      "earnings_study": {
+        "rows": 386,
+        "entry_equals_open_after_reaction_day": 0,
+        "entry_equals_first_open_after_filing": 386
+      }
+    },
+    "first_seen_rows": 7,
+    "first_seen_overlap": 0
+  }
+}

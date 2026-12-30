@@ -1,0 +1,12 @@
+check,max_difference,passed
+original_ridge versus previous diagnostic f_regression,7.216449660063518e-16,True
+original_bayes versus previous diagnostic f_bayes,5.551115123125783e-16,True
+original_ml versus previous diagnostic f_ml,9.8879238130678e-17,True
+ridge_A versus previous diagnostic f_regression_abn,9.992007221626409e-16,True
+bayes_A versus previous diagnostic f_bayes_abn,1.2490009027033011e-15,True
+ml_A versus previous diagnostic f_ml_abn,9.86623976961809e-17,True
+method_a versus previous diagnostic f_method_a,9.8879238130678e-17,True
+rule versus previous diagnostic f_rule,0.0,True
+Trading sides versus existing strategy functions (12 events),0.0,True
+Separate simulator versus eventkit.sim.simulate,0.0,True
+Weighted ridge with unit weights versus primary ridge,0.0,True

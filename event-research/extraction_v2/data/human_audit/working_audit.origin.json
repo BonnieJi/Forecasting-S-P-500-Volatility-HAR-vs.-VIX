@@ -1,0 +1,7 @@
+{
+  "original": "data/audited_filings/audit_sheet.csv",
+  "original_sha256": "78989258e9a5899ae45a959aae9beb59ad8b0d3164de030bc3c2e252c7f4eba9",
+  "original_rows": 852,
+  "working_rows": 1044,
+  "created_at_utc": "2026-12-28T06:54:50.581256+00:00"
+}

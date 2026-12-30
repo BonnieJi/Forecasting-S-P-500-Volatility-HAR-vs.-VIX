@@ -1,0 +1,2823 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000813672-25-000108",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 1.275,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue of $1.275 billion, compared to revenue of $1.061 billion in Q2 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 1.305,
+        "high": 1.335,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue outlook",
+        "source_text": "Q3 2025 Outlook • Revenue: 1.305 billion - $1.335 billion",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 5.21,
+        "high": 5.27,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue outlook",
+        "source_text": "Revenue in the range of $5.21 billion to $5.27 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.59,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share; includes a one-time charge related to the DOJ and BIS settlements",
+        "source_text": "GAAP diluted net income per share of $0.59, compared to $0.84 in Q2 2024",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.65,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "Non-GAAP diluted net income per share of $1.65, compared to $1.28 in Q2 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 1.14,
+        "high": 1.2,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Three Months Ending September 30, 2025 | Year Ending December 31, 2025 ... Diluted net income per share on a GAAP basis | $1.14 to $1.20 | $3.97 to $4.07",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 1.75,
+        "high": 1.81,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Three Months Ending September 30, 2025 | Year Ending December 31, 2025 ... Diluted net income per share on a non-GAAP basis† | $1.75 to $1.81 | $6.85 to $6.95",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 3.97,
+        "high": 4.07,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "GAAP diluted net income per share in the range of $3.97 to $4.07",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 6.85,
+        "high": 6.95,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Non-GAAP diluted net income per share in the range of $6.85 to $6.95",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 85.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP Gross Margin | 86.9% | 86.6% | 83.8% | 86.5% | 85.6%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 87.2,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP Gross Margin | 88.5% | 88.6% | 85.5% | 88.4% | 87.2%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -1.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "85.6% in Q2 2025 less 86.9% in Q2 2024",
+        "source_text": "GAAP Gross Margin | 86.9% | 86.6% | 83.8% | 86.5% | 85.6%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -1.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "87.2% in Q2 2025 less 88.5% in Q2 2024",
+        "source_text": "Non-GAAP Gross Margin | 88.5% | 88.6% | 85.5% | 88.4% | 87.2%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 19.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Includes a one-time charge related to the DOJ and BIS settlements",
+        "source_text": "GAAP operating margin of 19.0%, compared to 27.7% in Q2 2024",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 42.8,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin of 42.8%, compared to 40.1% in Q2 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -8.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "19.0% in Q2 2025 less 27.7% in Q2 2024",
+        "source_text": "GAAP operating margin of 19.0%, compared to 27.7% in Q2 2024",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 2.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "42.8% in Q2 2025 less 40.1% in Q2 2024",
+        "source_text": "Non-GAAP operating margin of 42.8%, compared to 40.1% in Q2 2024",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 6.4,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Quarter-end backlog",
+        "source_text": "Quarter-end backlog was $6.4 billion",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3.1,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Current remaining performance obligations (cRPO), contract revenue expected to be recognized in the next 12 months; not total backlog",
+        "source_text": "current remaining performance obligations (“cRPO”), contract revenue expected to be recognized as revenue in the next 12 months, was $3.1 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": -0.4,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2025 versus year-end 2024",
+        "basis": null,
+        "comparison": null,
+        "description": "$6.4 billion at Q2 2025 less $6.8 billion at the end of 2024; a two-quarter change, neither yoy nor qoq",
+        "source_text": "(In Billions) | 2021 | 2022 | 2023 | 2024 | Q2 2025 ... Backlog | $4.4 | $5.8 | $6.0 | $6.8 | $6.4",
+        "extraction_type": "calculated"
+      }
+    ]
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 5210,
+        "high": 5270,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 revenue: $5,210 - $5,270",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Total Revenue ($ Millions) | $4,641 | $5,150 - $5,230 | $5,210 - $5,270",
+        "midpoint": {
+          "value": 5240.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 5150,
+        "high": 5230,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 revenue: $5,150 - $5,230",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Total Revenue ($ Millions) | $4,641 | $5,140 - $5,220 | $5,150 - $5,230",
+        "midpoint": {
+          "value": 5190.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "We are raising our 2025 revenue outlook to 13% growth year-over-year, and non-GAAP operating margin to 44%."
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 50.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "narrowed",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_yoy",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 12,
+        "high": 14,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 revenue growth yoy: 12% - 14%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Y/Y Growth | 13% | 11% - 13% | 12% - 14%",
+        "midpoint": {
+          "value": 13.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 11,
+        "high": 13,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 revenue growth yoy: 11% - 13%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Y/Y Growth | 13% | 11% - 12% | 11% - 13%",
+        "midpoint": {
+          "value": 12.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "We are raising our 2025 revenue outlook to 13% growth year-over-year, and non-GAAP operating margin to 44%."
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 1.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_cagr_3_year",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 14,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 revenue cagr 3 year: ~14%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... 3-year CAGR | 9% | 11% | 12% | 15% | 15% | 16% | ~14%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 13,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 revenue cagr 3 year: ~13%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... 3-year CAGR | 9% | 11% | 12% | 15% | 15% | 16% | ~13%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 28.5,
+        "high": 29.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP operating margin: 28.5% - 29.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... GAAP Operating Margin | 29.1% | 30.25% - 31.25% | 28.5% - 29.5%",
+        "midpoint": {
+          "value": 29.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 30.25,
+        "high": 31.25,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP operating margin: 30.25% - 31.25%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... GAAP Operating Margin | 29.1% | 30.25% - 31.25% | 30.25% - 31.25%",
+        "midpoint": {
+          "value": 30.75,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -1.75,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 43.5,
+        "high": 44.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP operating margin: 43.5% - 44.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Non-GAAP Operating Margin | 42.5% | 43.25% - 44.25% | 43.5% - 44.5%",
+        "midpoint": {
+          "value": 44.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 43.25,
+        "high": 44.25,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP operating margin: 43.25% - 44.25%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Non-GAAP Operating Margin | 42.5% | 43.25% - 44.25% | 43.25% - 44.25%",
+        "midpoint": {
+          "value": 43.75,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "We are raising our 2025 revenue outlook to 13% growth year-over-year, and non-GAAP operating margin to 44%."
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.25,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin_adjusted_for_stock_based_compensation",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 35.2,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP operating margin adjusted for stock based compensation: 35.2%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... Non-GAAP operating margin adjusted for stock-based compensation* | 24.3% | 27.8% | 30.2% | 32.7% | 34.0% | 34.1% | 35.2%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 34.75,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP operating margin adjusted for stock based compensation: 34.75%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... Non-GAAP operating margin adjusted for stock-based compensation* | 24.3% | 27.8% | 30.2% | 32.7% | 34.0% | 34.1% | 34.75%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The profitability table reports values at the midpoint of the outlook.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1520,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP operating income: $1,520",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... GAAP operating income | $492 | $646 | $779 | $1,074 | $1,251 | $1,351 | $1,520",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1621,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP operating income: $1,621",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... GAAP operating income | $492 | $646 | $779 | $1,074 | $1,251 | $1,351 | $1,621",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The profitability table reports values at the midpoint of the outlook.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_income",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2306,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP operating income: $2,306",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... Non-GAAP operating income* | $749 | $944 | $1,111 | $1,436 | $1,717 | $1,974 | $2,306",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2271,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP operating income: $2,271",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... Non-GAAP operating income* | $749 | $944 | $1,111 | $1,436 | $1,717 | $1,974 | $2,271",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The profitability table reports values at the midpoint of the outlook.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_income_adjusted_for_stock_based_compensation",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1844,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP operating income adjusted for stock based compensation: $1,844",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... Non-GAAP operating income adjusted for stock-based compensation* | $567 | $747 | $901 | $1,166 | $1,391 | $1,583 | $1,844",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1805,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP operating income adjusted for stock based compensation: $1,805",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... Non-GAAP operating income adjusted for stock-based compensation* | $567 | $747 | $901 | $1,166 | $1,391 | $1,583 | $1,805",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The profitability table reports values at the midpoint of the outlook.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 3720,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 GAAP operating expenses: ~$3,720",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... GAAP operating expenses | $1,845 | $2,037 | $2,209 | $2,488 | $2,839 | $3,291 | ~$3,720",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 3569,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 GAAP operating expenses: ~$3,569",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... GAAP operating expenses | $1,845 | $2,037 | $2,209 | $2,488 | $2,839 | $3,291 | ~$3,569",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2934,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 non-GAAP operating expenses: ~$2,934",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... Non-GAAP operating expenses | $1,587 | $1,739 | $1,877 | $2,125 | $2,373 | $2,667 | ~$2,934",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2919,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 non-GAAP operating expenses: ~$2,919",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... Non-GAAP operating expenses | $1,587 | $1,739 | $1,877 | $2,125 | $2,373 | $2,667 | ~$2,919",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expense_growth_yoy",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 13,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 GAAP operating expense growth yoy: ~13%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... GAAP operating expense growth | 6% | 10% | 8% | 13% | 14% | 16% | ~13%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 8,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 GAAP operating expense growth yoy: ~8%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... GAAP operating expense growth | 6% | 10% | 8% | 13% | 14% | 16% | ~8%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expense_growth_yoy",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 10,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 non-GAAP operating expense growth yoy: ~10%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... Non-GAAP operating expense growth | 6% | 10% | 8% | 13% | 12% | 12% | ~10%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 9,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 non-GAAP operating expense growth yoy: ~9%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... Non-GAAP operating expense growth | 6% | 10% | 8% | 13% | 12% | 12% | ~9%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "stock_based_compensation_percent_of_revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -8.8,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 stock based compensation percent of revenue: (8.8)%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... Stock-based compensation | (7.8)% | (7.4)% | (7.0)% | (7.6)% | (8.0)% | (8.4)% | (8.8)%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -9,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 stock based compensation percent of revenue: (9.0)%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Profitability Trends ... (In Millions) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025E ... Stock-based compensation | (7.8)% | (7.4)% | (7.0)% | (7.6)% | (8.0)% | (8.4)% | (9.0)%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The profitability table reports values at the midpoint of the outlook.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1087,
+        "high": 1114,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP net income: $1,087 to $1,114",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending September 30, 2025 | Year Ending December 31, 2025 ... Net income on a GAAP basis | $314 to $330 | $1,087 to $1,114",
+        "midpoint": {
+          "value": 1100.5,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 1154,
+        "high": 1181,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP net income: $1,154 to $1,181",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending June 30, 2025 | Year Ending December 31, 2025 ... Net income on a GAAP basis | $242 to $259 | $1,154 to $1,181",
+        "midpoint": {
+          "value": 1167.5,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -67.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1877,
+        "high": 1904,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP net income: $1,877 to $1,904",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending September 30, 2025 | Year Ending December 31, 2025 ... Net income on a non-GAAP basis† | $480 to $496 | $1,877 to $1,904",
+        "midpoint": {
+          "value": 1890.5,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 1844,
+        "high": 1871,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP net income: $1,844 to $1,871",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending June 30, 2025 | Year Ending December 31, 2025 ... Net income on a non-GAAP basis† | $422 to $439 | $1,844 to $1,871",
+        "midpoint": {
+          "value": 1857.5,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 33.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 3.97,
+        "high": 4.07,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP diluted eps: $3.97 - $4.07",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... GAAP EPS | $3.85 | $4.21 - $4.31 | $3.97 - $4.07",
+        "midpoint": {
+          "value": 4.0200000000000005,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 4.21,
+        "high": 4.31,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP diluted eps: $4.21 - $4.31",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... GAAP EPS | $3.85 | $4.19 - $4.29 | $4.21 - $4.31",
+        "midpoint": {
+          "value": 4.26,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -0.23999999999999932,
+        "unit": "per_share",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 6.85,
+        "high": 6.95,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP diluted eps: $6.85 - $6.95",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Non-GAAP EPS | $5.97 | $6.73 - $6.83 | $6.85 - $6.95",
+        "midpoint": {
+          "value": 6.9,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 6.73,
+        "high": 6.83,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP diluted eps: $6.73 - $6.83",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Non-GAAP EPS | $5.97 | $6.65 - $6.75 | $6.73 - $6.83",
+        "midpoint": {
+          "value": 6.78,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "Raising 2025 Revenue, Non-GAAP EPS & Cash Flow Outlook"
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.1200000000000001,
+        "unit": "per_share",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps_growth_yoy",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 3,
+        "high": 6,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP diluted eps growth yoy: 3% - 6%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Y/Y Growth | 1% | 9% - 12% | 3% - 6%",
+        "midpoint": {
+          "value": 4.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 9,
+        "high": 12,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP diluted eps growth yoy: 9% - 12%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Y/Y Growth | 1% | 9% - 11% | 9% - 12%",
+        "midpoint": {
+          "value": 10.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -6.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps_growth_yoy",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 15,
+        "high": 16,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP diluted eps growth yoy: 15% - 16%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Y/Y Growth | 16% | 13% - 14% | 15% - 16%",
+        "midpoint": {
+          "value": 15.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 13,
+        "high": 14,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP diluted eps growth yoy: 13% - 14%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Y/Y Growth | 16% | 11% - 13% | 13% - 14%",
+        "midpoint": {
+          "value": 13.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 2.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps_cagr_3_year",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 17,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP diluted eps cagr 3 year: 17%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... 3-year Non-GAAP EPS CAGR** | 22% | 26% | 21% | 25% | 23% | 22% | 17%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 17,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP diluted eps cagr 3 year: 17%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2019 | 2020* | 2021 | 2022 | 2023* | 2024 | 2025E ... 3-year Non-GAAP EPS CAGR** | 22% | 26% | 21% | 25% | 23% | 22% | 17%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_cash_flow",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1650,
+        "high": 1750,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP operating cash flow: $1,650 - $1,750",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Cash Flow from Operations ($ Millions) | $1,261 | $1,600 - $1,700 | $1,650 - $1,750",
+        "midpoint": {
+          "value": 1700.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 1600,
+        "high": 1700,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP operating cash flow: $1,600 - $1,700",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Cash Flow from Operations ($ Millions) | $1,261 | $1,600 - $1,700 | $1,600 - $1,700",
+        "midpoint": {
+          "value": 1650.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "Raising 2025 operating cash flow outlook by $50 million at midpoint"
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 50.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "capital_expenditures",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 160,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 capital expenditures: ~$160",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Capital Expenditures ($ Millions) | $143 | ~$150 | ~$160",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 150,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 capital expenditures: ~$150",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Capital Expenditures ($ Millions) | $143 | ~$150 | ~$150",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "other_income_and_expense",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": -9,
+        "high": 11,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP other income and expense: $(9) - $11",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... GAAP Other Income & Expense ($ Millions) | $45 | $(57) - $(43) | $(9) - $11",
+        "midpoint": {
+          "value": 1.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": -57,
+        "high": -43,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 GAAP other income and expense: $(43) - $(57)",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... GAAP Other Income & Expense ($ Millions) | $45 | $(53) - $(67) | $(43) - $(57)",
+        "midpoint": {
+          "value": -50.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous filing printed the endpoints of this negative range in descending order; low and high are recorded in ascending numerical order.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 51.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "widened",
+      "conflicts": []
+    },
+    {
+      "metric": "other_income_and_expense",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": -52,
+        "high": -32,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP other income and expense: $(52) - $(32)",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Non-GAAP Other Income & Expense ($ Millions) | $(16) | $(54) - $(40) | $(52) - $(32)",
+        "midpoint": {
+          "value": -42.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": -54,
+        "high": -40,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP other income and expense: $(40) - $(54)",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Non-GAAP Other Income & Expense ($ Millions) | $(16) | $(53) - $(67) | $(40) - $(54)",
+        "midpoint": {
+          "value": -47.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous filing printed the endpoints of this negative range in descending order; low and high are recorded in ascending numerical order.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 5.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "widened",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 28,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 GAAP tax rate: ~28%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... GAAP Tax Rate | 24.4% | ~26% | ~28%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 26,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 GAAP tax rate: ~26%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... GAAP Tax Rate | 24.4% | ~25% | ~26%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 16.5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP tax rate: 16.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Non-GAAP Tax Rate | 16.5% | 16.5% | 16.5%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 16.5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 non-GAAP tax rate: 16.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Non-GAAP Tax Rate | 16.5% | 16.5% | 16.5%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "recurring_revenue_percent_of_revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 80,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 recurring revenue percent of revenue: ~80%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Recurring Revenue | 83% | ~80% | ~80%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 80,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 recurring revenue percent of revenue: ~80%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Recurring Revenue | 82.6% | ~80% | ~80%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Cadence updated its definition of recurring revenue in Q2 2025; the footnote describing the update appears under the historical revenue tables.",
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_from_beginning_backlog_percent",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 70,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 revenue from beginning backlog percent: ~70%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Revenue from Beginning Backlog | ~70% | ~70% | ~70%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 70,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 revenue from beginning backlog percent: ~70%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Revenue from Beginning Backlog | ~70% | ~70% | ~70%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "weighted_average_diluted_shares",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 273000000,
+        "high": 275000000,
+        "value": null,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 weighted average diluted shares: 273 - 275 million shares",
+        "extraction_type": "calculated",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Weighted Average Diluted Shares Outstanding (Millions) | 273.8 | 273 - 275 | 273 - 275",
+        "midpoint": {
+          "value": 274000000.0,
+          "unit": "count",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 273000000,
+        "high": 275000000,
+        "value": null,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 weighted average diluted shares: 273 - 275 million shares",
+        "extraction_type": "calculated",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... Weighted Average Diluted Shares Outstanding (Millions) | 273.8 | 274 - 276 | 273 - 275",
+        "midpoint": {
+          "value": 274000000.0,
+          "unit": "count",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "count",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "days_sales_outstanding",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 50,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 days sales outstanding: ~50 days",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... DSO | 48 | ~50 | ~50",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 50,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 days sales outstanding: ~50 days",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "Fiscal Year 2025 Financial Outlook ... FY 2024 | FY 2025E | FY 2025E ... DSO | 48 | ~50 | ~50",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1305,
+        "high": 1335,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 revenue: $1,305 - 1,335",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Third Quarter 2025 Financial Outlook ... Q3 2024 | Q2 2025* | Q3 2025E ... Total Revenue ($ Millions) | $1,215 | $1,275 | $1,305 - 1,335",
+        "midpoint": {
+          "value": 1320.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_qoq",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 2,
+        "high": 5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 revenue growth qoq: 2% - 5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Third Quarter 2025 Financial Outlook ... Q3 2024 | Q2 2025* | Q3 2025E ... Q/Q Growth | 3% | 2% - 5%",
+        "midpoint": {
+          "value": 3.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_yoy",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 7,
+        "high": 10,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 revenue growth yoy: 7% - 10%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Third Quarter 2025 Financial Outlook ... Q3 2024 | Q2 2025* | Q3 2025E ... Y/Y Growth | 20% | 7% - 10%",
+        "midpoint": {
+          "value": 8.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 32,
+        "high": 33,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 GAAP operating margin: 32% - 33%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Third Quarter 2025 Financial Outlook ... Q3 2024 | Q2 2025* | Q3 2025E ... GAAP Operating Margin | 28.8% | 19.0% | 32% - 33%",
+        "midpoint": {
+          "value": 32.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 45,
+        "high": 46,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 non-GAAP operating margin: 45% - 46%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Third Quarter 2025 Financial Outlook ... Q3 2024 | Q2 2025* | Q3 2025E ... Non-GAAP Operating Margin | 44.8% | 42.8% | 45% - 46%",
+        "midpoint": {
+          "value": 45.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1.14,
+        "high": 1.2,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 GAAP diluted eps: $1.14 - $1.20",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Third Quarter 2025 Financial Outlook ... Q3 2024 | Q2 2025* | Q3 2025E ... GAAP EPS | $0.87 | $0.59 | $1.14 - $1.20",
+        "midpoint": {
+          "value": 1.17,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1.75,
+        "high": 1.81,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 non-GAAP diluted eps: $1.75 - $1.81",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Third Quarter 2025 Financial Outlook ... Q3 2024 | Q2 2025* | Q3 2025E ... Non-GAAP EPS | $1.64 | $1.65 | $1.75 - $1.81",
+        "midpoint": {
+          "value": 1.78,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 314,
+        "high": 330,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 GAAP net income: $314 to $330",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending September 30, 2025 | Year Ending December 31, 2025 ... Net income on a GAAP basis | $314 to $330 | $1,087 to $1,114",
+        "midpoint": {
+          "value": 322.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 480,
+        "high": 496,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 non-GAAP net income: $480 to $496",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending September 30, 2025 | Year Ending December 31, 2025 ... Net income on a non-GAAP basis† | $480 to $496 | $1,877 to $1,904",
+        "midpoint": {
+          "value": 488.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "share_repurchases",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 200,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Expect to use approximately $200 million to repurchase Cadence shares in Q3",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "Expect to use approximately $200 million to repurchase Cadence shares in Q3",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "share_repurchases_percent_of_free_cash_flow",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "lower_bound",
+        "low": 50,
+        "high": null,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "inclusive_bound",
+        "statement": "Expect to use at least 50% of free cash flow to repurchase Cadence shares for the year",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "FY 2025 Outlook ... Expect to use at least 50% of free cash flow to repurchase Cadence shares for the year",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "lower_bound",
+        "low": 50,
+        "high": null,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "inclusive_bound",
+        "statement": "Expect to use at least 50% of free cash flow to repurchase Cadence shares for the year",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-25-000046",
+        "source_text": "FY 2025 Outlook ... Expect to use at least 50% of free cash flow to repurchase Cadence shares for the year",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "legal_settlement_cash_outflow",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 140.6,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Cadence anticipates a $140.6 million cash outflow relating to the DOJ and BIS settlements.",
+        "extraction_type": "inferred",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "For fiscal year 2025, the company expects: ... Cadence anticipates a $140.6 million cash outflow relating to the DOJ and BIS settlements.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The fiscal period is inferred from the surrounding fiscal 2025 outlook discussion.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "cash_tax_payment_reduction",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 140,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "In addition, Cadence expects to benefit from approximately $140 million in reduced cash tax payments due to the immediate expensing of U.S. R&D expenditures under the One Big Beautiful Bill Act.",
+        "extraction_type": "inferred",
+        "source_accession": "0000813672-25-000108",
+        "source_text": "For fiscal year 2025, the company expects: ... In addition, Cadence expects to benefit from approximately $140 million in reduced cash tax payments due to the immediate expensing of U.S. R&D expenditures under the One Big Beautiful Bill Act.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The fiscal period is inferred from the surrounding fiscal 2025 outlook discussion.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000813672-25-000108",
+    "sec_filing_date": "2025-07-28",
+    "sec_acceptance_utc": "2025-07-28T20:03:12+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

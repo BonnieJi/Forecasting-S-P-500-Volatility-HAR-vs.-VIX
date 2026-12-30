@@ -1,0 +1,476 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001326801-25-000050",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 42314,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue | $42,314 | $36,455 | 16%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 42.5,
+        "high": 45.5,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "second quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue; assumes foreign currency is an approximately 1% tailwind to year-over-year growth",
+        "source_text": "We expect second quarter 2025 total revenue to be in the range of $42.5-45.5 billion.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 6.43,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share",
+        "source_text": "Diluted earnings per share (EPS) | $6.43 | $4.71 | 37%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 82.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Revenue less cost of revenue, divided by revenue; neither gross profit nor gross margin is printed in the filing",
+        "source_text": "Revenue | $42,314 | $36,455 ... Cost of revenue | 7,572 | 6,640",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 0.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated gross margin of 82.1% versus 81.8% in the first quarter of 2024",
+        "source_text": "Revenue | $42,314 | $36,455 ... Cost of revenue | 7,572 | 6,640",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 41,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Operating margin",
+        "source_text": "Operating margin | 41% | 38%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended March 31, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Difference between the printed whole-percent margins; about 3.6 points if worked out from unrounded income from operations and revenue",
+        "source_text": "Operating margin | 41% | 38%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 42.5,
+        "high": 45.5,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q2 fiscal 2025 company GAAP revenue: $42.5 billion to $45.5 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001326801-25-000050",
+        "source_text": "We expect second quarter 2025 total revenue to be in the range of $42.5-45.5 billion.",
+        "midpoint": {
+          "value": 44.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "foreign_currency_impact_on_revenue_growth",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1,
+        "unit": "percentage_points",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Q2 fiscal 2025 company foreign currency impact on revenue growth: approximately 1 percentage points.",
+        "extraction_type": "explicit",
+        "source_accession": "0001326801-25-000050",
+        "source_text": "Our guidance assumes foreign currency is an approximately 1% tailwind to year-over-year total revenue growth, based on current exchange rates.",
+        "midpoint": {
+          "value": null,
+          "unit": "percentage_points",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percentage_points",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "total_expenses",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 113,
+        "high": 118,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 company GAAP total expenses: $113 billion to $118 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001326801-25-000050",
+        "source_text": "We expect full year 2025 total expenses to be in the range of $113-118 billion, lowered from our prior outlook of $114-119 billion.",
+        "midpoint": {
+          "value": 115.5,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 114,
+        "high": 119,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 company GAAP total expenses: $114 billion to $119 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001326801-25-000014",
+        "source_text": "We expect full year 2025 total expenses to be in the range of $114-119 billion.",
+        "midpoint": {
+          "value": 116.5,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "lowered",
+        "source_text": "We expect full year 2025 total expenses to be in the range of $113-118 billion, lowered from our prior outlook of $114-119 billion."
+      },
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": -1.0,
+        "unit": "billion",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "capital_expenditures",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 64,
+        "high": 72,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 company non-GAAP capital expenditures: $64 billion to $72 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001326801-25-000050",
+        "source_text": "We anticipate our full year 2025 capital expenditures, including principal payments on finance leases, will be in the range of $64-72 billion, increased from our prior outlook of $60-65 billion.",
+        "midpoint": {
+          "value": 68.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 60,
+        "high": 65,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 company non-GAAP capital expenditures: $60 billion to $65 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001326801-25-000014",
+        "source_text": "We anticipate our full year 2025 capital expenditures will be in the range of $60-65 billion.",
+        "midpoint": {
+          "value": 62.5,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "We anticipate our full year 2025 capital expenditures, including principal payments on finance leases, will be in the range of $64-72 billion, increased from our prior outlook of $60-65 billion."
+      },
+      "notes": "Capital expenditures include principal payments on finance leases.",
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 5.5,
+        "unit": "billion",
+        "extraction_type": "calculated"
+      },
+      "range_change": "widened",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 12,
+        "high": 15,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 company GAAP tax rate: 12% to 15%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001326801-25-000050",
+        "source_text": "Absent any changes to our tax landscape, we expect our full year 2025 tax rate to be in the range of 12-15%.",
+        "midpoint": {
+          "value": 13.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 12,
+        "high": 15,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 company GAAP tax rate: 12% to 15%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001326801-25-000014",
+        "source_text": "Absent any changes to our tax landscape, we expect our full year 2025 tax rate to be in the range of 12-15%.",
+        "midpoint": {
+          "value": 13.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Conditional on no changes to the tax landscape.",
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "regulatory_impact_on_revenue",
+      "scope": "Europe",
+      "basis": null,
+      "fiscal_period": "from Q3 fiscal 2025 onward",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Modifications to Meta's European advertising model could significantly affect its European business and revenue as early as the third quarter of 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0001326801-25-000050",
+        "source_text": "Based on feedback from the EC in connection with the DMA, we expect we will need to make some modifications to our model, which could result in a materially worse user experience for European users and a significant impact to our European business and revenue as early as the third quarter of 2025.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001326801-25-000050",
+    "sec_filing_date": "2025-04-30",
+    "sec_acceptance_utc": "2025-04-30T20:16:00+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

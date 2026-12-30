@@ -160,7 +160,8 @@ def existing_files():
         for p in sorted((ROOT / folder).rglob("*")):
             if not p.is_file() or "__pycache__" in p.parts:
                 continue
-            if DEFAULT_OUT in p.parents or p == DEFAULT_REPORT or p == Path(__file__).resolve():
+            if (DEFAULT_OUT in p.parents or p == DEFAULT_REPORT or p == Path(__file__).resolve()
+                    or p == ROOT / "reports" / "controlled_model_comparison_writer.py"):
                 continue
             result[str(p.relative_to(ROOT))] = sha(p)
     for name in ("run.py", "README.md"):
@@ -274,7 +275,8 @@ def input_hashes(events):
     names = ["out/events.json", "cache/prices.csv", "data/universe.csv",
              "reports/signal_diagnostic_predictions.csv", "out/compare.json"]
     names += [str(p.relative_to(ROOT)) for p in sorted((ROOT / "eventkit").glob("*.py"))]
-    names += ["reports/signal_diagnostic_report.py", "reports/controlled_model_comparison_report.py"]
+    names += ["reports/signal_diagnostic_report.py", "reports/controlled_model_comparison_report.py",
+             "reports/controlled_model_comparison_writer.py"]
     names += [f"cache/filings/{a}.json.gz" for a in sorted(set(events.accession))]
     names += [str(p.relative_to(ROOT)) for p in sorted((ROOT / "cache").glob("sub_*.json"))]
     return {n: sha(ROOT / n) for n in names}
@@ -564,7 +566,7 @@ def simulate(calls, px, start, end):
             trades.append({
                 "event_id": p["event_id"], "ticker": p["ticker"], "side": p["side"],
                 "entry": str(p["entry"].date()), "exit": str(p["exit"].date()),
-                "notional": p["notional"], "net": float(net),
+                "notional": p["notional"], "capacity": p["capacity"], "net": float(net),
                 "pnl": float(p["side"] * p["shares"] * (price - p["entry_px"])
                              - p["cost"] * p["shares"] * (price + p["entry_px"])),
                 "prob": None,
@@ -802,7 +804,7 @@ def audit_timing(ready, frame, events, prices, filing_audit, training):
         "Both targets recomputed directly from cached prices.")
 
     add("Saved fundamentals match cached primary filings",
-        (filing_audit.fundamental_mismatches != "").sum(), len(filing_audit),
+        (filing_audit.fundamental_mismatches.fillna("") != "").sum(), len(filing_audit),
         "Re-extracted with the existing fundamental extractor.")
     ev = events.set_index("event_id")
     fa = filing_audit.set_index("event_id")
@@ -1141,6 +1143,9 @@ def run(out, report):
             call = prob >= 0.5
         else:
             call = forecast > 0
+        # The base-rate classifier is scored by its historical probability, as in the previous diagnostic.
+        if m["arch"] == "base_rate":
+            forecast = prob.copy()
         scores[m["id"]] = {"forecast": forecast, "probability": prob,
                            "side": p.side.to_numpy(int), "call": np.asarray(call, bool)}
     base_call = scores["base_rate"]["call"]

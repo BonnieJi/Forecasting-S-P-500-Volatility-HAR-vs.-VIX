@@ -1,0 +1,855 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000723125-26-000004",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 23860,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Revenue | $23,860 | $13,643 | $8,053 | $23,860 | $13,643 | $8,053",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 33.5,
+        "low": 32.75,
+        "high": 34.25,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "third quarter of 2026 (FQ3-26)",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Range worked out from the printed plus or minus $750 million",
+        "source_text": "Revenue | $33.5 billion ± $750 million | $33.5 billion ± $750 million",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 33.5,
+        "low": 32.75,
+        "high": 34.25,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "third quarter of 2026 (FQ3-26)",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Range worked out from the printed plus or minus $750 million; same as the GAAP outlook",
+        "source_text": "Revenue | $33.5 billion ± $750 million | $33.5 billion ± $750 million",
+        "extraction_type": "calculated"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 12.07,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "GAAP net income of $13.79 billion, or $12.07 per diluted share",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 12.2,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted",
+        "source_text": "Non-GAAP net income of $14.02 billion, or $12.20 per diluted share",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": 18.9,
+        "low": 18.5,
+        "high": 19.3,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of 2026 (FQ3-26)",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted; range worked out from the printed plus or minus $0.40",
+        "source_text": "Diluted earnings per share | $18.90 ± $0.40 | $19.15 ± $0.40",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 19.15,
+        "low": 18.75,
+        "high": 19.55,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter of 2026 (FQ3-26)",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted; range worked out from the printed plus or minus $0.40",
+        "source_text": "Diluted earnings per share | $18.90 ± $0.40 | $19.15 ± $0.40",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 74.4,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Gross margin | 17,755 | 7,646 | 2,963 | 17,876 | 7,753 | 3,053 ... Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 74.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Gross margin | 17,755 | 7,646 | 2,963 | 17,876 | 7,753 | 3,053 ... Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 37.6,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "74.4% less 36.8%",
+        "source_text": "Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 18.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "74.4% less 56.0%",
+        "source_text": "Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 37.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "74.9% less 37.9%",
+        "source_text": "Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 18.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "74.9% less 56.8%",
+        "source_text": "Percent of revenue | 74.4% | 56.0% | 36.8% | 74.9% | 56.8% | 37.9%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 67.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Operating income | 16,135 | 6,136 | 1,773 | 16,455 | 6,419 | 2,007 ... Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 69.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Operating income | 16,135 | 6,136 | 1,773 | 16,455 | 6,419 | 2,007 ... Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 45.6,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "67.6% less 22.0%",
+        "source_text": "Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 22.6,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "67.6% less 45.0%",
+        "source_text": "Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 44.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "69.0% less 24.9%",
+        "source_text": "Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 22.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal 2026",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "69.0% less 47.0%",
+        "source_text": "Percent of revenue | 67.6% | 45.0% | 22.0% | 69.0% | 47.0% | 24.9%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 32.75,
+        "high": 34.25,
+        "value": 33.5,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Revenue expected to be $33.5 billion, plus or minus $750 million.",
+        "extraction_type": "calculated",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "FQ3-26 | GAAP (1) Outlook | Non-GAAP (2) Outlook ... Revenue | $33.5 billion ± $750 million | $33.5 billion ± $750 million",
+        "midpoint": {
+          "value": 33.5,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The outlook table presents identical revenue guidance on GAAP and non-GAAP bases.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 81,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "GAAP gross margin expected to be Approximately 81%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "FQ3-26 | GAAP (1) Outlook | Non-GAAP (2) Outlook ... Gross margin | Approximately 81% | Approximately 81%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 81,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "non-GAAP gross margin expected to be Approximately 81%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "FQ3-26 | GAAP (1) Outlook | Non-GAAP (2) Outlook ... Gross margin | Approximately 81% | Approximately 81%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1.6,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "GAAP operating expenses expected to be Approximately $1.60 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "FQ3-26 | GAAP (1) Outlook | Non-GAAP (2) Outlook ... Operating expenses | Approximately $1.60 billion | Approximately $1.40 billion",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1.4,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "non-GAAP operating expenses expected to be Approximately $1.40 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "FQ3-26 | GAAP (1) Outlook | Non-GAAP (2) Outlook ... Operating expenses | Approximately $1.60 billion | Approximately $1.40 billion",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 18.5,
+        "high": 19.3,
+        "value": 18.9,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "GAAP diluted earnings per share expected to be $18.90 ± $0.40.",
+        "extraction_type": "calculated",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "FQ3-26 | GAAP (1) Outlook | Non-GAAP (2) Outlook ... Diluted earnings per share | $18.90 ± $0.40 | $19.15 ± $0.40",
+        "midpoint": {
+          "value": 18.9,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 18.75,
+        "high": 19.55,
+        "value": 19.15,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "non-GAAP diluted earnings per share expected to be $19.15 ± $0.40.",
+        "extraction_type": "calculated",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "FQ3-26 | GAAP (1) Outlook | Non-GAAP (2) Outlook ... Diluted earnings per share | $18.90 ± $0.40 | $19.15 ± $0.40",
+        "midpoint": {
+          "value": 19.15,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_shares",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1140000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "GAAP earnings per share based on approximately 1.14 billion diluted shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "FQ3-26 | GAAP Outlook | Adjustments | Non-GAAP Outlook ... (1)GAAP earnings per share based on approximately 1.14 billion diluted shares and non-GAAP earnings per share based on approximately 1.15 billion diluted shares.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share counts were converted from billions of shares to a count because the billion unit requires a currency.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_shares",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1150000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "non-GAAP earnings per share based on approximately 1.15 billion diluted shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "FQ3-26 | GAAP Outlook | Adjustments | Non-GAAP Outlook ... (1)GAAP earnings per share based on approximately 1.14 billion diluted shares and non-GAAP earnings per share based on approximately 1.15 billion diluted shares.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share counts were converted from billions of shares to a count because the billion unit requires a currency.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "business_performance",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q3 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Micron expects significant records again in fiscal Q3 2026, following records across revenue, gross margin, EPS, and free cash flow in fiscal Q2.",
+        "extraction_type": "explicit",
+        "source_accession": "0000723125-26-000004",
+        "source_text": "Micron set new records across revenue, gross margin, EPS, and free cash flow in fiscal Q2, driven by a strong demand environment, tight industry supply, and our strong execution, and we expect significant records again in fiscal Q3",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000723125-26-000004",
+    "sec_filing_date": "2026-03-18",
+    "sec_acceptance_utc": "2026-03-18T20:02:14+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

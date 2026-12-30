@@ -1,0 +1,1644 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001501585-25-000035",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 2734,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total sales and service revenues",
+        "source_text": "Sales and service revenues | $2,734 | $2,805 | $(71) | (2.5)%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 15,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "by 2030",
+        "basis": null,
+        "comparison": null,
+        "description": "Long-term enterprise revenue target from the investment thesis slide, not annual guidance",
+        "source_text": "Mid to Long Term: Top line growth of 4%+; $15B enterprise revenue by 2030",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 3.79,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share",
+        "source_text": "Diluted earnings per share | $3.79 | $3.87 | $(0.08) | (2.1)%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 5.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Consolidated operating margin",
+        "source_text": "Operating margin % | 5.9% | 5.5% | 40 bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 6.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Company-wide segment operating margin (total segment operating income as a percentage of sales and service revenues)",
+        "source_text": "Segment operating margin % 1 | 6.3% | 6.1% | 19 bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 40,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter of 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Change in consolidated operating margin",
+        "source_text": "Operating margin % | 5.9% | 5.5% | 40 bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 19,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter of 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Change in company-wide segment operating margin",
+        "source_text": "Segment operating margin % 1 | 6.3% | 6.1% | 19 bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": [
+      {
+        "value": 296,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Mission Technologies task order supporting USAFE-AFAFRICA air and space operations; value is approximate",
+        "source_text": "Awarded a task order valued at approximately $296 million to support U.S. Air Forces in Europe-Air Forces in Africa’s (USAFE-AFAFRICA) air and space operations around the globe",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 182,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Mission Technologies task order for logistics support of U.S. Air Force F-16 pilot training devices; value is approximate",
+        "source_text": "Awarded a task order valued at approximately $182 million to provide logistics support for U.S. Air Force F-16 pilot training devices",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 147,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter of 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Mission Technologies contract for shipboard and shore-based combat training services for the U.S. Navy",
+        "source_text": "Awarded a $147 million contract to support shipboard and shore-based combat training services for the U.S. Navy",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog": [
+      {
+        "value": 48.0,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "as of March 31, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total backlog; the filing says approximately",
+        "source_text": "New contract awards in the first quarter of 2025 were $2.1 billion, bringing total backlog to approximately $48.0 billion as of March 31, 2025.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "Shipbuilding",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 8.9,
+        "high": 9.1,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Shipbuilding Revenue: $8.9B - $9.1B",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Shipbuilding Revenue 2 | $8.9B - $9.1B",
+        "midpoint": {
+          "value": 9.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 8.9,
+        "high": 9.1,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Shipbuilding Revenue: $8.9B - $9.1B",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Shipbuilding Revenue 2 | $8.9B - $9.1B",
+        "midpoint": {
+          "value": 9.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "billion",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Shipbuilding",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 5.5,
+        "high": 6.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "FY25 Shipbuilding Operating Margin: 5.5% - 6.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Shipbuilding Operating Margin 2 | 5.5% - 6.5%",
+        "midpoint": {
+          "value": 6.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 5.5,
+        "high": 6.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "FY25 Shipbuilding Operating Margin: 5.5% - 6.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Shipbuilding Operating Margin 2 | 5.5% - 6.5%",
+        "midpoint": {
+          "value": 6.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Mission Technologies",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 2.9,
+        "high": 3.1,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Mission Technologies Revenue: $2.9B - $3.1B",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Mission Technologies Revenue | $2.9B - $3.1B",
+        "midpoint": {
+          "value": 3.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 2.9,
+        "high": 3.1,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Mission Technologies Revenue: $2.9B - $3.1B",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Mission Technologies Revenue | $2.9B - $3.1B",
+        "midpoint": {
+          "value": 3.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "billion",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Mission Technologies",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 4,
+        "high": 4.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "FY25 Mission Technologies Segment Operating Margin: 4.0% - 4.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Mission Technologies Segment Operating Margin 2 | 4.0% - 4.5%",
+        "midpoint": {
+          "value": 4.25,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 4,
+        "high": 4.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "FY25 Mission Technologies Segment Operating Margin: 4.0% - 4.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Mission Technologies Segment Operating Margin 2 | 4.0% - 4.5%",
+        "midpoint": {
+          "value": 4.25,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "ebitda_margin",
+      "scope": "Mission Technologies",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 8,
+        "high": 8.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "FY25 Mission Technologies EBITDA Margin: 8.0% - 8.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Mission Technologies EBITDA Margin 2 | 8.0% - 8.5%",
+        "midpoint": {
+          "value": 8.25,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 8,
+        "high": 8.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "FY25 Mission Technologies EBITDA Margin: 8.0% - 8.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Mission Technologies EBITDA Margin 2 | 8.0% - 8.5%",
+        "midpoint": {
+          "value": 8.25,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_fas_cas_adjustment",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -43,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Operating FAS/CAS Adjustment: ($43M)",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Operating FAS/CAS Adjustment | ($43M)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -43,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Operating FAS/CAS Adjustment: ($43M)",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Operating FAS/CAS Adjustment | ($43M)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "noncurrent_state_income_tax",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 0,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "FY25 Non-current State Income Tax Benefit/Expense: ~$0M",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Non-current State Income Tax Benefit/Expense 2,4 | ~$0M",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 0,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "FY25 Non-current State Income Tax Benefit/Expense: ~$0M",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Non-current State Income Tax Benefit/Expense 4 | ~$0M",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "interest_expense",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -130,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Interest Expense: ($130M)",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Interest Expense | ($130M)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -130,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Interest Expense: ($130M)",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Interest Expense | ($130M)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": "Interest expense is recorded with the negative sign shown in the outlook table.",
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "nonoperating_retirement_benefit",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 191,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Non-operating Retirement Benefit: $191M",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Non-operating Retirement Benefit | $191M",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 191,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Non-operating Retirement Benefit: $191M",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Non-operating Retirement Benefit | $191M",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "effective_tax_rate",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 21,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "FY25 Effective Tax Rate: ~21%",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Effective Tax Rate | ~21%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 21,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "FY25 Effective Tax Rate: ~21%",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Effective Tax Rate | ~21%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "depreciation_and_amortization",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 340,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "FY25 Depreciation & Amortization: ~$340M",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Depreciation & Amortization | ~$340M",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 340,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "FY25 Depreciation & Amortization: ~$340M",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Depreciation & Amortization | ~$340M",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "capital_expenditures_percent_of_sales",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "FY25 Capital Expenditures: ~4% of Sales",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Capital Expenditures | ~4% of Sales",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "FY25 Capital Expenditures: ~4% of Sales",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Capital Expenditures | ~4% of Sales",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "free_cash_flow",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 300,
+        "high": 500,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Free Cash Flow: $300M - $500M",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "FY25 Outlook 1 ... Free Cash Flow 2,3 | $300M - $500M",
+        "midpoint": {
+          "value": 400.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 300,
+        "high": 500,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "FY25 Free Cash Flow: $300M - $500M",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "FY25 Outlook 1 ... Free Cash Flow 2, 3 | $300M - $500M",
+        "midpoint": {
+          "value": 400.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming FY25 outlook"
+      },
+      "notes": "Based on current tax law, assuming provisions requiring capitalization of R&D expenditures are not deferred or repealed.",
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Shipbuilding",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2.2,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Q2 2025 shipbuilding revenue expected to be approximately $2.2 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "Q2 2025 Expectations ... Shipbuilding revenue2 of ~$2.2B and shipbuilding operating margin2 near the low end of the annual guidance range",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Shipbuilding",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q2 2025 shipbuilding operating margin expected near the low end of the annual guidance range of 5.5% to 6.5%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "Q2 2025 Expectations ... Shipbuilding revenue2 of ~$2.2B and shipbuilding operating margin2 near the low end of the annual guidance range",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_qoq",
+      "scope": "Mission Technologies",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q2 2025 Mission Technologies revenues expected to be flat sequentially.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "Q2 2025 Expectations ... Mission Technologies revenues flat sequentially; segment operating margin2 of 3.0% to 3.5%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Mission Technologies",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 3.0,
+        "high": 3.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q2 2025 Mission Technologies segment operating margin expected to be 3.0% to 3.5%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "Q2 2025 Expectations ... Mission Technologies revenues flat sequentially; segment operating margin2 of 3.0% to 3.5%",
+        "midpoint": {
+          "value": 3.25,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "free_cash_flow",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 200,
+        "high": 300,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q2 2025 free cash flow expected to be $200 million to $300 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "Q2 2025 Expectations ... Free cash flow2,4 of $200M to $300M",
+        "midpoint": {
+          "value": 250.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_cagr",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "mid to long term (five to ten years)",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "lower_bound",
+        "low": 4,
+        "high": null,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "inclusive_bound",
+        "statement": "Mid to long term HII revenue growth of 4% or more.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "HII Mid to Long Term5 Revenue Growth 4%+ ... 5 Mid to long term growth represents our expected compounded annual growth rate over five to ten years.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "lower_bound",
+        "low": 4,
+        "high": null,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "inclusive_bound",
+        "statement": "Mid to long term HII revenue growth of 4% or more.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "Mid to long term5 HII revenue growth of 4%+ ... 5Mid to long term growth represents our expected compound annual growth rate over five to ten years.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_cagr",
+      "scope": "Shipbuilding",
+      "basis": "non-GAAP",
+      "fiscal_period": "mid to long term (five to ten years)",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Shipbuilding mid to long term revenue growth of approximately 4%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "Shipbuilding mid to long term5 revenue2 growth ~4% ... 5 Mid to long term growth represents our expected compounded annual growth rate over five to ten years.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Shipbuilding mid to long term revenue growth of approximately 4%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "Mid to long term5 shipbuilding revenue2 growth of approximately 4% ... 5Mid to long term growth represents our expected compound annual growth rate over five to ten years.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_cagr",
+      "scope": "Mission Technologies",
+      "basis": null,
+      "fiscal_period": "mid to long term (five to ten years)",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Mission Technologies mid to long term revenue growth of approximately 5%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "Mission Technologies mid to long term5 revenue growth ~5% ... 5 Mid to long term growth represents our expected compounded annual growth rate over five to ten years.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Mission Technologies mid to long term revenue growth of approximately 5%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "Mid to long term5 Mission Technologies revenue growth of approximately 5% ... 5Mid to long term growth represents our expected compound annual growth rate over five to ten years.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2030",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 15,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "HII targets $15 billion of enterprise revenue by 2030.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "$15B enterprise revenue by 2030",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 15,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "HII targets $15 billion of enterprise revenue by 2030.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "$15B enterprise revenue by 2030",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "contract_awards",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025-2026",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "lower_bound",
+        "low": 50,
+        "high": null,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "inclusive_bound",
+        "statement": "HII expects at least $50 billion in new contract awards across 2025 and 2026.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "Expect $50B+ in new awards across 2025 & 2026, including submarines, RCOH of CVN 75 and amphibious ship bundle",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "lower_bound",
+        "low": 50,
+        "high": null,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "inclusive_bound",
+        "statement": "HII expects at least $50 billion in new contract awards across 2025 and 2026.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "Expect $50B+ in new awards across 2025 & 2026, including submarines, RCOH of CVN 75 and amphibious ship bundle",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "throughput_improvement",
+      "scope": "Shipbuilding",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 20,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "HII targets a 20% overall throughput improvement over 2024.",
+        "extraction_type": "inferred",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "Targeting 20% overall throughput improvement over 2024 ... 2025 Operational Initiatives Progressing",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 20,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "HII targets a 20% overall throughput improvement over 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "2025 Operational Initiatives ... Targeting 20% overall throughput improvement over 2024",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "annualized_cost_savings",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 250,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "HII targets $250 million in annualized cost reductions by year-end 2025.",
+        "extraction_type": "inferred",
+        "source_accession": "0001501585-25-000035",
+        "source_text": "$250M in annualized cost take out by year-end ... 2025 Operational Initiatives Progressing",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 250,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "HII targets $250 million in annualized cost reductions by year-end 2025.",
+        "extraction_type": "inferred",
+        "source_accession": "0001501585-25-000004",
+        "source_text": "2025 Operational Initiatives ... $250M in annualized cost take out by year-end",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001501585-25-000035",
+    "sec_filing_date": "2025-05-01",
+    "sec_acceptance_utc": "2025-05-01T11:14:30+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

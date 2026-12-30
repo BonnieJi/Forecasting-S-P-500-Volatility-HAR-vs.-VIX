@@ -1,0 +1,122 @@
+{
+  "accession": "0000046619-25-000060",
+  "guidance": [
+    {
+      "metric": "operating_cash_flow",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO forecasts strong operating cash flow for fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000060",
+        "source_text": "We continue to forecast strong cash flow from operations for fiscal 2025."
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO forecasts strong operating cash flow for fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000042",
+        "source_text": "We continue to forecast strong cash flow from operations for fiscal 2025."
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "We continue to forecast strong cash flow from operations for fiscal 2025."
+      },
+      "notes": null
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Flight Support Group",
+      "basis": null,
+      "fiscal_period": "unspecified future period",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO is confident of achieving net sales growth for the Flight Support Group.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000060",
+        "source_text": "As we look ahead, we remain confident in achieving net sales growth across both the Flight Support Group and Electronic Technologies Group segments, driven by continued organic demand for most of our products."
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO is confident of achieving net sales growth for the Flight Support Group during the remainder of fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000042",
+        "source_text": "As we look ahead to the remainder of fiscal 2025, we remain confident in achieving net sales growth across both the Flight Support Group and Electronic Technologies Group segments, driven primarily by strong organic demand for most of our products."
+      },
+      "comparability": "not_comparable",
+      "stated_change": null,
+      "notes": "The current statement does not specify a fiscal period, whereas the previous statement refers to the remainder of fiscal 2025."
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Electronic Technologies Group",
+      "basis": null,
+      "fiscal_period": "unspecified future period",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO is confident of achieving net sales growth for the Electronic Technologies Group.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000060",
+        "source_text": "As we look ahead, we remain confident in achieving net sales growth across both the Flight Support Group and Electronic Technologies Group segments, driven by continued organic demand for most of our products."
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO is confident of achieving net sales growth for the Electronic Technologies Group during the remainder of fiscal 2025.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-25-000042",
+        "source_text": "As we look ahead to the remainder of fiscal 2025, we remain confident in achieving net sales growth across both the Flight Support Group and Electronic Technologies Group segments, driven primarily by strong organic demand for most of our products."
+      },
+      "comparability": "not_comparable",
+      "stated_change": null,
+      "notes": "The current statement does not specify a fiscal period, whereas the previous statement refers to the remainder of fiscal 2025."
+    }
+  ]
+}

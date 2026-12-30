@@ -1,0 +1,257 @@
+{
+  "accession": "0000012927-24-000067",
+  "qualitative": [
+    {
+      "category": "operational_constraints",
+      "statement": "The IAM work stoppage affected Boeing's third-quarter 2024 results.",
+      "source_text": "Results impacted by the International Association of Machinists and Aerospace Workers (IAM) work stoppage and charges in the commercial airplanes and defense segments",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "The earlier filings mention only a generic risk of work stoppages and do not disclose an IAM work stoppage. Compared with the three supplied earlier Boeing filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "Commercial Airplanes expects to recognize $3.0 billion of pre-tax earnings charges on the 777X and 767 programs in the third quarter of 2024.",
+      "source_text": "Commercial Airplanes expects to recognize pre-tax earnings charges of $3.0 billion on the 777X and 767 programs.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "These third-quarter commercial program charges were not disclosed previously. Compared with the three supplied earlier Boeing filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "operational_constraints",
+      "statement": "Boeing anticipates first delivery of the 777-9 in 2026 and of the 777-8 freighter in 2028, resulting in a $2.6 billion pre-tax earnings charge.",
+      "source_text": "The company now anticipates first delivery of the 777-9 in 2026 and the 777-8 freighter in 2028, resulting in a pre-tax earnings charge of $2.6 billion.",
+      "extraction_type": "explicit",
+      "period": "2026 and 2028",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "The earlier filings discuss 777X orders, production and the start of certification flight testing but give no delivery schedule. Compared with the three supplied earlier Boeing filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "operational_constraints",
+      "statement": "The revised 777X schedule reflects delays in 777-9 flight testing and anticipated delays associated with the IAM work stoppage.",
+      "source_text": "This schedule and resulting financial impact are based on an updated assessment of the certification timelines to address the delays in flight testing of the 777-9, as well as anticipated delays associated with the IAM work stoppage.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000012927-24-000051",
+        "previous_source_text": "the 777X program began FAA certification flight testing after obtaining type inspection authorization.",
+        "explanation": "The July 2024 filing reported the start of 777X certification flight testing; the current filing reports an updated certification timeline due to flight-testing delays and the work stoppage."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The delays are directly stated, but the sentence does not explicitly name the period; the period is taken from the surrounding third-quarter disclosure."
+      }
+    },
+    {
+      "category": "capacity_and_utilization",
+      "statement": "Commercial Airplanes plans to end production of the 767 freighter and recognize a $0.4 billion pre-tax charge, which also reflects impacts from the IAM work stoppage.",
+      "source_text": "Commercial Airplanes also plans to conclude production of the 767 freighter and recognize a $0.4 billion pre-tax charge on the program, which also reflects impacts from the IAM work stoppage.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "No earlier supplied filing discloses a plan to end 767 freighter production. Compared with the three supplied earlier Boeing filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "capacity_and_utilization",
+      "statement": "Beginning in 2027, Boeing will produce only 767-2C aircraft within the 767 program, supporting the KC-46A Tanker program.",
+      "source_text": "Beginning in 2027, the company will solely produce 767-2C aircraft in support of the KC-46A Tanker program.",
+      "extraction_type": "explicit",
+      "period": "beginning 2027",
+      "direction": "unclear",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "No earlier supplied filing describes the 767 production plan beginning in 2027. Compared with the three supplied earlier Boeing filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The production plan is explicit, but the filing does not state whether this future production mix is favorable or unfavorable."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "Defense, Space & Security expects to recognize $2.0 billion of pre-tax earnings charges on the T-7A, KC-46A, Commercial Crew, and MQ-25 programs in the third quarter of 2024.",
+      "source_text": "Defense, Space & Security expects to recognize pre-tax earnings charges of $2.0 billion on the T-7A, KC-46A, Commercial Crew, and MQ-25 programs.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000012927-24-000051",
+        "previous_source_text": "Second quarter operating margin of (15.2) percent primarily reflects $1.0 billion of losses on certain fixed-price development programs, including a $391 million loss on the KC-46A program largely driven by a slowdown of commercial production and supply chain constraints. Losses recorded on the T-7A, VC-25B, and Commercial Crew programs reflect higher estimated engineering and manufacturing costs, as well as technical challenges.",
+        "explanation": "The July 2024 filing reported second-quarter losses on several of the same defense programs; the current filing discloses additional third-quarter charges, including on MQ-25."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "Higher estimated costs on T-7A production contracts in 2026 and beyond drove a $0.9 billion pre-tax charge.",
+      "source_text": "The T-7A program pre-tax charge of $0.9 billion was driven by higher estimated costs on production contracts in 2026 and beyond.",
+      "extraction_type": "explicit",
+      "period": "2026 and beyond",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000012927-24-000051",
+        "previous_source_text": "Losses recorded on the T-7A, VC-25B, and Commercial Crew programs reflect higher estimated engineering and manufacturing costs, as well as technical challenges.",
+        "explanation": "The July 2024 filing attributed earlier T-7A losses to higher engineering and manufacturing costs and technical challenges; the current filing identifies higher estimated costs on T-7A production contracts in 2026 and beyond."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "The $0.7 billion KC-46A pre-tax charge reflects the decision to end 767 freighter production and the impacts of the IAM work stoppage.",
+      "source_text": "The KC-46A program pre-tax charge of $0.7 billion reflects the decision to conclude production on the 767 freighter and impacts of the IAM work stoppage.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000012927-24-000051",
+        "previous_source_text": "a $391 million loss on the KC-46A program largely driven by a slowdown of commercial production and supply chain constraints.",
+        "explanation": "The July 2024 filing reported a second-quarter KC-46A loss driven by slower commercial production and supply chain constraints; the current filing reports a new KC-46A charge with different causes."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "operational_constraints",
+      "statement": "Defense, Space & Security's third-quarter results also include unfavorable performance on other programs.",
+      "source_text": "Defense, Space & Security expects to recognize pre-tax earnings charges of $2.0 billion on the T-7A, KC-46A, Commercial Crew, and MQ-25 programs. ... Results also include unfavorable performance on other programs.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000012927-24-000007",
+        "previous_source_text": "Results were also impacted by unfavorable performance and mix on other programs.",
+        "explanation": "The January 2024 filing reported unfavorable performance and mix on other defense programs in the fourth quarter of 2023; the current disclosure concerns the third quarter of 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "management_outlook",
+      "statement": "Management says Boeing faces near-term challenges and is making strategic decisions to restore the company.",
+      "source_text": "“While our business is facing near-term challenges, we are making important strategic decisions for our future and have a clear view on the work we must do to restore our company,” said Kelly Ortberg, Boeing president and chief executive officer.",
+      "extraction_type": "explicit",
+      "period": "unspecified",
+      "direction": "mixed",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "This is a new statement by Kelly Ortberg; earlier filings contain different management comments about quality and recovery. Compared with the three supplied earlier Boeing filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The statement is direct, but it combines negative near-term challenges with confidence in restoring the company and gives no specific period."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Management considers its actions and key structural changes necessary to remain competitive over the long term.",
+      "source_text": "These decisive actions, along with key structural changes to our business, are necessary to remain competitive over the long term.",
+      "extraction_type": "explicit",
+      "period": "long term",
+      "direction": "mixed",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "No earlier supplied filing describes these structural changes. Compared with the three supplied earlier Boeing filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The filing states the need for structural changes but does not detail them, and the competitive context makes the overall implication mixed."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "Management is focusing on ensuring Boeing has the balance sheet necessary to invest, support its people and deliver for customers.",
+      "source_text": "We are also focusing on areas that are critical to our future and will ensure we have the balance sheet necessary to invest, support our people and deliver for our customers.",
+      "extraction_type": "explicit",
+      "period": "unspecified",
+      "direction": "unclear",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "No earlier supplied filing contains this statement about ensuring the necessary balance sheet. Compared with the three supplied earlier Boeing filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The management focus is stated directly, but the period is unspecified and the statement does not quantify a financial constraint."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "Boeing's pending acquisition of Spirit AeroSystems is subject to the risk that closing conditions may not be satisfied in the expected timeframe or at all.",
+      "source_text": "our pending acquisition of Spirit AeroSystems Holdings, Inc. (Spirit), including the satisfaction of closing conditions in the expected timeframe or at all",
+      "extraction_type": "explicit",
+      "period": "unspecified",
+      "direction": "negative",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0000012927-24-000051",
+        "previous_source_text": "our pending acquisition of Spirit AeroSystems Holdings, Inc. (Spirit), including the satisfaction of closing conditions in the expected timeframe or at all",
+        "explanation": "The July 2024 filing disclosed the same closing risk for the pending Spirit acquisition."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The risk is explicitly stated, but it is a possible future outcome and the current sentence gives no timeframe."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1309 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000050863-25-000107",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 12859,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total net revenue",
+        "source_text": "Net revenue | $12,859 | $12,833",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 12.6,
+        "high": 13.6,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Forecasting third-quarter 2025 revenue of $12.6 billion to $13.6 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": -0.67,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted loss per share attributable to Intel",
+        "source_text": "Earnings (loss) per share attributable to Intel—diluted | $(0.67) | $(0.38)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -0.1,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted loss per share attributable to Intel",
+        "source_text": "Non-GAAP earnings (loss) per share attributable to Intel—diluted | $(0.10) | $0.02",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": -0.24,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted, attributable to Intel, based on the midpoint of the revenue range",
+        "source_text": "Earnings (Loss) Per Share Attributable to Intel—Diluted | $(0.24) | $0.00",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.0,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted, attributable to Intel, based on the midpoint of the revenue range",
+        "source_text": "Earnings (Loss) Per Share Attributable to Intel—Diluted | $(0.24) | $0.00",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 27.5,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP gross margin percentage | 27.5% | 35.4%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 29.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP gross margin percentage | 29.7% | 38.7%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -7.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Gross margin | 27.5% | 35.4% | down 7.9 ppts | 29.7% | 38.7% | down 9 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Gross margin | 27.5% | 35.4% | down 7.9 ppts | 29.7% | 38.7% | down 9 ppts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": -24.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin (loss) | (24.7)% | (15.3)%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -3.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin (loss) | (3.9)% | 0.2%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -9.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating margin (loss) | (24.7)% | (15.3)% | down 9.4 ppts | (3.9)% | 0.2% | down 4.1 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -4.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q2 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating margin (loss) | (24.7)% | (15.3)% | down 9.4 ppts | (3.9)% | 0.2% | down 4.1 ppts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 12.6,
+        "high": 13.6,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q3 fiscal 2025 company GAAP revenue: $12.6 billion to $13.6 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "Q3 2025 | GAAP | Non-GAAP ... Revenue | $12.6-13.6 billion",
+        "midpoint": {
+          "value": 13.1,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 34.1,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Q3 fiscal 2025 company GAAP gross margin: approximately 34.1%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "Q3 2025 | GAAP | Non-GAAP ... Gross margin | 34.1% | 36.0% ... (Unaudited) | Q3 2025 Outlook 1 ... Approximately ... GAAP gross margin percentage | 34.1%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Based on the midpoint of the revenue range.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 36,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Q3 fiscal 2025 company non-GAAP gross margin: approximately 36%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "Q3 2025 | GAAP | Non-GAAP ... Gross margin | 34.1% | 36.0% ... (Unaudited) | Q3 2025 Outlook 1 ... Approximately ... Non-GAAP gross margin percentage | 36.0%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Based on the midpoint of the revenue range.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -23,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Q3 fiscal 2025 company GAAP tax rate: approximately -23%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "Q3 2025 | GAAP | Non-GAAP ... Tax Rate | (23)% | 12% ... (Unaudited) | Q3 2025 Outlook 1 ... Approximately ... GAAP tax rate | (23)%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 12,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Q3 fiscal 2025 company non-GAAP tax rate: approximately 12%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "Q3 2025 | GAAP | Non-GAAP ... Tax Rate | (23)% | 12% ... (Unaudited) | Q3 2025 Outlook 1 ... Approximately ... Non-GAAP tax rate | 12%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -0.24,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Q3 fiscal 2025 company GAAP diluted eps: approximately -$0.24 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "Q3 2025 | GAAP | Non-GAAP ... Earnings (Loss) Per Share Attributable to Intel—Diluted | $(0.24) | $0.00 ... (Unaudited) | Q3 2025 Outlook 1 ... Approximately ... GAAP earnings (loss) per share attributable to Intel—diluted | $(0.24)",
+        "midpoint": {
+          "value": null,
+          "unit": "per_share",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Based on the midpoint of the revenue range.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2025",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 0,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Q3 fiscal 2025 company non-GAAP diluted eps: approximately $0 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "Q3 2025 | GAAP | Non-GAAP ... Earnings (Loss) Per Share Attributable to Intel—Diluted | $(0.24) | $0.00 ... (Unaudited) | Q3 2025 Outlook 1 ... Approximately ... Non-GAAP earnings (loss) per share attributable to Intel—diluted | $0.00",
+        "midpoint": {
+          "value": null,
+          "unit": "per_share",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Based on the midpoint of the revenue range.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_capital_expenditures",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 18,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP gross capital expenditures: approximately $18 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... GAAP additions to property, plant and equipment (gross capital expenditures) | $18.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 18,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP gross capital expenditures: approximately $18 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000070",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... GAAP additions to property, plant and equipment (gross capital expenditures) | $18.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "capital_related_government_incentives",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 3,
+        "high": 5,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company capital related government incentives: approximately $3 billion to $5 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Proceeds from capital-related government incentives | (3.0 - 5.0)",
+        "midpoint": {
+          "value": 4.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 3,
+        "high": 5,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company capital related government incentives: approximately $3 billion to $5 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000070",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Proceeds from capital-related government incentives | (3.0 - 5.0)",
+        "midpoint": {
+          "value": 4.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Recorded as a positive amount received; the reconciliation presents this item in parentheses as a deduction from gross capital expenditures.",
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "billion",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "partner_contributions",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 4,
+        "high": 5,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company partner contributions: approximately $4 billion to $5 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Partner contributions, net | (4.0 - 5.0)",
+        "midpoint": {
+          "value": 4.5,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 4,
+        "high": 5,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company partner contributions: approximately $4 billion to $5 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000070",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Partner contributions, net | (4.0 - 5.0)",
+        "midpoint": {
+          "value": 4.5,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Recorded as a positive amount received; the reconciliation presents this item in parentheses as a deduction from gross capital expenditures.",
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "billion",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "net_capital_spending",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 8,
+        "high": 11,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company non-GAAP net capital spending: approximately $8 billion to $11 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Non-GAAP net capital expenditures | $8.0 - $11.0",
+        "midpoint": {
+          "value": 9.5,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 8,
+        "high": 11,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company non-GAAP net capital spending: approximately $8 billion to $11 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000070",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Non-GAAP net capital expenditures | $8.0 - $11.0",
+        "midpoint": {
+          "value": 9.5,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "billion",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "rd_and_mga",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 22.1,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP rd and mga: approximately $22.1 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... GAAP operating expenses | $22.1 | $19.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 19.9,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP rd and mga: approximately $19.9 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000070",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... GAAP R&D and MG&A | $19.9 | $19.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The current GAAP operating expense figure includes $2.5 billion of restructuring and other charges. The earlier filing excluded restructuring charges because they had not yet been estimated.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "rd_and_mga",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 19,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 company GAAP rd and mga: approximately $19 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... GAAP operating expenses | $22.1 | $19.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 19,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 company GAAP rd and mga: approximately $19 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000070",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... GAAP R&D and MG&A | $19.9 | $19.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "rd_and_mga",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 17,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company non-GAAP rd and mga: approximately $17 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Non-GAAP operating expenses | $17.0 | $16.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 17,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company non-GAAP rd and mga: approximately $17 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000070",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Non-GAAP R&D and MG&A | $17.0 | $16.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "continue to target $17 billion of non-GAAP1 operating expenses in 2025 and $16 billion in 2026"
+      },
+      "notes": "Non-GAAP operating expenses are non-GAAP R&D and MG&A.",
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "rd_and_mga",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 16,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 company non-GAAP rd and mga: approximately $16 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Non-GAAP operating expenses | $17.0 | $16.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 16,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 company non-GAAP rd and mga: approximately $16 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000070",
+        "source_text": "(In Billions; Unaudited) | Full-Year 2025 | Full-Year 2026 ... Approximately | Approximately ... Non-GAAP R&D and MG&A | $17.0 | $16.0",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "continue to target $17 billion of non-GAAP1 operating expenses in 2025 and $16 billion in 2026"
+      },
+      "notes": "Non-GAAP operating expenses are non-GAAP R&D and MG&A.",
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "restructuring_charges",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "2025 restructuring plan through Q4 fiscal 2025",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1.9,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "2025 restructuring plan through Q4 fiscal 2025 company GAAP restructuring charges: $1.9 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "As a result of initiating and deploying the 2025 Restructuring Plan, the Company expects to recognize $1.9 billion of restructuring charges related to these actions, of which the Company is recognizing $1.8 billion in the second quarter of 2025.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Total expected charges for the plan include $1.8 billion recognized in Q2 2025. The previous filing said restructuring charges had not yet been estimated.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "core_workforce_reduction",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "end of fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 15,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "end of fiscal 2025 company core workforce reduction: 15%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "The Company expects these headcount reduction initiatives will reduce our core Intel workforce by 15% by the end of fiscal 2025.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 15,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "end of fiscal 2025 company core workforce reduction: approximately 15%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "Intel has completed the majority of the planned headcount actions it announced last quarter to reduce its core workforce by approximately 15%.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The earlier announcement is not among the supplied filings; previous guidance is taken from the current filing's description of last quarter's announcement.",
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "core_workforce",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "end of fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 75000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "end of fiscal 2025 company core workforce: approximately 75000 count.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "Intel plans to end the year with a core workforce of about 75,000 employees as a result of workforce reductions and attrition.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 12,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 company non-GAAP tax rate: 12%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000107",
+        "source_text": "For 2025 and 2024, we determined the projected non-GAAP tax rate to be 12% and 13%, respectively.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 12,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2025 company non-GAAP tax rate: 12%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000050863-25-000070",
+        "source_text": "For 2025 and 2024, we determined the projected non-GAAP tax rate to be 12% and 13%, respectively.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000050863-25-000107",
+    "sec_filing_date": "2025-07-24",
+    "sec_acceptance_utc": "2025-07-24T20:04:12+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

@@ -1,0 +1,119 @@
+{
+  "accession": "0000012927-24-000067",
+  "guidance": [
+    {
+      "metric": "first_delivery_timing",
+      "scope": "777-9",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Boeing anticipates first delivery of the 777-9 in 2026.",
+        "extraction_type": "explicit",
+        "source_accession": "0000012927-24-000067",
+        "source_text": "The company now anticipates first delivery of the 777-9 in 2026 and the 777-8 freighter in 2028"
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null
+    },
+    {
+      "metric": "first_delivery_timing",
+      "scope": "777-8 freighter",
+      "basis": null,
+      "fiscal_period": "fiscal 2028",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Boeing anticipates first delivery of the 777-8 freighter in 2028.",
+        "extraction_type": "explicit",
+        "source_accession": "0000012927-24-000067",
+        "source_text": "The company now anticipates first delivery of the 777-9 in 2026 and the 777-8 freighter in 2028"
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null
+    },
+    {
+      "metric": "production_plan",
+      "scope": "767",
+      "basis": null,
+      "fiscal_period": "beginning 2027",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Boeing plans to conclude production of the 767 freighter and, beginning in 2027, produce only 767-2C aircraft in support of the KC-46A Tanker program.",
+        "extraction_type": "explicit",
+        "source_accession": "0000012927-24-000067",
+        "source_text": "Commercial Airplanes also plans to conclude production of the 767 freighter ... Beginning in 2027, the company will solely produce 767-2C aircraft in support of the KC-46A Tanker program."
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null
+    }
+  ]
+}

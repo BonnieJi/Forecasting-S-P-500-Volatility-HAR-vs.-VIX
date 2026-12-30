@@ -1,0 +1,275 @@
+{
+  "accession": "0001652044-26-000012",
+  "qualitative": [
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Alphabet reported strong momentum and accelerating growth in both Google Services and Google Cloud in Q4 2025.",
+      "source_text": "Consolidated Alphabet revenues increased 18%, or 17% in constant currency, to $113.8 billion, reflecting strong momentum across the business and acceleration in growth in both Google Services and Google Cloud.",
+      "extraction_type": "explicit",
+      "period": "Q4 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001652044-25-000087",
+        "previous_source_text": "Consolidated Alphabet revenues in Q3 2025 increased 16%, or 15% in constant currency, year over year to $102.3 billion.",
+        "explanation": "Compared with the preceding supplied filing, year-over-year consolidated revenue growth increased from 16% in Q3 2025 to 18% in Q4 2025, and the current filing reports acceleration in both major segments."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Google Cloud customer demand continued to increase, led by enterprise AI infrastructure, enterprise AI solutions and core Google Cloud Platform products.",
+      "source_text": "Google Cloud saw a continued increase in customer demand as revenues increased 48% to $17.7 billion, led by an increase in Google Cloud Platform (GCP) across enterprise AI Infrastructure and enterprise AI Solutions, as well as core GCP products.",
+      "extraction_type": "explicit",
+      "period": "Q4 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001652044-25-000087",
+        "previous_source_text": "Google Cloud revenues increased 34% to $15.2 billion, led by growth in Google Cloud Platform (GCP) across core products, AI Infrastructure and Generative AI Solutions.",
+        "explanation": "The preceding supplied filing also attributed Cloud growth to AI and core products; current Cloud revenue growth was 48%, compared with 34% in Q3 2025."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Alphabet described the launch of Gemini 3 as a major milestone accompanied by strong momentum.",
+      "source_text": "The launch of Gemini 3 was a major milestone and we have great momentum.",
+      "extraction_type": "explicit",
+      "period": "Q4 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "None of the supplied earlier Alphabet filings mentions the launch of Gemini 3."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The milestone is explicit, but the sentence does not specify the launch date; the period is taken from the surrounding quarterly commentary."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Alphabet's first-party models processed over 10 billion tokens per minute through customers' direct API use.",
+      "source_text": "Our first party models, like Gemini, now process over 10 billion tokens per minute via direct API use by our customers",
+      "extraction_type": "explicit",
+      "period": "Q4 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001652044-25-000087",
+        "previous_source_text": "our first party models, like Gemini, now process 7 billion tokens per minute, via direct API use by our customers.",
+        "explanation": "The preceding supplied filing reported 7 billion tokens per minute; the current figure is over 10 billion."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "The Gemini App grew to over 750 million monthly active users.",
+      "source_text": "the Gemini App has grown to over 750 million monthly active users.",
+      "extraction_type": "explicit",
+      "period": "Q4 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001652044-25-000087",
+        "previous_source_text": "The Gemini App now has over 650 million monthly active users.",
+        "explanation": "The preceding supplied filing reported over 650 million monthly active users."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Google Search usage reached its highest level, with AI continuing to expand Search.",
+      "source_text": "Search saw more usage than ever before, with AI continuing to drive an expansionary moment.",
+      "extraction_type": "explicit",
+      "period": "Q4 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001652044-25-000040",
+        "previous_source_text": "Search saw continued strong growth, boosted by the engagement we’re seeing with features like AI Overviews, which now has 1.5 billion users per month.",
+        "explanation": "Earlier supplied filings described AI-driven Search engagement; the current filing states that Search usage exceeded all previous levels."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "YouTube's combined advertising and subscription revenue exceeded $60 billion for full year 2025.",
+      "source_text": "YouTube revenue across ads and subscriptions exceeded $60 billion for the full year 2025.",
+      "extraction_type": "explicit",
+      "period": "fiscal 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001652044-24-000115",
+        "previous_source_text": "YouTube’s total ads and subscription revenues surpassed $50 billion over the past four quarters for the first time.",
+        "explanation": "An earlier supplied filing reported YouTube ads and subscriptions surpassing $50 billion over four quarters; the current annual figure exceeds $60 billion."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Alphabet had over 325 million paid consumer subscriptions, led by adoption of Google One and YouTube Premium.",
+      "source_text": "we now have over 325 million paid subscriptions across consumer services, led by strong adoption for Google One and YouTube Premium.",
+      "extraction_type": "explicit",
+      "period": "Q4 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001652044-25-000087",
+        "previous_source_text": "And we have over 300 million paid subscriptions led by Google One and YouTube Premium.",
+        "explanation": "The preceding supplied filing reported over 300 million paid subscriptions."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Google Cloud ended 2025 at an annual run rate above $70 billion across a broad customer base, driven by demand for AI products.",
+      "source_text": "Google Cloud ended 2025 at an annual run rate of over $70 billion, representing a wide breadth of customers, driven by demand for AI products.",
+      "extraction_type": "explicit",
+      "period": "end of fiscal 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001652044-25-000056",
+        "previous_source_text": "And Cloud had strong growth in revenues, backlog and profitability. Its annual revenue run-rate is now more than $50 billion.",
+        "explanation": "The most recent supplied earlier filing that quantified Google Cloud's annual run rate reported more than $50 billion."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Alphabet said its AI investments and infrastructure were driving revenue and growth across the business.",
+      "source_text": "We’re seeing our AI investments and infrastructure drive revenue and growth across the board.",
+      "extraction_type": "explicit",
+      "period": "Q4 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0001652044-25-000056",
+        "previous_source_text": "AI is positively impacting every part of the business, driving strong momentum.",
+        "explanation": "An earlier supplied filing similarly stated that AI was positively affecting every part of the business."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "capacity_and_utilization",
+      "statement": "Alphabet anticipates 2026 capital expenditures of $175 billion to $185 billion to meet customer demand and pursue growth opportunities.",
+      "source_text": "To meet customer demand and capitalize on the growing opportunities we have ahead of us, our 2026 CapEx investments are anticipated to be in the range of $175 to $185 billion.",
+      "extraction_type": "explicit",
+      "period": "fiscal 2026",
+      "direction": "positive",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "The supplied earlier Alphabet filings contain capital expenditure guidance for 2025 only; none discloses a 2026 capital expenditure plan."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The planned investment is explicit; its positive direction reflects the stated purpose of meeting customer demand."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Alphabet issued senior unsecured notes in November 2025 for net proceeds of $24.8 billion to fund general corporate purposes.",
+      "source_text": "In November 2025, Alphabet issued senior unsecured notes for net proceeds of $24.8 billion to be used for general corporate purposes.",
+      "extraction_type": "explicit",
+      "period": "November 2025",
+      "direction": "unclear",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "The supplied earlier filings do not mention the November 2025 issuance; an earlier filing describes a separate May 2025 issuance."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The issuance is explicit, while its overall business implication is ambiguous."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Waymo announced a $16.0 billion investment round in February 2026, with Alphabet funding the significant majority.",
+      "source_text": "In February 2026, Waymo announced an investment round of $16.0 billion, the significant majority of which was funded by Alphabet.",
+      "extraction_type": "explicit",
+      "period": "February 2026",
+      "direction": "unclear",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "None of the supplied earlier Alphabet filings mentions this Waymo investment round."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The investment is explicit, but the filing does not establish whether its overall effect is favorable or unfavorable."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Alphabet recorded a $2.1 billion Waymo employee compensation charge in Q4 2025 based on estimated stock valuation, primarily in research and development.",
+      "source_text": "For the quarter ended December 31, 2025, we recognized a $2.1 billion employee compensation charge, primarily reflected in research and development expenses, based on estimated stock valuation.",
+      "extraction_type": "explicit",
+      "period": "Q4 2025",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "None of the supplied earlier Alphabet filings discloses this Q4 2025 Waymo compensation charge."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "Fluctuations in investment values could significantly contribute to future volatility in other income and expense.",
+      "source_text": "Fluctuations in the value of our investments may be affected by market dynamics and other factors and could significantly contribute to the volatility of OI&E in future periods.",
+      "extraction_type": "explicit",
+      "period": "future periods",
+      "direction": "negative",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0001652044-25-000087",
+        "previous_source_text": "Fluctuations in the value of our investments may be affected by market dynamics and other factors and could significantly contribute to the volatility of OI&E in future periods.",
+        "explanation": "The preceding supplied filing contains the same risk statement."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period."
+      }
+    }
+  ]
+}

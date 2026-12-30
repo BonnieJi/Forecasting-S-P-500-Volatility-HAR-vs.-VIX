@@ -1,0 +1,815 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000002488-24-000161",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 6819,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Revenue ($M) | $6,819 | $5,800 | Up 18% | $5,835 | Up 17%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 7.5,
+        "low": 7.2,
+        "high": 7.8,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter of 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Approximately $7.5 billion, plus or minus $300 million; low and high calculated",
+        "source_text": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.47,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share",
+        "source_text": "Diluted earnings per share | $0.47 | $0.18 | Up 161% | $0.16 | Up 194%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.92,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted earnings per share",
+        "source_text": "Diluted earnings per share | $0.92 | $0.70 | Up 31% | $0.69 | Up 33%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 50,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP gross margin | 50% | 49% | 47%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 54,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP gross margin | 54% | 53% | 51%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Gross margin | 50% | 47% | Up 3 ppts | 49% | Up 1 ppt",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "Gross margin | 50% | 47% | Up 3 ppts | 49% | Up 1 ppt",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Gross margin | 54% | 51% | Up 3 ppts | 53% | Up 1 ppt",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "Gross margin | 54% | 51% | Up 3 ppts | 53% | Up 1 ppt",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 11,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin | 11% | 5% | 4%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 25,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin | 25% | 22% | 22%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating margin | 11% | 4% | Up 7 ppts | 5% | Up 6 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 6,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "Operating margin | 11% | 4% | Up 7 ppts | 5% | Up 6 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating margin | 25% | 22% | Up 3 ppts | 22% | Up 3 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "Operating margin | 25% | 22% | Up 3 ppts | 22% | Up 3 ppts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 7.2,
+        "high": 7.8,
+        "value": 7.5,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Revenue expected to be approximately $7.5 billion, plus or minus $300 million.",
+        "extraction_type": "calculated",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million.",
+        "midpoint": {
+          "value": 7.5,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_yoy",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 22,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Revenue at the midpoint of the range represents year-over-year growth of approximately 22%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million. ... At the mid-point of the revenue range, this represents year-over-year growth of approximately 22% and sequential growth of approximately 10%.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_qoq",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q4 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 10,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Revenue at the midpoint of the range represents sequential growth of approximately 10%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million. ... At the mid-point of the revenue range, this represents year-over-year growth of approximately 22% and sequential growth of approximately 10%.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 54,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Non-GAAP gross margin expected to be approximately 54%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million. ... Non-GAAP gross margin is expected to be approximately 54%.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2.05,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Non-GAAP operating expenses expected to be approximately $2.05 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "Q4’24 Revenue ~$7.5 Billion, +/- $300 Million Gross Margin ~54.0% Operating Expenses ~$2.05 Billion Interest Expense/Other Income (Expense), net ~$17 Million Effective Tax Rate ~13% of pre-tax income Diluted Share Count² ~1.64 Billion shares FINANCIAL OUTLOOK – NON-GAAP1 ... All items, except revenue, are on a non-GAAP basis.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "interest_expense_other_income_expense_net",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 17,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Non-GAAP interest expense/other income (expense), net expected to be approximately $17 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "Q4’24 Revenue ~$7.5 Billion, +/- $300 Million Gross Margin ~54.0% Operating Expenses ~$2.05 Billion Interest Expense/Other Income (Expense), net ~$17 Million Effective Tax Rate ~13% of pre-tax income Diluted Share Count² ~1.64 Billion shares FINANCIAL OUTLOOK – NON-GAAP1 ... All items, except revenue, are on a non-GAAP basis.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "effective_tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q4 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 13,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Non-GAAP effective tax rate expected to be approximately 13% of pre-tax income.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "Q4’24 Revenue ~$7.5 Billion, +/- $300 Million Gross Margin ~54.0% Operating Expenses ~$2.05 Billion Interest Expense/Other Income (Expense), net ~$17 Million Effective Tax Rate ~13% of pre-tax income Diluted Share Count² ~1.64 Billion shares FINANCIAL OUTLOOK – NON-GAAP1 ... All items, except revenue, are on a non-GAAP basis.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_share_count",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q4 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1640000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Diluted share count expected to be approximately 1.64 billion shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "Q4’24 Revenue ~$7.5 Billion, +/- $300 Million Gross Margin ~54.0% Operating Expenses ~$2.05 Billion Interest Expense/Other Income (Expense), net ~$17 Million Effective Tax Rate ~13% of pre-tax income Diluted Share Count² ~1.64 Billion shares FINANCIAL OUTLOOK – NON-GAAP1 ... All items, except revenue, are on a non-GAAP basis.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share count converted to an absolute count because the schema requires a currency for million and billion units.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "effective_tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 13,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Projected non-GAAP tax rate for fiscal 2024 is 13%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "For fiscal 2024, AMD uses a projected non-GAAP tax rate of 13%, which excludes the tax impact of pre-tax non-GAAP adjustments, reflecting currently available information.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 13,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Projected non-GAAP tax rate for fiscal 2024 is 13%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-24-000121",
+        "source_text": "For fiscal 2024, AMD uses a projected non-GAAP tax rate of 13%, which excludes the tax impact of pre-tax non-GAAP adjustments, reflecting currently available information.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "AMD is on track to deliver record annual revenue for 2024, based on significant growth in its Data Center and Client segments.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-24-000161",
+        "source_text": "We are on-track to deliver record annual revenue for 2024 based on significant growth in our Data Center and Client segments.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000002488-24-000161",
+    "sec_filing_date": "2024-10-29",
+    "sec_acceptance_utc": "2024-10-29T20:16:49+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

@@ -1,0 +1,988 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001133421-26-000002",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 11712,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total sales",
+        "source_text": "Total sales | 11,712 | 10,686 | 10% | 41,954 | 41,033 | 2%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 43500,
+        "high": 44000,
+        "unit": "million",
+        "currency": "USD",
+        "period": "full year 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Sales guidance as of 1/27/2026",
+        "source_text": "2026 Guidance ... Sales | $43,500 — $44,000",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 9.99,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted; includes an after-tax mark-to-market benefit",
+        "source_text": "Fourth quarter 2025 net earnings totaled $1.4 billion, or $9.99 per diluted share",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 7.23,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "MTM-adjusted diluted EPS",
+        "source_text": "MTM-adjusted diluted EPS 1 | $7.23 | $6.39 | $26.34 | $26.08",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 27.4,
+        "high": 27.9,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "full year 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "MTM-adjusted EPS (diluted), as of 1/27/2026",
+        "source_text": "2026 Guidance ... MTM-adjusted EPS 1 | $27.40 — $27.90",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 10.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "fourth quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total operating margin rate",
+        "source_text": "Operating margin rate | 10.9% | 10.2% | 70 bps | 10.8% | 10.6% | 20 bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 11.2,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "fourth quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Segment operating margin rate, all four segments combined; excludes FAS pension service expense and unallocated corporate items",
+        "source_text": "Segment operating margin rate 1 | 11.2% | 11.2% | — bps | 10.4% | 11.1% | (70) bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 70,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "fourth quarter 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Total operating margin rate",
+        "source_text": "Operating margin rate | 10.9% | 10.2% | 70 bps | 10.8% | 10.6% | 20 bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "fourth quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Segment operating margin rate, all four segments combined; the change is printed as a dash and both quarters are 11.2%",
+        "source_text": "Segment operating margin rate 1 | 11.2% | 11.2% | — bps | 10.4% | 11.1% | (70) bps",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": [
+      {
+        "value": 4.0,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for restricted programs (group of programs, not one contract)",
+        "source_text": "Significant fourth quarter new awards include $4.0 billion for restricted programs",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.3,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for F-35",
+        "source_text": "Significant fourth quarter new awards include ... $1.3 billion for F-35 (at Aeronautics Systems and Mission Systems)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 2.5,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for Graphite Epoxy Motor 63 (GEM 63)",
+        "source_text": "Significant fourth quarter new awards include ... $2.5 billion for Graphite Epoxy Motor 63 (GEM 63)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.9,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for Virginia Class submarines",
+        "source_text": "Significant fourth quarter new awards include ... $0.9 billion for Virginia Class submarines",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.8,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fourth quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for Space Development Agency (SDA) Tranche 3 Tracking Layer",
+        "source_text": "Significant fourth quarter new awards include ... $0.8 billion for Space Development Agency (SDA) Tranche 3 Tracking Layer",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog": [
+      {
+        "value": 95681,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "December 31, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total backlog, funded ($43,529 million) plus unfunded ($52,152 million)",
+        "source_text": "Total backlog | $43,529 | $52,152 | $95,681 | $91,468 | 5%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 5,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "December 31, 2025",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Change in total backlog from December 31, 2024",
+        "source_text": "Total backlog | $43,529 | $52,152 | $95,681 | $91,468 | 5%",
+        "extraction_type": "explicit"
+      }
+    ]
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 43500.0,
+        "high": 44000.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2026 Sales guidance: $43,500 — $44,000 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Guidance ... ($ in millions, except per share amounts) | As of 1/27/2026 ... Sales | $43,500 — $44,000",
+        "midpoint": {
+          "value": 43750.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The current filing refers to an outlook provided in October; the supplied October 2025 filing does not contain numerical 2026 guidance for this metric.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "segment_operating_income",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 4850.0,
+        "high": 5000.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2026 Segment operating income guidance: $4,850 — $5,000 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Guidance ... ($ in millions, except per share amounts) | As of 1/27/2026 ... Segment operating income 1 | $4,850 — $5,000",
+        "midpoint": {
+          "value": 4925.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The current filing refers to an outlook provided in October; the supplied October 2025 filing does not contain numerical 2026 guidance for this metric.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "mtm_adjusted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 27.4,
+        "high": 27.9,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2026 MTM-adjusted EPS guidance: $27.40 — $27.90 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Guidance ... ($ in millions, except per share amounts) | As of 1/27/2026 ... MTM-adjusted EPS 1 | $27.40 — $27.90",
+        "midpoint": {
+          "value": 27.65,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The current filing refers to an outlook provided in October; the supplied October 2025 filing does not contain numerical 2026 guidance for this metric.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "free_cash_flow",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 3100.0,
+        "high": 3500.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2026 Free cash flow guidance: $3,100 — $3,500 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Guidance ... ($ in millions, except per share amounts) | As of 1/27/2026 ... Free cash flow 1 | $3,100 — $3,500",
+        "midpoint": {
+          "value": 3300.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The current filing refers to an outlook provided in October; the supplied October 2025 filing does not contain numerical 2026 guidance for this metric.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2026 sales growth expected to be mid-single digit.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "Our record backlog supports our 2026 outlook of mid-single digit sales growth",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Aeronautics Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2026 Aeronautics Systems sales expected to be Mid $13 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Segment Guidance ... As of 1/27/2026 ... Sales ($B) | OM Rate % ... Aeronautics Systems | Mid $13 | Low to Mid 9%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Aeronautics Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2026 Aeronautics Systems operating margin rate expected to be Low to Mid 9%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Segment Guidance ... As of 1/27/2026 ... Sales ($B) | OM Rate % ... Aeronautics Systems | Mid $13 | Low to Mid 9%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Defense Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2026 Defense Systems sales expected to be Mid to High $8 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Segment Guidance ... As of 1/27/2026 ... Sales ($B) | OM Rate % ... Defense Systems | Mid to High $8 | ~10%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Defense Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 10,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "2026 Defense Systems operating margin rate expected to be ~10%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Segment Guidance ... As of 1/27/2026 ... Sales ($B) | OM Rate % ... Defense Systems | Mid to High $8 | ~10%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Mission Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2026 Mission Systems sales expected to be High $12 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Segment Guidance ... As of 1/27/2026 ... Sales ($B) | OM Rate % ... Mission Systems | High $12 | High 14%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Mission Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2026 Mission Systems operating margin rate expected to be High 14%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Segment Guidance ... As of 1/27/2026 ... Sales ($B) | OM Rate % ... Mission Systems | High $12 | High 14%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Space Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 11,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "2026 Space Systems sales expected to be ~$11 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Segment Guidance ... As of 1/27/2026 ... Sales ($B) | OM Rate % ... Space Systems | ~$11 | ~11%",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Space Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 11,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "2026 Space Systems operating margin rate expected to be ~11%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-26-000002",
+        "source_text": "2026 Segment Guidance ... As of 1/27/2026 ... Sales ($B) | OM Rate % ... Space Systems | ~$11 | ~11%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001133421-26-000002",
+    "sec_filing_date": "2026-01-27",
+    "sec_acceptance_utc": "2026-01-27T11:44:58+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

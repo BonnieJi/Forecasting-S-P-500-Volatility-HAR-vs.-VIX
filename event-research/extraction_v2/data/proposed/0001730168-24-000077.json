@@ -1,0 +1,536 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001730168-24-000077",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 12487,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "second quarter of fiscal year 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Revenue of $12,487 million for the second quarter, up 43 percent from the prior year period",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 51.0,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2024",
+        "basis": null,
+        "comparison": null,
+        "description": "Approximate figure for continuing operations, including the contribution from VMware",
+        "source_text": "Fiscal year 2024 revenue guidance of approximately $51.0 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 4.42,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "second quarter of fiscal year 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS, before the ten-for-one stock split",
+        "source_text": "GAAP diluted EPS of $4.42 for the second quarter",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 10.96,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "second quarter of fiscal year 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted EPS, before the ten-for-one stock split",
+        "source_text": "Non-GAAP diluted EPS of $10.96 for the second quarter",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 62.27,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "7,776 divided by 12,487; the filing prints gross margin in dollars only",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin | 7,776 | 7,375 | 6,115 | 15,151 | 12,119",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 76.22,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "9,518 divided by 12,487; the filing prints gross margin in dollars only",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin on non-GAAP basis | $9,518 | $9,014 | $6,606 | $18,532 | $13,184",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -7.75,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "7,776 / 12,487 less 6,115 / 8,733",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin | 7,776 | 7,375 | 6,115 | 15,151 | 12,119",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.61,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "7,776 / 12,487 less 7,375 / 11,961",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin | 7,776 | 7,375 | 6,115 | 15,151 | 12,119",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.58,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "9,518 / 12,487 less 6,606 / 8,733",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin on non-GAAP basis | $9,518 | $9,014 | $6,606 | $18,532 | $13,184",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.86,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "9,518 / 12,487 less 9,014 / 11,961",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Gross margin on non-GAAP basis | $9,518 | $9,014 | $6,606 | $18,532 | $13,184",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 23.74,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "2,965 divided by 12,487",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income | 2,965 | 2,083 | 4,008 | 5,048 | 8,111",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 57.23,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "7,146 divided by 12,487",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income on non-GAAP basis | $7,146 | $6,831 | $5,412 | $13,977 | $10,842",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -22.15,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "2,965 / 12,487 less 4,008 / 8,733",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income | 2,965 | 2,083 | 4,008 | 5,048 | 8,111",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 6.33,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "2,965 / 12,487 less 2,083 / 11,961",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income | 2,965 | 2,083 | 4,008 | 5,048 | 8,111",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -4.74,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "7,146 / 12,487 less 5,412 / 8,733",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income on non-GAAP basis | $7,146 | $6,831 | $5,412 | $13,977 | $10,842",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.12,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "second quarter of fiscal year 2024",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "7,146 / 12,487 less 6,831 / 11,961",
+        "source_text": "Net revenue | $12,487 | $11,961 | $8,733 | $24,448 | $17,648 ... Operating income on non-GAAP basis | $7,146 | $6,831 | $5,412 | $13,977 | $10,842",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 51.0,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Fiscal 2024 revenue expected to be approximately $51.0 billion, including VMware.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-24-000077",
+        "source_text": "Based on current business trends and conditions, the outlook for continuing operations for fiscal year 2024, ending November 3, 2024, including the contribution from VMware, is expected to be as follows: ... •Fiscal year 2024 revenue guidance of approximately $51.0 billion;",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 50.0,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Fiscal 2024 revenue expected to be approximately $50.0 billion, including VMware.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-24-000012",
+        "source_text": "Based on current business trends and conditions, the outlook for continuing operations for fiscal year 2024, ending November 3, 2024, including the contribution from VMware, is expected to be as follows: ... •Fiscal year 2024 revenue guidance of approximately $50.0 billion;",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "We are raising our fiscal year 2024 guidance for consolidated revenue to $51 billion and adjusted EBITDA to 61% of revenue."
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_yoy",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 42,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fiscal 2024 revenue guidance represents an increase of 42 percent from the prior year.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-24-000077",
+        "source_text": "Fiscal 2024 annual revenue guidance of approximately $51.0 billion including contribution from VMware, an increase of 42 percent from the prior year period",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 40,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fiscal 2024 revenue guidance represents an increase of 40 percent from the prior year.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-24-000012",
+        "source_text": "Fiscal 2024 annual revenue guidance of approximately $50.0 billion including contribution from VMware, an increase of 40 percent from the prior year period",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "adjusted_ebitda_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 61,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Fiscal 2024 Adjusted EBITDA expected to be approximately 61% of projected revenue.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-24-000077",
+        "source_text": "Fiscal year 2024 Adjusted EBITDA guidance of approximately 61 percent of projected revenue.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 60,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Fiscal 2024 Adjusted EBITDA expected to be approximately 60% of projected revenue.",
+        "extraction_type": "explicit",
+        "source_accession": "0001730168-24-000012",
+        "source_text": "Fiscal year 2024 Adjusted EBITDA guidance of approximately 60 percent of projected revenue.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "We are raising our fiscal year 2024 guidance for consolidated revenue to $51 billion and adjusted EBITDA to 61% of revenue."
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_share_count",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q3 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4810000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Expected average diluted share count on a GAAP basis is 4,810 million shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0001730168-24-000077",
+        "source_text": "FINANCIAL RECONCILIATION: GAAP TO NON-GAAP — UNAUDITED ... (IN MILLIONS) ... Fiscal Quarter Ending ... August 4, ... 2024 ... Weighted-average shares used in per share calculation - diluted on GAAP basis | 4,810",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share count converted to an absolute count because the schema requires a currency for million and billion units. Reflects the ten-for-one forward stock split.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_share_count",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q3 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4920000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Expected average diluted share count on a non-GAAP basis is 4,920 million shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0001730168-24-000077",
+        "source_text": "FINANCIAL RECONCILIATION: GAAP TO NON-GAAP — UNAUDITED ... (IN MILLIONS) ... Fiscal Quarter Ending ... August 4, ... 2024 ... Weighted-average shares used in per share calculation - diluted on non-GAAP basis | 4,920",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share count converted to an absolute count because the schema requires a currency for million and billion units. Reflects the ten-for-one forward stock split.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001730168-24-000077",
+    "sec_filing_date": "2024-06-12",
+    "sec_acceptance_utc": "2024-06-12T20:19:05+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

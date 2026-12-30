@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001652044-24-000115",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 88268,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total consolidated revenues",
+        "source_text": "Revenues | $76,693 | $88,268",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": 2.12,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "Diluted EPS | $1.55 | $2.12",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 58.68,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Calculated as (revenues - cost of revenues) / revenues; gross margin is not printed in the filing",
+        "source_text": "Revenues | $76,693 | $88,268 | $221,084 | $253,549 ... Cost of revenues | 33,229 | 36,474 | 95,757 | 105,693",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 2.01,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated from revenues and cost of revenues: 58.68% in Q3 2024 versus 56.67% in Q3 2023",
+        "source_text": "Revenues | $76,693 | $88,268 | $221,084 | $253,549 ... Cost of revenues | 33,229 | 36,474 | 95,757 | 105,693",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 32.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Operating margin to one decimal place; the highlights table prints it rounded as 32%",
+        "source_text": "This reflects, when rounding to one decimal place, operating margins of 27.8% and 32.3% for the quarters ended September 30, 2023 and 2024, respectively.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 4.5,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q3 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating margin percent expanded by 4.5 percentage points year over year.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001652044-24-000115",
+    "sec_filing_date": "2024-10-29",
+    "sec_acceptance_utc": "2024-10-29T20:01:46+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000950170-24-118955",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 65.6,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "quarter ended September 30, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Revenue was $65.6 billion and increased 16%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": 3.3,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended September 30, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "Diluted earnings per share was $3.30 and increased 10%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 69.4,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended September 30, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "45,486 / 65,585",
+        "source_text": "Total revenue | 65,585 | 56,517 ... Gross margin | 45,486 | 40,215",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -1.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended September 30, 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "45,486 / 65,585 less 40,215 / 56,517",
+        "source_text": "Total revenue | 65,585 | 56,517 ... Gross margin | 45,486 | 40,215",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 46.6,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended September 30, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "30,552 / 65,585",
+        "source_text": "Total revenue | 65,585 | 56,517 ... Operating income | 30,552 | 26,895",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -1.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended September 30, 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "30,552 / 65,585 less 26,895 / 56,517",
+        "source_text": "Total revenue | 65,585 | 56,517 ... Operating income | 30,552 | 26,895",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000950170-24-118955",
+    "sec_filing_date": "2024-10-30",
+    "sec_acceptance_utc": "2024-10-30T20:04:07+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

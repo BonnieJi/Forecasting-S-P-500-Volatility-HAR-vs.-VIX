@@ -1,0 +1,2757 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000813672-26-000044",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 1.474,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue of $1.474 billion, compared to revenue of $1.242 billion in Q1 2025",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 1.555,
+        "high": 1.595,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q2 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue outlook",
+        "source_text": "Q2 2026 Outlook • Revenue: $1.555 billion - $1.595 billion",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 6.125,
+        "high": 6.225,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "fiscal year 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Total revenue outlook",
+        "source_text": "Revenue in the range of $6.125 billion to $6.225 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.23,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "GAAP diluted net income per share of $1.23, compared to $1.00 in Q1 2025",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.96,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "Non-GAAP diluted net income per share of $1.96, compared to $1.57 in Q1 2025",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 1.07,
+        "high": 1.13,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Three Months Ending June 30, 2026 | Year Ending December 31, 2026 ... Diluted net income per share on a GAAP basis | $1.07 to $1.13 | $4.39 to $4.49",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 2.02,
+        "high": 2.08,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q2 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Three Months Ending June 30, 2026 | Year Ending December 31, 2026 ... Diluted net income per share on a non-GAAP basis† | $2.02 to $2.08 | $7.85 to $7.95",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 4.39,
+        "high": 4.49,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal year 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "GAAP diluted net income per share in the range of $4.39 to $4.49",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 7.85,
+        "high": 7.95,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal year 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share outlook",
+        "source_text": "Non-GAAP diluted net income per share in the range of $7.85 to $7.95",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 85.4,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP Gross Margin | 86.5% | 85.6% | 86.4% | 86.9% | 85.4%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 88.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP Gross Margin | 88.4% | 87.2% | 88.0% | 88.5% | 88.0%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -1.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "85.4% in Q1 2026 less 86.5% in Q1 2025",
+        "source_text": "GAAP Gross Margin | 86.5% | 85.6% | 86.4% | 86.9% | 85.4%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -0.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "88.0% in Q1 2026 less 88.4% in Q1 2025",
+        "source_text": "Non-GAAP Gross Margin | 88.4% | 87.2% | 88.0% | 88.5% | 88.0%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 29.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin of 29.3%, compared to 29.1% in Q1 2025",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 44.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin of 44.7%, compared to 41.7% in Q1 2025",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 0.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "29.3% in Q1 2026 less 29.1% in Q1 2025",
+        "source_text": "GAAP operating margin of 29.3%, compared to 29.1% in Q1 2025",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 3.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "44.7% in Q1 2026 less 41.7% in Q1 2025",
+        "source_text": "Non-GAAP operating margin of 44.7%, compared to 41.7% in Q1 2025",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 8.0,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Quarter-end backlog, described as a record",
+        "source_text": "Quarter-end backlog was $8.0 billion",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 4.0,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q1 2026",
+        "basis": null,
+        "comparison": null,
+        "description": "Revenue expected to be recognized in the next 12 months from remaining performance obligations; not total backlog",
+        "source_text": "revenue expected to be recognized in the next 12 months from remaining performance obligations was $4.0 billion",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 0.2,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Q1 2026 versus year-end 2025",
+        "basis": null,
+        "comparison": "qoq",
+        "description": "$8.0 billion at Q1 2026 less $7.8 billion at the end of 2025",
+        "source_text": "(In Billions) | 2022 | 2023 | 2024 | 2025 | Q1 2026 ... Backlog | $5.8 | $6.0 | $6.8 | $7.8 | $8.0",
+        "extraction_type": "calculated"
+      }
+    ]
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 6125,
+        "high": 6225,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 revenue: $6,125 - $6,225",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Total Revenue ($ Millions) | $5,297 | $5,900 - $6,000 | $6,125 - $6,225",
+        "midpoint": {
+          "value": 6175.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 5900,
+        "high": 6000,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 revenue: $5,900 - $6,000",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Total Revenue ($ Millions) | $5,297 | $5,900 - $6,000",
+        "midpoint": {
+          "value": 5950.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "we are raising our 2026 revenue outlook to 17% year-over-year growth."
+      },
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 225.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_yoy",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 16,
+        "high": 18,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 revenue growth yoy: 16% - 18%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Y/Y Growth | 14% | 11% - 13% | 16% - 18%",
+        "midpoint": {
+          "value": 17.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 11,
+        "high": 13,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 revenue growth yoy: 11% - 13%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Y/Y Growth | 14% | 11% - 13%",
+        "midpoint": {
+          "value": 12.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "we are raising our 2026 revenue outlook to 17% year-over-year growth."
+      },
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 5.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_cagr_3_year",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 15,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 revenue cagr 3 year: ~15%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... 3-year CAGR* | 12% | 15% | 15% | 16% | 14% | ~15%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 13,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 revenue cagr 3 year: ~13%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... 3-year CAGR* | 12% | 15% | 15% | 16% | 14% | ~13%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 27.5,
+        "high": 28.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP operating margin: 27.5% - 28.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... GAAP Operating Margin | 28.2% | 31.75% - 32.75% | 27.5% - 28.5%",
+        "midpoint": {
+          "value": 28.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 31.75,
+        "high": 32.75,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP operating margin: 31.75% - 32.75%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... GAAP Operating Margin | 28.2% | 31.75% - 32.75%",
+        "midpoint": {
+          "value": 32.25,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -4.25,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 43.5,
+        "high": 44.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating margin: 43.5% - 44.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Non-GAAP Operating Margin | 44.6% | 44.75% - 45.75% | 43.5% - 44.5%",
+        "midpoint": {
+          "value": 44.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 44.75,
+        "high": 45.75,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating margin: 44.75% - 45.75%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Non-GAAP Operating Margin | 44.6% | 44.75% - 45.75%",
+        "midpoint": {
+          "value": 45.25,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -1.25,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin_adjusted_for_stock_based_compensation",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 34.8,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating margin adjusted for stock based compensation: 34.8%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... Non-GAAP operating margin adjusted for stock-based compensation | 30.2% | 32.7% | 34.0% | 34.1% | 36.0% | 34.8%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 35.9,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating margin adjusted for stock based compensation: 35.9%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... Non-GAAP operating margin adjusted for stock-based compensation | 30.2% | 32.7% | 34.0% | 34.1% | 36.0% | 35.9%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side. The profitability table reports values at the midpoint of the outlook.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1754,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP operating income: $1,754",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... GAAP operating income | $779 | $1,074 | $1,251 | $1,351 | $1,492 | $1,754",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1910,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP operating income: $1,910",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... GAAP operating income | $779 | $1,074 | $1,251 | $1,351 | $1,492 | $1,910",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side. The profitability table reports values at the midpoint of the outlook.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_income",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2717,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating income: $2,717",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... Non-GAAP operating income | $1,111 | $1,436 | $1,717 | $1,974 | $2,361 | $2,717",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2692,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating income: $2,692",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... Non-GAAP operating income | $1,111 | $1,436 | $1,717 | $1,974 | $2,361 | $2,692",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side. The profitability table reports values at the midpoint of the outlook.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_income_adjusted_for_stock_based_compensation",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2148,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating income adjusted for stock based compensation: $2,148",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... Non-GAAP operating income adjusted for stock-based compensation | $901 | $1,166 | $1,391 | $1,583 | $1,906 | $2,148",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2135,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating income adjusted for stock based compensation: $2,135",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... Non-GAAP operating income adjusted for stock-based compensation | $901 | $1,166 | $1,391 | $1,583 | $1,906 | $2,135",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side. The profitability table reports values at the midpoint of the outlook.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4421,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP operating expenses: $4,421",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... GAAP operating expenses | $2,209 | $2,488 | $2,839 | $3,291 | $3,805 | $4,421",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4040,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP operating expenses: $4,040",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... GAAP operating expenses | $2,209 | $2,488 | $2,839 | $3,291 | $3,805 | $4,040",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 3458,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating expenses: $3,458",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... Non-GAAP operating expenses | $1,877 | $2,125 | $2,373 | $2,667 | $2,935 | $3,458",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 3258,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP operating expenses: $3,258",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... Non-GAAP operating expenses | $1,877 | $2,125 | $2,373 | $2,667 | $2,935 | $3,258",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expense_growth_yoy",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 16,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 GAAP operating expense growth yoy: ~16%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... GAAP operating expense growth | 8% | 13% | 14% | 16% | 16% | ~16%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 6,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 GAAP operating expense growth yoy: ~6%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... GAAP operating expense growth | 8% | 13% | 14% | 16% | 16% | ~6%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expense_growth_yoy",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 18,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 non-GAAP operating expense growth yoy: ~18%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... Non-GAAP operating expense growth | 8% | 13% | 12% | 12% | 10% | ~18%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 11,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 non-GAAP operating expense growth yoy: ~11%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... Non-GAAP operating expense growth | 8% | 13% | 12% | 12% | 10% | ~11%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "stock_based_compensation_percent_of_revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -9.2,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 stock based compensation percent of revenue: (9.2)%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... Stock-based compensation | (7.0)% | (7.6)% | (8.0)% | (8.4)% | (8.6)% | (9.2)%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -9.4,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 stock based compensation percent of revenue: (9.4)%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Profitability Trends ... (In Millions) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E* ... Stock-based compensation | (7.0)% | (7.6)% | (8.0)% | (8.4)% | (8.6)% | (9.4)%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side. The profitability table reports values at the midpoint of the outlook.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1212,
+        "high": 1239,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP net income: $1,212 to $1,239",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending June 30, 2026 | Year Ending December 31, 2026 ... Net income on a GAAP basis | $296 to $312 | $1,212 to $1,239",
+        "midpoint": {
+          "value": 1225.5,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 1355,
+        "high": 1382,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP net income: $1,355 to $1,382",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending March 31, 2026 | Year Ending December 31, 2026 ... Net income on a GAAP basis | $317 to $333 | $1,355 to $1,382",
+        "midpoint": {
+          "value": 1368.5,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -143.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 2167,
+        "high": 2194,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP net income: $2,167 to $2,194",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending June 30, 2026 | Year Ending December 31, 2026 ... Net income on a non-GAAP basis† | $557 to $573 | $2,167 to $2,194",
+        "midpoint": {
+          "value": 2180.5,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 2203,
+        "high": 2230,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP net income: $2,203 to $2,230",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending March 31, 2026 | Year Ending December 31, 2026 ... Net income on a non-GAAP basis† | $518 to $534 | $2,203 to $2,230",
+        "midpoint": {
+          "value": 2216.5,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -36.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 4.39,
+        "high": 4.49,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP diluted eps: $4.39 - $4.49",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... GAAP EPS | $4.06 | $4.95 - $5.05 | $4.39 - $4.49",
+        "midpoint": {
+          "value": 4.4399999999999995,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 4.95,
+        "high": 5.05,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP diluted eps: $4.95 - $5.05",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... GAAP EPS | $4.06 | $4.95 - $5.05",
+        "midpoint": {
+          "value": 5.0,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -0.5600000000000005,
+        "unit": "per_share",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 7.85,
+        "high": 7.95,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP diluted eps: $7.85 - $7.95",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Non-GAAP EPS | $7.14 | $8.05 - $8.15 | $7.85 - $7.95",
+        "midpoint": {
+          "value": 7.9,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 8.05,
+        "high": 8.15,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP diluted eps: $8.05 - $8.15",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Non-GAAP EPS | $7.14 | $8.05 - $8.15",
+        "midpoint": {
+          "value": 8.100000000000001,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -0.20000000000000107,
+        "unit": "per_share",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps_growth_yoy",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 8,
+        "high": 11,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP diluted eps growth yoy: 8% - 11%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Y/Y Growth | 5% | 22% - 24% | 8% - 11%",
+        "midpoint": {
+          "value": 9.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 22,
+        "high": 24,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP diluted eps growth yoy: 22% - 24%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Y/Y Growth | 5% | 22% - 24%",
+        "midpoint": {
+          "value": 23.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -13.5,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "widened",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps_growth_yoy",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 10,
+        "high": 11,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP diluted eps growth yoy: 10% - 11%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Y/Y Growth | 20% | 13% - 14% | 10% - 11%",
+        "midpoint": {
+          "value": 10.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 13,
+        "high": 14,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP diluted eps growth yoy: 13% - 14%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Y/Y Growth | 20% | 13% - 14%",
+        "midpoint": {
+          "value": 13.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -3.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps_cagr_3_year",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 15,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP diluted eps cagr 3 year: 15%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... 3-year Non-GAAP EPS CAGR* | 21% | 25% | 23% | 22% | 19% | 15%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 16,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP diluted eps cagr 3 year: 16%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... 3-year Non-GAAP EPS CAGR* | 21% | 25% | 23% | 22% | 19% | 16%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_cash_flow",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1875,
+        "high": 1975,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP operating cash flow: $1,875 - $1,975",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Cash Flow from Operations ($ Millions) | $1,729 | ~$2,000 | $1,875 - $1,975",
+        "midpoint": {
+          "value": 1925.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2000,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 GAAP operating cash flow: ~$2,000",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Cash Flow from Operations ($ Millions) | $1,729 | ~$2,000",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "capital_expenditures",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 240,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 capital expenditures: ~$240",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Capital Expenditures ($ Millions) | $142 | ~$210 | ~$240",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 210,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 capital expenditures: ~$210",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Capital Expenditures ($ Millions) | $142 | ~$210",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "other_income_and_expense",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": -101,
+        "high": -81,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP other income and expense: $(101) - $(81)",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... GAAP Other Income & Expense ($ Millions) | $30 | $(43) - $(33) | $(101) - $(81)",
+        "midpoint": {
+          "value": -91.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": -43,
+        "high": -33,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 GAAP other income and expense: $(43) - $(33)",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... GAAP Other Income & Expense ($ Millions) | $30 | $(43) - $(33)",
+        "midpoint": {
+          "value": -38.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -53.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "widened",
+      "conflicts": []
+    },
+    {
+      "metric": "other_income_and_expense",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": -115,
+        "high": -95,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP other income and expense: $(115) - $(95)",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Non-GAAP Other Income & Expense ($ Millions) | $(24) | $(43) - $(33) | $(115) - $(95)",
+        "midpoint": {
+          "value": -105.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": -43,
+        "high": -33,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP other income and expense: $(43) - $(33)",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Non-GAAP Other Income & Expense ($ Millions) | $(24) | $(43) - $(33)",
+        "midpoint": {
+          "value": -38.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -67.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "widened",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 26,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 GAAP tax rate: ~26%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... GAAP Tax Rate | 27.1% | ~27% | ~26%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 27,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 GAAP tax rate: ~27%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... GAAP Tax Rate | 27.1% | ~27%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 16.5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP tax rate: 16.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Non-GAAP Tax Rate | 16.5% | 16.5% | 16.5%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 16.5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 non-GAAP tax rate: 16.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Non-GAAP Tax Rate | 16.5% | 16.5%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "recurring_revenue_percent_of_revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 80,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 recurring revenue percent of revenue: ~80%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Recurring Revenue | 80% | ~80% | ~80%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 80,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 recurring revenue percent of revenue: ~80%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Recurring Revenue | 80% | ~80%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_from_beginning_backlog_percent",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 66,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 revenue from beginning backlog percent: ~66%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Revenue from Beginning Backlog | ~69% | ~67% | ~66%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 67,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 revenue from beginning backlog percent: ~67%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Revenue from Beginning Backlog | ~69% | ~67%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "weighted_average_diluted_shares",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 275000000,
+        "high": 277000000,
+        "value": null,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 weighted average diluted shares: 275 - 277 million shares",
+        "extraction_type": "calculated",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... Weighted Average Diluted Shares Outstanding (Millions) | 273.3 | 272.5 - 274.5 | 275 - 277",
+        "midpoint": {
+          "value": 276000000.0,
+          "unit": "count",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 272500000,
+        "high": 274500000,
+        "value": null,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2026 weighted average diluted shares: 272.5 - 274.5 million shares",
+        "extraction_type": "calculated",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... Weighted Average Diluted Shares Outstanding (Millions) | 273.3 | 272.5 - 274.5",
+        "midpoint": {
+          "value": 273500000.0,
+          "unit": "count",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 2500000.0,
+        "unit": "count",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "days_sales_outstanding",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 65,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 days sales outstanding: ~65 days",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E | FY 2026E ... DSO | 64 | ~55 | ~65",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 55,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 days sales outstanding: ~55 days",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "Fiscal Year 2026 Financial Outlook ... FY 2025 | FY 2026E ... DSO | 64 | ~55",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "rule_of_40",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 61,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2026 non-GAAP rule of 40: ~61%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Financial Metrics ... (In Millions, except per share data) | 2021 | 2022 | 2023 | 2024 | 2025 | 2026E ... Rule of 40 Metric** | 48.6% | 59.5% | 56.8% | 56.0% | 58.7% | ~61%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The previous outlook excluded the then-pending Hexagon D&E acquisition, which had closed by the current filing; Cadence presents the previous and current company-wide outlooks side by side.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1555,
+        "high": 1595,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q2 fiscal 2026 revenue: $1,555 - $1,595",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Second Quarter 2026 Financial Outlook ... Q2 2025 | Q1 2026 | Q2 2026E ... Total Revenue ($ Millions) | $1,275 | $1,474 | $1,555 - $1,595",
+        "midpoint": {
+          "value": 1575.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_qoq",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 5,
+        "high": 8,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q2 fiscal 2026 revenue growth qoq: 5% - 8%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Second Quarter 2026 Financial Outlook ... Q2 2025 | Q1 2026 | Q2 2026E ... Q/Q Growth | 2% | 5% - 8%",
+        "midpoint": {
+          "value": 6.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_yoy",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 22,
+        "high": 25,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q2 fiscal 2026 revenue growth yoy: 22% - 25%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Second Quarter 2026 Financial Outlook ... Q2 2025 | Q1 2026 | Q2 2026E ... Y/Y Growth | 19% | 22% - 25%",
+        "midpoint": {
+          "value": 23.5,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 28.5,
+        "high": 29.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q2 fiscal 2026 GAAP operating margin: 28.5% - 29.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Second Quarter 2026 Financial Outlook ... Q2 2025 | Q1 2026 | Q2 2026E ... GAAP Operating Margin | 19.0% | 29.3% | 28.5% - 29.5%",
+        "midpoint": {
+          "value": 29.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 44.5,
+        "high": 45.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Q2 fiscal 2026 non-GAAP operating margin: 44.5% - 45.5%",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Second Quarter 2026 Financial Outlook ... Q2 2025 | Q1 2026 | Q2 2026E ... Non-GAAP Operating Margin | 42.8% | 44.7% | 44.5% - 45.5%",
+        "midpoint": {
+          "value": 45.0,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1.07,
+        "high": 1.13,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q2 fiscal 2026 GAAP diluted eps: $1.07 - $1.13",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Second Quarter 2026 Financial Outlook ... Q2 2025 | Q1 2026 | Q2 2026E ... GAAP EPS | $0.59 | $1.23 | $1.07 - $1.13",
+        "midpoint": {
+          "value": 1.1,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 2.02,
+        "high": 2.08,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q2 fiscal 2026 non-GAAP diluted eps: $2.02 - $2.08",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Second Quarter 2026 Financial Outlook ... Q2 2025 | Q1 2026 | Q2 2026E ... Non-GAAP EPS | $1.65 | $1.96 | $2.02 - $2.08",
+        "midpoint": {
+          "value": 2.05,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 296,
+        "high": 312,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q2 fiscal 2026 GAAP net income: $296 to $312",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending June 30, 2026 | Year Ending December 31, 2026 ... Net income on a GAAP basis | $296 to $312 | $1,212 to $1,239",
+        "midpoint": {
+          "value": 304.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 557,
+        "high": 573,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Q2 fiscal 2026 non-GAAP net income: $557 to $573",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Impact of Non-GAAP Adjustments on Forward Looking Net Income ... Three Months Ending June 30, 2026 | Year Ending December 31, 2026 ... Net income on a non-GAAP basis† | $557 to $573 | $2,167 to $2,194",
+        "midpoint": {
+          "value": 565.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "share_repurchases",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 200,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Expect to use approximately $200 million to repurchase Cadence shares in Q2",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "Expect to use approximately $200 million to repurchase Cadence shares in Q2",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "share_repurchases_percent_of_free_cash_flow",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2026",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 50,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Expect to use approximately 50% of free cash flow to repurchase Cadence shares for the year",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000044",
+        "source_text": "FY 2026 Outlook ... Expect to use approximately 50% of free cash flow to repurchase Cadence shares for the year",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 50,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Expect to use approximately 50% of free cash flow to repurchase Cadence shares for the year",
+        "extraction_type": "explicit",
+        "source_accession": "0000813672-26-000013",
+        "source_text": "FY 2026 Outlook ... Expect to use approximately 50% of free cash flow to repurchase Cadence shares for the year",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000813672-26-000044",
+    "sec_filing_date": "2026-04-27",
+    "sec_acceptance_utc": "2026-04-27T20:03:41+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

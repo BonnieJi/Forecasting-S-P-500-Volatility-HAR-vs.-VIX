@@ -1,0 +1,749 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "accession": {
+      "type": "string"
+    },
+    "numeric_facts": {
+      "type": "object",
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "null"
+          },
+          {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "low": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "high": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "unit": {
+                  "type": "string"
+                },
+                "currency": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "period": {
+                  "type": "string"
+                },
+                "basis": {
+                  "enum": [
+                    "GAAP",
+                    "non-GAAP",
+                    null
+                  ]
+                },
+                "comparison": {
+                  "enum": [
+                    "yoy",
+                    "qoq",
+                    null
+                  ]
+                },
+                "description": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "source_text": {
+                  "type": "string"
+                },
+                "extraction_type": {
+                  "enum": [
+                    "explicit",
+                    "calculated",
+                    "inferred"
+                  ]
+                }
+              },
+              "required": [
+                "value",
+                "low",
+                "high",
+                "unit",
+                "currency",
+                "period",
+                "basis",
+                "comparison",
+                "description",
+                "source_text",
+                "extraction_type"
+              ],
+              "additionalProperties": false
+            }
+          }
+        ]
+      }
+    },
+    "guidance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "metric": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "basis": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fiscal_period": {
+            "type": "string"
+          },
+          "period_type": {
+            "enum": [
+              "quarterly",
+              "annual",
+              "half_year",
+              "year_to_date",
+              "long_term",
+              "unspecified"
+            ]
+          },
+          "current": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "available",
+                  "unavailable"
+                ]
+              },
+              "form": {
+                "enum": [
+                  "range",
+                  "point",
+                  "lower_bound",
+                  "upper_bound",
+                  "qualitative",
+                  "withdrawn",
+                  null
+                ]
+              },
+              "low": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "high": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "unit": {
+                "enum": [
+                  "one",
+                  "thousand",
+                  "million",
+                  "billion",
+                  "per_share",
+                  "percent",
+                  "percentage_points",
+                  "basis_points",
+                  "ratio",
+                  "count",
+                  null
+                ]
+              },
+              "currency": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "qualifier": {
+                "enum": [
+                  "exact",
+                  "approximate",
+                  "strict_inequality",
+                  "inclusive_bound",
+                  null
+                ]
+              },
+              "statement": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "extraction_type": {
+                "enum": [
+                  "explicit",
+                  "calculated",
+                  "inferred",
+                  null
+                ]
+              },
+              "source_accession": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_text": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "midpoint": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "unit": {
+                    "enum": [
+                      "one",
+                      "thousand",
+                      "million",
+                      "billion",
+                      "per_share",
+                      "percent",
+                      "percentage_points",
+                      "basis_points",
+                      "ratio",
+                      "count",
+                      null
+                    ]
+                  },
+                  "extraction_type": {
+                    "enum": [
+                      "calculated",
+                      "unavailable"
+                    ]
+                  }
+                },
+                "required": [
+                  "value",
+                  "unit",
+                  "extraction_type"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "status",
+              "form",
+              "low",
+              "high",
+              "value",
+              "unit",
+              "currency",
+              "qualifier",
+              "statement",
+              "extraction_type",
+              "source_accession",
+              "source_text",
+              "midpoint"
+            ],
+            "additionalProperties": false
+          },
+          "previous": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "available",
+                  "unavailable"
+                ]
+              },
+              "form": {
+                "enum": [
+                  "range",
+                  "point",
+                  "lower_bound",
+                  "upper_bound",
+                  "qualitative",
+                  "withdrawn",
+                  null
+                ]
+              },
+              "low": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "high": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "unit": {
+                "enum": [
+                  "one",
+                  "thousand",
+                  "million",
+                  "billion",
+                  "per_share",
+                  "percent",
+                  "percentage_points",
+                  "basis_points",
+                  "ratio",
+                  "count",
+                  null
+                ]
+              },
+              "currency": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "qualifier": {
+                "enum": [
+                  "exact",
+                  "approximate",
+                  "strict_inequality",
+                  "inclusive_bound",
+                  null
+                ]
+              },
+              "statement": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "extraction_type": {
+                "enum": [
+                  "explicit",
+                  "calculated",
+                  "inferred",
+                  null
+                ]
+              },
+              "source_accession": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_text": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "midpoint": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "unit": {
+                    "enum": [
+                      "one",
+                      "thousand",
+                      "million",
+                      "billion",
+                      "per_share",
+                      "percent",
+                      "percentage_points",
+                      "basis_points",
+                      "ratio",
+                      "count",
+                      null
+                    ]
+                  },
+                  "extraction_type": {
+                    "enum": [
+                      "calculated",
+                      "unavailable"
+                    ]
+                  }
+                },
+                "required": [
+                  "value",
+                  "unit",
+                  "extraction_type"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "status",
+              "form",
+              "low",
+              "high",
+              "value",
+              "unit",
+              "currency",
+              "qualifier",
+              "statement",
+              "extraction_type",
+              "source_accession",
+              "source_text",
+              "midpoint"
+            ],
+            "additionalProperties": false
+          },
+          "comparability": {
+            "enum": [
+              "comparable",
+              "not_comparable",
+              "unavailable"
+            ]
+          },
+          "stated_change": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "direction": {
+                    "enum": [
+                      "raised",
+                      "lowered",
+                      "reaffirmed",
+                      "withdrawn",
+                      "newly_issued"
+                    ]
+                  },
+                  "source_text": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "direction",
+                  "source_text"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "direction": {
+            "enum": [
+              "raised",
+              "lowered",
+              "reaffirmed",
+              "withdrawn",
+              "newly_issued",
+              "unclear",
+              "unknown"
+            ]
+          },
+          "comparison_type": {
+            "enum": [
+              "explicit",
+              "calculated",
+              "unavailable"
+            ]
+          },
+          "midpoint_change": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "unit": {
+                "enum": [
+                  "one",
+                  "thousand",
+                  "million",
+                  "billion",
+                  "per_share",
+                  "percent",
+                  "percentage_points",
+                  "basis_points",
+                  "ratio",
+                  "count",
+                  null
+                ]
+              },
+              "extraction_type": {
+                "enum": [
+                  "calculated",
+                  "unavailable"
+                ]
+              }
+            },
+            "required": [
+              "value",
+              "unit",
+              "extraction_type"
+            ],
+            "additionalProperties": false
+          },
+          "range_change": {
+            "enum": [
+              "narrowed",
+              "widened",
+              "unchanged",
+              "unavailable"
+            ]
+          },
+          "conflicts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "metric",
+          "scope",
+          "basis",
+          "fiscal_period",
+          "period_type",
+          "current",
+          "previous",
+          "comparability",
+          "stated_change",
+          "direction",
+          "comparison_type",
+          "midpoint_change",
+          "range_change",
+          "conflicts",
+          "notes"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "qualitative": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "enum": [
+              "demand_acceleration_or_deterioration",
+              "customer_orders_and_cancellations",
+              "backlog_changes",
+              "pricing_and_competitive_pressure",
+              "operational_constraints",
+              "supply_chain_developments",
+              "capacity_and_utilization",
+              "management_outlook",
+              "material_risks",
+              "changes_in_business_conditions"
+            ]
+          },
+          "statement": {
+            "type": "string"
+          },
+          "source_text": {
+            "type": "string"
+          },
+          "extraction_type": {
+            "enum": [
+              "explicit",
+              "inferred"
+            ]
+          },
+          "period": {
+            "type": "string"
+          },
+          "direction": {
+            "enum": [
+              "positive",
+              "negative",
+              "mixed",
+              "unclear"
+            ]
+          },
+          "novelty": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "new",
+                  "repeated",
+                  "updated",
+                  "unknown"
+                ]
+              },
+              "previous_accession": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "previous_source_text": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "explanation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "status",
+              "previous_accession",
+              "previous_source_text",
+              "explanation"
+            ],
+            "additionalProperties": false
+          },
+          "confidence": {
+            "type": "object",
+            "properties": {
+              "level": {
+                "enum": [
+                  "high",
+                  "medium",
+                  "low"
+                ]
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "level",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "category",
+          "statement",
+          "source_text",
+          "extraction_type",
+          "period",
+          "direction",
+          "novelty",
+          "confidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "timestamps": {
+      "type": "object",
+      "properties": {
+        "accession": {
+          "type": "string"
+        },
+        "sec_filing_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sec_acceptance_utc": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified_public_availability_utc": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified_public_availability_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "public_availability_status": {
+          "enum": [
+            "verified",
+            "unknown"
+          ]
+        },
+        "pipeline_first_seen_utc": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "accession",
+        "sec_filing_date",
+        "sec_acceptance_utc",
+        "verified_public_availability_utc",
+        "verified_public_availability_source",
+        "public_availability_status",
+        "pipeline_first_seen_utc"
+      ],
+      "additionalProperties": false
+    },
+    "human_validation": {
+      "const": "pending"
+    }
+  },
+  "required": [
+    "schema_version",
+    "accession",
+    "numeric_facts",
+    "guidance",
+    "qualitative",
+    "timestamps",
+    "human_validation"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Revised filing extraction"
+}

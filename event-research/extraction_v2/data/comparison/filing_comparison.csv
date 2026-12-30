@@ -1,0 +1,41 @@
+﻿ticker,filing_date,accession,old_guidance,previous_ai_audit_reference,proposed_filing_summary,proposed_guidance_items,proposed_direction_counts,previous_guidance_available,conflicts,old_matches_previous_audit,proposed_matches_previous_audit,old_numeric_facts,proposed_numeric_facts,proposed_qualitative_facts,human_validation
+AMD,2024-10-29,0000002488-24-000161,unclear,newly_issued,unclear,10,unclear: 1; unknown: 9,1,0,False,False,16,16,,pending
+AMD,2026-05-05,0000002488-26-000072,unclear,newly_issued,unknown,9,unknown: 9,0,0,False,False,17,17,,pending
+ANET,2025-08-05,0001596532-25-000214,unclear,newly_issued,unknown,3,unknown: 3,0,0,False,False,14,14,,pending
+ANET,2026-05-05,0001596532-26-000074,unclear,newly_issued,unknown,3,unknown: 3,0,0,False,False,13,13,,pending
+AVGO,2024-06-12,0001730168-24-000077,raised,raised,raised,5,raised: 3; unknown: 2,3,0,True,True,16,16,,pending
+AVGO,2025-09-04,0001730168-25-000094,unclear,newly_issued,unknown,6,unknown: 6,0,0,False,False,8,8,,pending
+BA,2024-04-24,0000012927-24-000022,not_disclosed,not_disclosed,not_disclosed,0,,0,0,True,True,7,7,,pending
+BA,2024-10-11,0000012927-24-000067,not_disclosed,not_disclosed,unknown,3,unknown: 3,0,0,True,False,2,2,14,pending
+CDNS,2025-07-28,0000813672-25-000108,mixed,mixed,mixed,44,lowered: 5; raised: 20; unclear: 7; unknown: 12,32,0,True,True,20,20,,pending
+CDNS,2026-04-27,0000813672-26-000044,mixed,mixed,mixed,43,lowered: 16; raised: 13; unclear: 3; unknown: 11,32,0,True,True,20,20,,pending
+GOOGL,2024-10-29,0001652044-24-000115,not_disclosed,not_disclosed,not_disclosed,0,,0,0,True,True,6,6,,pending
+GOOGL,2026-02-04,0001652044-26-000012,unclear,newly_issued,unknown,1,unknown: 1,0,0,False,False,6,6,15,pending
+HEI,2024-05-28,0000046619-24-000037,unclear,reaffirmed,reaffirmed,4,reaffirmed: 3; unclear: 1,4,0,False,True,6,6,,pending
+HEI,2025-08-25,0000046619-25-000060,unclear,reaffirmed,reaffirmed,3,reaffirmed: 1; unclear: 2,3,0,False,True,6,6,,pending
+HII,2025-05-01,0001501585-25-000035,maintained,reaffirmed,reaffirmed,25,reaffirmed: 13; unclear: 7; unknown: 5,20,0,True,True,11,11,,pending
+HII,2026-02-05,0001501585-26-000004,unclear,raised,mixed,64,lowered: 21; raised: 9; unclear: 6; unknown: 28,36,0,False,False,9,9,,pending
+INTC,2024-10-31,0000050863-24-000147,unclear,newly_issued,mixed,24,lowered: 5; raised: 1; unclear: 6; unknown: 12,12,0,False,False,14,14,,pending
+INTC,2025-07-24,0000050863-25-000107,unclear,newly_issued,raised,19,raised: 1; reaffirmed: 2; unclear: 7; unknown: 9,10,0,False,False,14,14,,pending
+LHX,2024-04-25,0000202058-24-000102,raised,raised,mixed,21,lowered: 1; raised: 3; reaffirmed: 1; unclear: 16,21,1,True,False,9,9,,pending
+LHX,2024-10-24,0000202058-24-000166,raised,raised,raised,23,raised: 6; unclear: 16; unknown: 1,22,0,True,True,9,9,22,pending
+LMT,2024-04-23,0000936468-24-000050,maintained,reaffirmed,reaffirmed,13,reaffirmed: 13,13,0,True,True,13,13,,pending
+LMT,2025-07-22,0001628280-25-035502,lowered,lowered,mixed,15,lowered: 3; raised: 2; reaffirmed: 4; unclear: 4; unknown: 2,13,0,True,False,12,12,,pending
+META,2025-04-30,0001326801-25-000050,mixed,mixed,mixed,6,lowered: 1; raised: 1; unclear: 1; unknown: 3,3,0,True,True,7,7,,pending
+META,2025-07-30,0001628280-25-036719,unclear,raised,raised,12,raised: 2; unclear: 2; unknown: 8,4,0,False,True,7,7,,pending
+MPWR,2024-05-01,0001437749-24-014156,unclear,newly_issued,unknown,12,unknown: 12,0,0,False,False,16,16,,pending
+MPWR,2026-04-30,0001437749-26-014182,unclear,newly_issued,unclear,12,unclear: 1; unknown: 11,1,0,False,False,16,16,,pending
+MRVL,2025-05-06,0001193125-25-113881,maintained,reaffirmed,reaffirmed,1,reaffirmed: 1,1,0,True,True,1,1,5,pending
+MRVL,2026-05-27,0001835632-26-000014,raised,raised,unclear,13,unclear: 1; unknown: 12,1,0,True,False,18,18,,pending
+MSFT,2024-10-30,0000950170-24-118955,not_disclosed,not_disclosed,not_disclosed,0,,0,0,True,True,6,6,,pending
+MSFT,2026-01-28,0001193125-26-027198,not_disclosed,not_disclosed,not_disclosed,0,,0,0,True,True,9,9,,pending
+MU,2025-06-25,0000723125-25-000019,unclear,newly_issued,unclear,13,unclear: 2; unknown: 11,2,0,False,False,19,19,,pending
+MU,2026-03-18,0000723125-26-000004,unclear,newly_issued,unknown,10,unknown: 10,0,0,False,False,19,19,,pending
+NOC,2025-04-22,0001133421-25-000022,lowered,lowered,lowered,12,lowered: 2; reaffirmed: 2; unclear: 8,12,0,True,True,15,15,,pending
+NOC,2026-01-27,0001133421-26-000002,maintained,newly_issued,unknown,13,unknown: 13,0,0,False,False,16,16,,pending
+ORCL,2024-06-11,0000950170-24-071916,unclear,newly_issued,unknown,4,unknown: 4,0,0,False,False,10,10,,pending
+ORCL,2026-03-10,0001193125-26-100148,raised,raised,reaffirmed,12,reaffirmed: 2; unknown: 10,2,0,True,False,16,16,,pending
+SMCI,2025-05-06,0001375365-25-000013,lowered,lowered,lowered,11,lowered: 1; unknown: 10,1,0,True,True,14,14,,pending
+SMCI,2026-05-05,0001375365-26-000013,unclear,lowered,unclear,9,unclear: 1; unknown: 8,1,0,False,False,13,13,13,pending
+TDG,2025-08-05,0001260221-25-000049,mixed,mixed,mixed,23,lowered: 6; raised: 9; reaffirmed: 2; unclear: 5; unknown: 1,22,0,True,True,8,8,,pending
+TDG,2026-04-14,0001260221-26-000033,not_disclosed,not_disclosed,not_disclosed,0,,0,0,True,True,1,1,,pending

@@ -1,0 +1,2256 @@
+{
+  "filings": {
+    "0000002488-24-000161": {
+      "accession": "0000002488-24-000161",
+      "ticker": "AMD",
+      "company": "ADVANCED MICRO DEVICES INC",
+      "filing_date": "2024-10-29",
+      "previous": [
+        "0000002488-24-000009",
+        "0000002488-24-000054",
+        "0000002488-24-000121"
+      ]
+    },
+    "0000002488-26-000072": {
+      "accession": "0000002488-26-000072",
+      "ticker": "AMD",
+      "company": "ADVANCED MICRO DEVICES INC",
+      "filing_date": "2026-05-05",
+      "previous": [
+        "0000002488-24-000009",
+        "0000002488-24-000054",
+        "0000002488-24-000121",
+        "0000002488-24-000161",
+        "0000002488-25-000009",
+        "0000002488-25-000045",
+        "0000002488-25-000106",
+        "0000002488-25-000163",
+        "0000002488-26-000014"
+      ]
+    },
+    "0001596532-25-000214": {
+      "accession": "0001596532-25-000214",
+      "ticker": "ANET",
+      "company": "Arista Networks, Inc.",
+      "filing_date": "2025-08-05",
+      "previous": [
+        "0001596532-24-000041",
+        "0001596532-24-000171",
+        "0001596532-24-000277",
+        "0001596532-24-000366",
+        "0001596532-25-000018",
+        "0001596532-25-000103"
+      ]
+    },
+    "0001596532-26-000074": {
+      "accession": "0001596532-26-000074",
+      "ticker": "ANET",
+      "company": "Arista Networks, Inc.",
+      "filing_date": "2026-05-05",
+      "previous": [
+        "0001596532-24-000041",
+        "0001596532-24-000171",
+        "0001596532-24-000277",
+        "0001596532-24-000366",
+        "0001596532-25-000018",
+        "0001596532-25-000103",
+        "0001596532-25-000214",
+        "0001596532-25-000284",
+        "0001596532-26-000010"
+      ]
+    },
+    "0001730168-24-000077": {
+      "accession": "0001730168-24-000077",
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "filing_date": "2024-06-12",
+      "previous": [
+        "0001730168-24-000012"
+      ]
+    },
+    "0001730168-25-000094": {
+      "accession": "0001730168-25-000094",
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "filing_date": "2025-09-04",
+      "previous": [
+        "0001730168-24-000012",
+        "0001730168-24-000077",
+        "0001730168-24-000095",
+        "0001730168-24-000125",
+        "0001730168-25-000009",
+        "0001730168-25-000061"
+      ]
+    },
+    "0000012927-24-000022": {
+      "accession": "0000012927-24-000022",
+      "ticker": "BA",
+      "company": "BOEING CO",
+      "filing_date": "2024-04-24",
+      "previous": [
+        "0000012927-24-000007"
+      ]
+    },
+    "0000012927-24-000067": {
+      "accession": "0000012927-24-000067",
+      "ticker": "BA",
+      "company": "BOEING CO",
+      "filing_date": "2024-10-11",
+      "previous": [
+        "0000012927-24-000007",
+        "0000012927-24-000022",
+        "0000012927-24-000051"
+      ]
+    },
+    "0000813672-25-000108": {
+      "accession": "0000813672-25-000108",
+      "ticker": "CDNS",
+      "company": "CADENCE DESIGN SYSTEMS INC",
+      "filing_date": "2025-07-28",
+      "previous": [
+        "0000813672-24-000030",
+        "0000813672-24-000083",
+        "0000813672-24-000091",
+        "0000813672-24-000150",
+        "0000813672-24-000188",
+        "0000813672-25-000016",
+        "0000813672-25-000018",
+        "0000813672-25-000046"
+      ]
+    },
+    "0000813672-26-000044": {
+      "accession": "0000813672-26-000044",
+      "ticker": "CDNS",
+      "company": "CADENCE DESIGN SYSTEMS INC",
+      "filing_date": "2026-04-27",
+      "previous": [
+        "0000813672-24-000030",
+        "0000813672-24-000083",
+        "0000813672-24-000091",
+        "0000813672-24-000150",
+        "0000813672-24-000188",
+        "0000813672-25-000016",
+        "0000813672-25-000018",
+        "0000813672-25-000046",
+        "0000813672-25-000108",
+        "0000813672-25-000144",
+        "0000813672-26-000013"
+      ]
+    },
+    "0001652044-24-000115": {
+      "accession": "0001652044-24-000115",
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc.",
+      "filing_date": "2024-10-29",
+      "previous": [
+        "0001652044-24-000014",
+        "0001652044-24-000047",
+        "0001652044-24-000076"
+      ]
+    },
+    "0001652044-26-000012": {
+      "accession": "0001652044-26-000012",
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc.",
+      "filing_date": "2026-02-04",
+      "previous": [
+        "0001652044-24-000014",
+        "0001652044-24-000047",
+        "0001652044-24-000076",
+        "0001652044-24-000115",
+        "0001652044-25-000010",
+        "0001652044-25-000040",
+        "0001652044-25-000056",
+        "0001652044-25-000087"
+      ]
+    },
+    "0000046619-24-000037": {
+      "accession": "0000046619-24-000037",
+      "ticker": "HEI",
+      "company": "HEICO CORP",
+      "filing_date": "2024-05-28",
+      "previous": [
+        "0000046619-24-000012"
+      ]
+    },
+    "0000046619-25-000060": {
+      "accession": "0000046619-25-000060",
+      "ticker": "HEI",
+      "company": "HEICO CORP",
+      "filing_date": "2025-08-25",
+      "previous": [
+        "0000046619-24-000012",
+        "0000046619-24-000037",
+        "0000046619-24-000057",
+        "0000046619-24-000109",
+        "0000046619-25-000013",
+        "0000046619-25-000042"
+      ]
+    },
+    "0001501585-25-000035": {
+      "accession": "0001501585-25-000035",
+      "ticker": "HII",
+      "company": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+      "filing_date": "2025-05-01",
+      "previous": [
+        "0001501585-24-000005",
+        "0001501585-24-000011",
+        "0001501585-24-000034",
+        "0001501585-24-000040",
+        "0001501585-25-000004"
+      ]
+    },
+    "0001501585-26-000004": {
+      "accession": "0001501585-26-000004",
+      "ticker": "HII",
+      "company": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+      "filing_date": "2026-02-05",
+      "previous": [
+        "0001501585-24-000005",
+        "0001501585-24-000011",
+        "0001501585-24-000034",
+        "0001501585-24-000040",
+        "0001501585-25-000004",
+        "0001501585-25-000035",
+        "0001501585-25-000097",
+        "0001501585-25-000109"
+      ]
+    },
+    "0000050863-24-000147": {
+      "accession": "0000050863-24-000147",
+      "ticker": "INTC",
+      "company": "INTEL CORP",
+      "filing_date": "2024-10-31",
+      "previous": [
+        "0000050863-24-000008",
+        "0000050863-24-000074",
+        "0000050863-24-000122"
+      ]
+    },
+    "0000050863-25-000107": {
+      "accession": "0000050863-25-000107",
+      "ticker": "INTC",
+      "company": "INTEL CORP",
+      "filing_date": "2025-07-24",
+      "previous": [
+        "0000050863-24-000008",
+        "0000050863-24-000074",
+        "0000050863-24-000122",
+        "0000050863-24-000147",
+        "0000050863-25-000004",
+        "0000050863-25-000070"
+      ]
+    },
+    "0000202058-24-000102": {
+      "accession": "0000202058-24-000102",
+      "ticker": "LHX",
+      "company": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+      "filing_date": "2024-04-25",
+      "previous": [
+        "0000202058-24-000010"
+      ]
+    },
+    "0000202058-24-000166": {
+      "accession": "0000202058-24-000166",
+      "ticker": "LHX",
+      "company": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+      "filing_date": "2024-10-24",
+      "previous": [
+        "0000202058-24-000010",
+        "0000202058-24-000102",
+        "0000202058-24-000139"
+      ]
+    },
+    "0000936468-24-000050": {
+      "accession": "0000936468-24-000050",
+      "ticker": "LMT",
+      "company": "LOCKHEED MARTIN CORP",
+      "filing_date": "2024-04-23",
+      "previous": [
+        "0000936468-24-000006"
+      ]
+    },
+    "0001628280-25-035502": {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "company": "LOCKHEED MARTIN CORP",
+      "filing_date": "2025-07-22",
+      "previous": [
+        "0000936468-24-000006",
+        "0000936468-24-000050",
+        "0000936468-24-000093",
+        "0000936468-24-000107",
+        "0000936468-25-000006",
+        "0000936468-25-000031"
+      ]
+    },
+    "0001326801-25-000050": {
+      "accession": "0001326801-25-000050",
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "filing_date": "2025-04-30",
+      "previous": [
+        "0001326801-24-000065",
+        "0001326801-24-000077",
+        "0001326801-25-000014"
+      ]
+    },
+    "0001628280-25-036719": {
+      "accession": "0001628280-25-036719",
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "filing_date": "2025-07-30",
+      "previous": [
+        "0001326801-24-000065",
+        "0001326801-24-000077",
+        "0001326801-25-000014",
+        "0001326801-25-000050"
+      ]
+    },
+    "0001437749-24-014156": {
+      "accession": "0001437749-24-014156",
+      "ticker": "MPWR",
+      "company": "MONOLITHIC POWER SYSTEMS, INC.",
+      "filing_date": "2024-05-01",
+      "previous": [
+        "0001437749-24-003353"
+      ]
+    },
+    "0001437749-26-014182": {
+      "accession": "0001437749-26-014182",
+      "ticker": "MPWR",
+      "company": "MONOLITHIC POWER SYSTEMS, INC.",
+      "filing_date": "2026-04-30",
+      "previous": [
+        "0001437749-24-003353",
+        "0001437749-24-014156",
+        "0001437749-24-024285",
+        "0001437749-24-032609",
+        "0001437749-25-003024",
+        "0001437749-25-014082",
+        "0001437749-25-024185",
+        "0001437749-25-032411",
+        "0001437749-26-003191"
+      ]
+    },
+    "0001193125-25-113881": {
+      "accession": "0001193125-25-113881",
+      "ticker": "MRVL",
+      "company": "Marvell Technology, Inc.",
+      "filing_date": "2025-05-06",
+      "previous": [
+        "0001835632-24-000004",
+        "0001835632-24-000060",
+        "0001835632-24-000140",
+        "0001835632-24-000197",
+        "0001835632-25-000051"
+      ]
+    },
+    "0001835632-26-000014": {
+      "accession": "0001835632-26-000014",
+      "ticker": "MRVL",
+      "company": "Marvell Technology, Inc.",
+      "filing_date": "2026-05-27",
+      "previous": [
+        "0001835632-24-000004",
+        "0001835632-24-000060",
+        "0001835632-24-000140",
+        "0001835632-24-000197",
+        "0001835632-25-000051",
+        "0001193125-25-113881",
+        "0001835632-25-000115",
+        "0001835632-25-000187",
+        "0001835632-25-000193",
+        "0001835632-26-000006"
+      ]
+    },
+    "0000950170-24-118955": {
+      "accession": "0000950170-24-118955",
+      "ticker": "MSFT",
+      "company": "MICROSOFT CORP",
+      "filing_date": "2024-10-30",
+      "previous": [
+        "0000950170-24-008809",
+        "0000950170-24-048268",
+        "0000950170-24-087835"
+      ]
+    },
+    "0001193125-26-027198": {
+      "accession": "0001193125-26-027198",
+      "ticker": "MSFT",
+      "company": "MICROSOFT CORP",
+      "filing_date": "2026-01-28",
+      "previous": [
+        "0000950170-24-008809",
+        "0000950170-24-048268",
+        "0000950170-24-087835",
+        "0000950170-24-118955",
+        "0000950170-25-010484",
+        "0000950170-25-061032",
+        "0000950170-25-100226",
+        "0001193125-25-256310"
+      ]
+    },
+    "0000723125-25-000019": {
+      "accession": "0000723125-25-000019",
+      "ticker": "MU",
+      "company": "MICRON TECHNOLOGY INC",
+      "filing_date": "2025-06-25",
+      "previous": [
+        "0000723125-24-000004",
+        "0000723125-24-000016",
+        "0000723125-24-000023",
+        "0000723125-24-000046",
+        "0000723125-25-000006"
+      ]
+    },
+    "0000723125-26-000004": {
+      "accession": "0000723125-26-000004",
+      "ticker": "MU",
+      "company": "MICRON TECHNOLOGY INC",
+      "filing_date": "2026-03-18",
+      "previous": [
+        "0000723125-24-000004",
+        "0000723125-24-000016",
+        "0000723125-24-000023",
+        "0000723125-24-000046",
+        "0000723125-25-000006",
+        "0000723125-25-000019",
+        "0000723125-25-000024",
+        "0000723125-25-000044"
+      ]
+    },
+    "0001133421-25-000022": {
+      "accession": "0001133421-25-000022",
+      "ticker": "NOC",
+      "company": "NORTHROP GRUMMAN CORP /DE/",
+      "filing_date": "2025-04-22",
+      "previous": [
+        "0001133421-24-000004",
+        "0001133421-24-000025",
+        "0001133421-24-000050",
+        "0001133421-24-000063",
+        "0001133421-25-000005"
+      ]
+    },
+    "0001133421-26-000002": {
+      "accession": "0001133421-26-000002",
+      "ticker": "NOC",
+      "company": "NORTHROP GRUMMAN CORP /DE/",
+      "filing_date": "2026-01-27",
+      "previous": [
+        "0001133421-24-000004",
+        "0001133421-24-000025",
+        "0001133421-24-000050",
+        "0001133421-24-000063",
+        "0001133421-25-000005",
+        "0001133421-25-000022",
+        "0001133421-25-000047",
+        "0001133421-25-000052"
+      ]
+    },
+    "0000950170-24-071916": {
+      "accession": "0000950170-24-071916",
+      "ticker": "ORCL",
+      "company": "ORACLE CORP",
+      "filing_date": "2024-06-11",
+      "previous": [
+        "0000950170-24-029250"
+      ]
+    },
+    "0001193125-26-100148": {
+      "accession": "0001193125-26-100148",
+      "ticker": "ORCL",
+      "company": "ORACLE CORP",
+      "filing_date": "2026-03-10",
+      "previous": [
+        "0000950170-24-029250",
+        "0000950170-24-071916",
+        "0000950170-24-104753",
+        "0000950170-24-134537",
+        "0000950170-25-036295",
+        "0000950170-25-084831",
+        "0001193125-25-199175",
+        "0001193125-25-314207"
+      ]
+    },
+    "0001375365-25-000013": {
+      "accession": "0001375365-25-000013",
+      "ticker": "SMCI",
+      "company": "Super Micro Computer, Inc.",
+      "filing_date": "2025-05-06",
+      "previous": [
+        "0001375365-24-000002",
+        "0001375365-24-000008",
+        "0001375365-24-000021",
+        "0001375365-24-000028",
+        "0001375365-24-000038",
+        "0001375365-25-000001",
+        "0001375365-25-000012"
+      ]
+    },
+    "0001375365-26-000013": {
+      "accession": "0001375365-26-000013",
+      "ticker": "SMCI",
+      "company": "Super Micro Computer, Inc.",
+      "filing_date": "2026-05-05",
+      "previous": [
+        "0001375365-24-000002",
+        "0001375365-24-000008",
+        "0001375365-24-000021",
+        "0001375365-24-000028",
+        "0001375365-24-000038",
+        "0001375365-25-000001",
+        "0001375365-25-000012",
+        "0001375365-25-000013",
+        "0001375365-25-000023",
+        "0001628280-25-045989",
+        "0001375365-25-000029",
+        "0001375365-26-000006"
+      ]
+    },
+    "0001260221-25-000049": {
+      "accession": "0001260221-25-000049",
+      "ticker": "TDG",
+      "company": "TransDigm Group INC",
+      "filing_date": "2025-08-05",
+      "previous": [
+        "0001260221-24-000019",
+        "0001260221-24-000043",
+        "0001260221-24-000066",
+        "0001260221-24-000082",
+        "0001260221-25-000012",
+        "0001260221-25-000024"
+      ]
+    },
+    "0001260221-26-000033": {
+      "accession": "0001260221-26-000033",
+      "ticker": "TDG",
+      "company": "TransDigm Group INC",
+      "filing_date": "2026-04-14",
+      "previous": [
+        "0001260221-24-000019",
+        "0001260221-24-000043",
+        "0001260221-24-000066",
+        "0001260221-24-000082",
+        "0001260221-25-000012",
+        "0001260221-25-000024",
+        "0001260221-25-000049",
+        "0001260221-25-000078",
+        "0001260221-26-000015"
+      ]
+    }
+  },
+  "documents": {
+    "0000002488-24-000161": {
+      "accession": "0000002488-24-000161",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2024-10-29",
+      "sec_acceptance_utc": "2024-10-29T20:16:49.000Z",
+      "path": "data/raw_filings/0000002488-24-000161.txt",
+      "sha256": "e978ad6ce0113b141e0a38eba32aae4dcbafa816c78ede083b134d030eb24a1a",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/0000002488-24-000161-index.htm"
+    },
+    "0000002488-24-000009": {
+      "accession": "0000002488-24-000009",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2024-01-30",
+      "sec_acceptance_utc": "2024-01-30T21:16:19.000Z",
+      "path": "extraction_v2/data/previous_filings/0000002488-24-000009.txt",
+      "sha256": "2c6f4a5c7c24470a1e4ea73d293fd6515e4cf3ff9e2fbcbf762808225ef26f35",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000009/0000002488-24-000009-index.htm"
+    },
+    "0000002488-24-000054": {
+      "accession": "0000002488-24-000054",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2024-04-30",
+      "sec_acceptance_utc": "2024-04-30T20:16:31.000Z",
+      "path": "extraction_v2/data/previous_filings/0000002488-24-000054.txt",
+      "sha256": "c9f0be025418ed94780fa54d59a526a9cced9c42a30c1b9f4ff2a8995166e0b8",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/0000002488-24-000054-index.htm"
+    },
+    "0000002488-24-000121": {
+      "accession": "0000002488-24-000121",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2024-07-30",
+      "sec_acceptance_utc": "2024-07-30T20:17:15.000Z",
+      "path": "extraction_v2/data/previous_filings/0000002488-24-000121.txt",
+      "sha256": "78d68fb2da028f97f65558b82b6af8999a2ab6f9ad8cf029db590f987927f484",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/0000002488-24-000121-index.htm"
+    },
+    "0000002488-26-000072": {
+      "accession": "0000002488-26-000072",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2026-05-05",
+      "sec_acceptance_utc": "2026-05-05T20:16:06.000Z",
+      "path": "data/raw_filings/0000002488-26-000072.txt",
+      "sha256": "84672ae74442a07ef93db23ad9d2e01a455a30d440ed7b1a0dba2941fdb77a19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/0000002488-26-000072-index.htm"
+    },
+    "0000002488-25-000009": {
+      "accession": "0000002488-25-000009",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2025-02-04",
+      "sec_acceptance_utc": "2025-02-04T21:17:17.000Z",
+      "path": "extraction_v2/data/previous_filings/0000002488-25-000009.txt",
+      "sha256": "b0097b33881c5115c2db8a1ac0f4a12da5c54476af47cddf8c60621bc414c99c",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/0000002488-25-000009-index.htm"
+    },
+    "0000002488-25-000045": {
+      "accession": "0000002488-25-000045",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2025-05-06",
+      "sec_acceptance_utc": "2025-05-06T20:16:45.000Z",
+      "path": "extraction_v2/data/previous_filings/0000002488-25-000045.txt",
+      "sha256": "c5e041c1ba8927752d7055f544aba1e91da6cc65cd70f0586fb2b4376a059ca0",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000045/0000002488-25-000045-index.htm"
+    },
+    "0000002488-25-000106": {
+      "accession": "0000002488-25-000106",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2025-08-05",
+      "sec_acceptance_utc": "2025-08-05T20:16:31.000Z",
+      "path": "extraction_v2/data/previous_filings/0000002488-25-000106.txt",
+      "sha256": "87b9b214b73423831a265f75a67311a7cd6cd30297404ed4717594c150b71446",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/0000002488-25-000106-index.htm"
+    },
+    "0000002488-25-000163": {
+      "accession": "0000002488-25-000163",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2025-11-04",
+      "sec_acceptance_utc": "2025-11-04T21:16:10.000Z",
+      "path": "extraction_v2/data/previous_filings/0000002488-25-000163.txt",
+      "sha256": "191d277685dcd882bce36f52911eee7a5f47763ebbc17a1a58f79210c53e0f9b",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/0000002488-25-000163-index.htm"
+    },
+    "0000002488-26-000014": {
+      "accession": "0000002488-26-000014",
+      "ticker": "AMD",
+      "cik": "2488",
+      "filing_date": "2026-02-03",
+      "sec_acceptance_utc": "2026-02-03T21:16:18.000Z",
+      "path": "extraction_v2/data/previous_filings/0000002488-26-000014.txt",
+      "sha256": "4655a8c5a70243aee32761cc3c67d73b4a60150c834894b4aa96b1ccef933bac",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/0000002488-26-000014-index.htm"
+    },
+    "0001596532-25-000214": {
+      "accession": "0001596532-25-000214",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2025-08-05",
+      "sec_acceptance_utc": "2025-08-05T20:09:13.000Z",
+      "path": "data/raw_filings/0001596532-25-000214.txt",
+      "sha256": "27e3afbb71a045fa0f19cf5fb93e73ab2b6413c88792525a69dbf43c8ec12540",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000214/0001596532-25-000214-index.htm"
+    },
+    "0001596532-24-000041": {
+      "accession": "0001596532-24-000041",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2024-02-12",
+      "sec_acceptance_utc": "2024-02-12T21:07:28.000Z",
+      "path": "extraction_v2/data/previous_filings/0001596532-24-000041.txt",
+      "sha256": "c35000f16643ca281008b4cca221263c45792a1df850217512317b18ef76721f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653224000041/0001596532-24-000041-index.htm"
+    },
+    "0001596532-24-000171": {
+      "accession": "0001596532-24-000171",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2024-05-07",
+      "sec_acceptance_utc": "2024-05-07T20:10:05.000Z",
+      "path": "extraction_v2/data/previous_filings/0001596532-24-000171.txt",
+      "sha256": "db7bc7006f308dd08d1e19a0ccd326cfdc6d0f5c7f70635c20ad99f19dc4049f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653224000171/0001596532-24-000171-index.htm"
+    },
+    "0001596532-24-000277": {
+      "accession": "0001596532-24-000277",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2024-07-30",
+      "sec_acceptance_utc": "2024-07-30T20:08:49.000Z",
+      "path": "extraction_v2/data/previous_filings/0001596532-24-000277.txt",
+      "sha256": "482e1d92e6b890d61bde5ee9cb1f369818be44c7a6a58f12a9e20065be7c5600",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653224000277/0001596532-24-000277-index.htm"
+    },
+    "0001596532-24-000366": {
+      "accession": "0001596532-24-000366",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2024-11-07",
+      "sec_acceptance_utc": "2024-11-07T21:11:01.000Z",
+      "path": "extraction_v2/data/previous_filings/0001596532-24-000366.txt",
+      "sha256": "252ccc95f6ed7cf09995947a5a33727c189c3ea83f3abdc07c581bac69345b02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653224000366/0001596532-24-000366-index.htm"
+    },
+    "0001596532-25-000018": {
+      "accession": "0001596532-25-000018",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2025-02-18",
+      "sec_acceptance_utc": "2025-02-18T21:09:00.000Z",
+      "path": "extraction_v2/data/previous_filings/0001596532-25-000018.txt",
+      "sha256": "291f3e5bcfeaef84b2fa5087e20e3cca70dd22f786b77e91baf1110b669350a7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000018/0001596532-25-000018-index.htm"
+    },
+    "0001596532-25-000103": {
+      "accession": "0001596532-25-000103",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2025-05-06",
+      "sec_acceptance_utc": "2025-05-06T20:07:47.000Z",
+      "path": "extraction_v2/data/previous_filings/0001596532-25-000103.txt",
+      "sha256": "e9841df8db75531f52ef7fe63f467fd93226c45a567442594c25a819b6d837c9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000103/0001596532-25-000103-index.htm"
+    },
+    "0001596532-26-000074": {
+      "accession": "0001596532-26-000074",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2026-05-05",
+      "sec_acceptance_utc": "2026-05-05T20:06:48.000Z",
+      "path": "data/raw_filings/0001596532-26-000074.txt",
+      "sha256": "eb9fb1c1759e6a0e715663aa99fda6914e140e58598997d055ceab740bf78674",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000074/0001596532-26-000074-index.htm"
+    },
+    "0001596532-25-000284": {
+      "accession": "0001596532-25-000284",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2025-11-04",
+      "sec_acceptance_utc": "2025-11-04T21:08:44.000Z",
+      "path": "extraction_v2/data/previous_filings/0001596532-25-000284.txt",
+      "sha256": "f97715fb022cf011af3748b6a659d99b82cd2ac25275d37c5020ed53fb2b2683",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000284/0001596532-25-000284-index.htm"
+    },
+    "0001596532-26-000010": {
+      "accession": "0001596532-26-000010",
+      "ticker": "ANET",
+      "cik": "1596532",
+      "filing_date": "2026-02-12",
+      "sec_acceptance_utc": "2026-02-12T21:07:57.000Z",
+      "path": "extraction_v2/data/previous_filings/0001596532-26-000010.txt",
+      "sha256": "e21c2211ddab82f360ba4e9f3a75f66e7333b1de950aa2a52407911a5919fe5a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000010/0001596532-26-000010-index.htm"
+    },
+    "0001730168-24-000077": {
+      "accession": "0001730168-24-000077",
+      "ticker": "AVGO",
+      "cik": "1730168",
+      "filing_date": "2024-06-12",
+      "sec_acceptance_utc": "2024-06-12T20:19:05.000Z",
+      "path": "data/raw_filings/0001730168-24-000077.txt",
+      "sha256": "01de6ac14380473896e3107aab4c5368ed0100fa1a2c3f53dc3690e280bc8f67",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000077/0001730168-24-000077-index.htm"
+    },
+    "0001730168-24-000012": {
+      "accession": "0001730168-24-000012",
+      "ticker": "AVGO",
+      "cik": "1730168",
+      "filing_date": "2024-03-07",
+      "sec_acceptance_utc": "2024-03-07T21:18:09.000Z",
+      "path": "extraction_v2/data/previous_filings/0001730168-24-000012.txt",
+      "sha256": "c27814f3e22a63ac0406ad36726cbf0daa4ab213c75f8e6a9430d9e69e17f862",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000012/0001730168-24-000012-index.htm"
+    },
+    "0001730168-25-000094": {
+      "accession": "0001730168-25-000094",
+      "ticker": "AVGO",
+      "cik": "1730168",
+      "filing_date": "2025-09-04",
+      "sec_acceptance_utc": "2025-09-04T20:19:50.000Z",
+      "path": "data/raw_filings/0001730168-25-000094.txt",
+      "sha256": "ed2a2ddf900a647683d96a28118448dcaaed5f7bcb951f512e4c9ba47e84b2c5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000094/0001730168-25-000094-index.htm"
+    },
+    "0001730168-24-000095": {
+      "accession": "0001730168-24-000095",
+      "ticker": "AVGO",
+      "cik": "1730168",
+      "filing_date": "2024-09-05",
+      "sec_acceptance_utc": "2024-09-05T20:21:56.000Z",
+      "path": "extraction_v2/data/previous_filings/0001730168-24-000095.txt",
+      "sha256": "4b3b837f5520a3c3a83020a5b5d2ba41233811976e6107e9d6a2d0fd67ab97ea",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000095/0001730168-24-000095-index.htm"
+    },
+    "0001730168-24-000125": {
+      "accession": "0001730168-24-000125",
+      "ticker": "AVGO",
+      "cik": "1730168",
+      "filing_date": "2024-12-12",
+      "sec_acceptance_utc": "2024-12-12T21:23:06.000Z",
+      "path": "extraction_v2/data/previous_filings/0001730168-24-000125.txt",
+      "sha256": "c6d8de9465443db63a166ab7fa527b7d15e00408d7f2ffce269f2707edb53c77",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000125/0001730168-24-000125-index.htm"
+    },
+    "0001730168-25-000009": {
+      "accession": "0001730168-25-000009",
+      "ticker": "AVGO",
+      "cik": "1730168",
+      "filing_date": "2025-03-06",
+      "sec_acceptance_utc": "2025-03-06T21:19:37.000Z",
+      "path": "extraction_v2/data/previous_filings/0001730168-25-000009.txt",
+      "sha256": "87a3dd1879457005d86b9d8df81c1983974e247e0a0b2905338418397d0f20e6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000009/0001730168-25-000009-index.htm"
+    },
+    "0001730168-25-000061": {
+      "accession": "0001730168-25-000061",
+      "ticker": "AVGO",
+      "cik": "1730168",
+      "filing_date": "2025-06-05",
+      "sec_acceptance_utc": "2025-06-05T20:27:02.000Z",
+      "path": "extraction_v2/data/previous_filings/0001730168-25-000061.txt",
+      "sha256": "2f4773dc03cc62bdd3eba4f8a004a51c05b4ce5eaaa53e70c891f50c115e0a25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000061/0001730168-25-000061-index.htm"
+    },
+    "0000012927-24-000022": {
+      "accession": "0000012927-24-000022",
+      "ticker": "BA",
+      "cik": "12927",
+      "filing_date": "2024-04-24",
+      "sec_acceptance_utc": "2024-04-24T11:31:54.000Z",
+      "path": "data/raw_filings/0000012927-24-000022.txt",
+      "sha256": "2445975a9143a3b9cae79b863f2c8b2f24d400fe8634dca7579f537c636e0126",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292724000022/0000012927-24-000022-index.htm"
+    },
+    "0000012927-24-000007": {
+      "accession": "0000012927-24-000007",
+      "ticker": "BA",
+      "cik": "12927",
+      "filing_date": "2024-01-31",
+      "sec_acceptance_utc": "2024-01-31T12:30:44.000Z",
+      "path": "extraction_v2/data/previous_filings/0000012927-24-000007.txt",
+      "sha256": "38e9aeedb9a7252122032b140fd6ef531cf5ac42734cc2e0a624b433159b14d4",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292724000007/0000012927-24-000007-index.htm"
+    },
+    "0000012927-24-000067": {
+      "accession": "0000012927-24-000067",
+      "ticker": "BA",
+      "cik": "12927",
+      "filing_date": "2024-10-11",
+      "sec_acceptance_utc": "2024-10-11T20:39:18.000Z",
+      "path": "data/raw_filings/0000012927-24-000067.txt",
+      "sha256": "784743e5cea9205815abd2958ff85df2a688f12bcdd0387b9df7670a1b946b8b",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292724000067/0000012927-24-000067-index.htm"
+    },
+    "0000012927-24-000051": {
+      "accession": "0000012927-24-000051",
+      "ticker": "BA",
+      "cik": "12927",
+      "filing_date": "2024-07-31",
+      "sec_acceptance_utc": "2024-07-31T11:37:33.000Z",
+      "path": "extraction_v2/data/previous_filings/0000012927-24-000051.txt",
+      "sha256": "06af43b8ea006aa53f92e61c996b87aa8fd0791cf00d917bbc65d4cf28869498",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292724000051/0000012927-24-000051-index.htm"
+    },
+    "0000813672-25-000108": {
+      "accession": "0000813672-25-000108",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2025-07-28",
+      "sec_acceptance_utc": "2025-07-28T20:03:12.000Z",
+      "path": "data/raw_filings/0000813672-25-000108.txt",
+      "sha256": "fb958747429d17cf22b2ff53c9385717369ee586123e98d489466ee490c6983d",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000108/0000813672-25-000108-index.htm"
+    },
+    "0000813672-24-000030": {
+      "accession": "0000813672-24-000030",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2024-02-12",
+      "sec_acceptance_utc": "2024-02-12T21:04:39.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-24-000030.txt",
+      "sha256": "d6887ea698d15d9414f6b0572e2cd473f281b88feda887ae1df56f3c7852cce3",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367224000030/0000813672-24-000030-index.htm"
+    },
+    "0000813672-24-000083": {
+      "accession": "0000813672-24-000083",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2024-04-22",
+      "sec_acceptance_utc": "2024-04-22T20:02:59.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-24-000083.txt",
+      "sha256": "75d030c4cbe092364c6d4a8463fc7578df97c3b4dc30a3511c9628bbc9be31f1",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367224000083/0000813672-24-000083-index.htm"
+    },
+    "0000813672-24-000091": {
+      "accession": "0000813672-24-000091",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2024-04-23",
+      "sec_acceptance_utc": "2024-04-23T21:17:10.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-24-000091.txt",
+      "sha256": "6fd8da3a844e5297771bff67fd4c48159c1db8530ec76c34e696da99eb93f88d",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367224000091/0000813672-24-000091-index.htm"
+    },
+    "0000813672-24-000150": {
+      "accession": "0000813672-24-000150",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2024-07-22",
+      "sec_acceptance_utc": "2024-07-22T20:04:10.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-24-000150.txt",
+      "sha256": "0c989bcbda6bdeb4538eb8fc64d03df86f03d8dcfb6b59664647974c40f05661",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367224000150/0000813672-24-000150-index.htm"
+    },
+    "0000813672-24-000188": {
+      "accession": "0000813672-24-000188",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2024-10-28",
+      "sec_acceptance_utc": "2024-10-28T20:03:44.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-24-000188.txt",
+      "sha256": "cee3f1a7672fe226141246a04c89d5e8d7f1d519c39293fd461ef8ba7128ef2a",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367224000188/0000813672-24-000188-index.htm"
+    },
+    "0000813672-25-000016": {
+      "accession": "0000813672-25-000016",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2025-02-18",
+      "sec_acceptance_utc": "2025-02-18T21:04:08.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-25-000016.txt",
+      "sha256": "eb14c5a1c3bb297f4cc1185307c575c23f38df8c20d913084dd25227ed71420d",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000016/0000813672-25-000016-index.htm"
+    },
+    "0000813672-25-000018": {
+      "accession": "0000813672-25-000018",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2025-02-20",
+      "sec_acceptance_utc": "2025-02-20T00:03:53.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-25-000018.txt",
+      "sha256": "d511eddf721d967c66872f4d80f3656b97669d457066a39665cfb9e1a63e6e26",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000018/0000813672-25-000018-index.htm"
+    },
+    "0000813672-25-000046": {
+      "accession": "0000813672-25-000046",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2025-04-28",
+      "sec_acceptance_utc": "2025-04-28T20:03:44.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-25-000046.txt",
+      "sha256": "8e701aa560f2c8de3eaeb6358e5a801f22c68d3fcdd1b19683a9e48e608b8c3e",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000046/0000813672-25-000046-index.htm"
+    },
+    "0000813672-26-000044": {
+      "accession": "0000813672-26-000044",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2026-04-27",
+      "sec_acceptance_utc": "2026-04-27T20:03:41.000Z",
+      "path": "data/raw_filings/0000813672-26-000044.txt",
+      "sha256": "a97e801eacd9b9043b6a4d6c92ec0cfda27eb2accec504d4bbd4d80d025bc2a6",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000044/0000813672-26-000044-index.htm"
+    },
+    "0000813672-25-000144": {
+      "accession": "0000813672-25-000144",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2025-10-27",
+      "sec_acceptance_utc": "2025-10-27T20:03:04.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-25-000144.txt",
+      "sha256": "f0866e3ab088e59c134416a08f731c9c9762ac1cf7de8647f7d2e26031d7d663",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000144/0000813672-25-000144-index.htm"
+    },
+    "0000813672-26-000013": {
+      "accession": "0000813672-26-000013",
+      "ticker": "CDNS",
+      "cik": "813672",
+      "filing_date": "2026-02-17",
+      "sec_acceptance_utc": "2026-02-17T21:02:58.000Z",
+      "path": "extraction_v2/data/previous_filings/0000813672-26-000013.txt",
+      "sha256": "a7ce0e263b71e68ffba4b4ca05d7c9de396d0cb9dc8ae0ad27860879d2b8ab96",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000013/0000813672-26-000013-index.htm"
+    },
+    "0001652044-24-000115": {
+      "accession": "0001652044-24-000115",
+      "ticker": "GOOGL",
+      "cik": "1652044",
+      "filing_date": "2024-10-29",
+      "sec_acceptance_utc": "2024-10-29T20:01:46.000Z",
+      "path": "data/raw_filings/0001652044-24-000115.txt",
+      "sha256": "541ab3757b77061e378c3ebff98f7f39f490c1ab86a1bc26230c87c14bc3d144",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000115/0001652044-24-000115-index.htm"
+    },
+    "0001652044-24-000014": {
+      "accession": "0001652044-24-000014",
+      "ticker": "GOOGL",
+      "cik": "1652044",
+      "filing_date": "2024-01-30",
+      "sec_acceptance_utc": "2024-01-30T21:01:26.000Z",
+      "path": "extraction_v2/data/previous_filings/0001652044-24-000014.txt",
+      "sha256": "3fc0eed1659864523ac170a41acc424359e0f273b075f1db4db6f1647053380f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000014/0001652044-24-000014-index.htm"
+    },
+    "0001652044-24-000047": {
+      "accession": "0001652044-24-000047",
+      "ticker": "GOOGL",
+      "cik": "1652044",
+      "filing_date": "2024-04-25",
+      "sec_acceptance_utc": "2024-04-25T20:01:35.000Z",
+      "path": "extraction_v2/data/previous_filings/0001652044-24-000047.txt",
+      "sha256": "a427067a26141686788cbdb7fbdad6a68b47b3720fef8fa5d6534722a91d6061",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000047/0001652044-24-000047-index.htm"
+    },
+    "0001652044-24-000076": {
+      "accession": "0001652044-24-000076",
+      "ticker": "GOOGL",
+      "cik": "1652044",
+      "filing_date": "2024-07-23",
+      "sec_acceptance_utc": "2024-07-23T20:01:54.000Z",
+      "path": "extraction_v2/data/previous_filings/0001652044-24-000076.txt",
+      "sha256": "aca0eb6d79b8857271281eacf0502107087a3ff838e0871eb041320c5919288c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000076/0001652044-24-000076-index.htm"
+    },
+    "0001652044-26-000012": {
+      "accession": "0001652044-26-000012",
+      "ticker": "GOOGL",
+      "cik": "1652044",
+      "filing_date": "2026-02-04",
+      "sec_acceptance_utc": "2026-02-04T21:01:37.000Z",
+      "path": "data/raw_filings/0001652044-26-000012.txt",
+      "sha256": "c566c0488eb499ee0c79126460d9a9616f95f2fdd6faf5bda23c001a198879d3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000012/0001652044-26-000012-index.htm"
+    },
+    "0001652044-25-000010": {
+      "accession": "0001652044-25-000010",
+      "ticker": "GOOGL",
+      "cik": "1652044",
+      "filing_date": "2025-02-04",
+      "sec_acceptance_utc": "2025-02-04T21:01:27.000Z",
+      "path": "extraction_v2/data/previous_filings/0001652044-25-000010.txt",
+      "sha256": "0a291fef50023ea4f999f277847ad512562fd101dc88300bc0b389b704b84b5d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000010/0001652044-25-000010-index.htm"
+    },
+    "0001652044-25-000040": {
+      "accession": "0001652044-25-000040",
+      "ticker": "GOOGL",
+      "cik": "1652044",
+      "filing_date": "2025-04-24",
+      "sec_acceptance_utc": "2025-04-24T20:01:26.000Z",
+      "path": "extraction_v2/data/previous_filings/0001652044-25-000040.txt",
+      "sha256": "185c9e8f74071cea16e679b246622fc5cf25b0dab9ac151f52cbba0dab80573b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000040/0001652044-25-000040-index.htm"
+    },
+    "0001652044-25-000056": {
+      "accession": "0001652044-25-000056",
+      "ticker": "GOOGL",
+      "cik": "1652044",
+      "filing_date": "2025-07-23",
+      "sec_acceptance_utc": "2025-07-23T20:01:33.000Z",
+      "path": "extraction_v2/data/previous_filings/0001652044-25-000056.txt",
+      "sha256": "c5644fa9525883f5405183989586018622122c5567ae763bc0ce3c1360641a32",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000056/0001652044-25-000056-index.htm"
+    },
+    "0001652044-25-000087": {
+      "accession": "0001652044-25-000087",
+      "ticker": "GOOGL",
+      "cik": "1652044",
+      "filing_date": "2025-10-29",
+      "sec_acceptance_utc": "2025-10-29T20:01:48.000Z",
+      "path": "extraction_v2/data/previous_filings/0001652044-25-000087.txt",
+      "sha256": "6dc5c2e02df029348cdbc8ca0d0df3acd09c7192a7f10a8a3dc70e1ba8945fa8",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000087/0001652044-25-000087-index.htm"
+    },
+    "0000046619-24-000037": {
+      "accession": "0000046619-24-000037",
+      "ticker": "HEI",
+      "cik": "46619",
+      "filing_date": "2024-05-28",
+      "sec_acceptance_utc": "2024-05-28T21:26:44.000Z",
+      "path": "data/raw_filings/0000046619-24-000037.txt",
+      "sha256": "e996398c264db42a382d4157ea39671cfeff13270669013774bec7f8d567720c",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661924000037/0000046619-24-000037-index.htm"
+    },
+    "0000046619-24-000012": {
+      "accession": "0000046619-24-000012",
+      "ticker": "HEI",
+      "cik": "46619",
+      "filing_date": "2024-02-26",
+      "sec_acceptance_utc": "2024-02-26T22:12:29.000Z",
+      "path": "extraction_v2/data/previous_filings/0000046619-24-000012.txt",
+      "sha256": "88b4d505f6e89cf2c0fb494fc01e64464e9d0d1c6ef4eca45e9886b2e3fa7ed3",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661924000012/0000046619-24-000012-index.htm"
+    },
+    "0000046619-25-000060": {
+      "accession": "0000046619-25-000060",
+      "ticker": "HEI",
+      "cik": "46619",
+      "filing_date": "2025-08-25",
+      "sec_acceptance_utc": "2025-08-25T21:15:03.000Z",
+      "path": "data/raw_filings/0000046619-25-000060.txt",
+      "sha256": "b0f4e3399a28e261adaa30bed0c2927d4e1f09c6f398fb321b1f8b52a8869b0a",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000060/0000046619-25-000060-index.htm"
+    },
+    "0000046619-24-000057": {
+      "accession": "0000046619-24-000057",
+      "ticker": "HEI",
+      "cik": "46619",
+      "filing_date": "2024-08-26",
+      "sec_acceptance_utc": "2024-08-26T20:44:57.000Z",
+      "path": "extraction_v2/data/previous_filings/0000046619-24-000057.txt",
+      "sha256": "22da211bf81934020df742cfaf23dd4dab3be27eaeff97a504b799c6743bb5df",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661924000057/0000046619-24-000057-index.htm"
+    },
+    "0000046619-24-000109": {
+      "accession": "0000046619-24-000109",
+      "ticker": "HEI",
+      "cik": "46619",
+      "filing_date": "2024-12-17",
+      "sec_acceptance_utc": "2024-12-17T21:58:17.000Z",
+      "path": "extraction_v2/data/previous_filings/0000046619-24-000109.txt",
+      "sha256": "982ddf7c5f0ac8d38c7dcdc4b2f37836558bf04b164c16e6dc68baaf46374e43",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661924000109/0000046619-24-000109-index.htm"
+    },
+    "0000046619-25-000013": {
+      "accession": "0000046619-25-000013",
+      "ticker": "HEI",
+      "cik": "46619",
+      "filing_date": "2025-02-26",
+      "sec_acceptance_utc": "2025-02-26T21:51:00.000Z",
+      "path": "extraction_v2/data/previous_filings/0000046619-25-000013.txt",
+      "sha256": "4e7862e288dd458f6aa4fa52aa7bdf4eef74cd8a3c7beaa95307b25ebd492d08",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000013/0000046619-25-000013-index.htm"
+    },
+    "0000046619-25-000042": {
+      "accession": "0000046619-25-000042",
+      "ticker": "HEI",
+      "cik": "46619",
+      "filing_date": "2025-05-27",
+      "sec_acceptance_utc": "2025-05-27T21:13:44.000Z",
+      "path": "extraction_v2/data/previous_filings/0000046619-25-000042.txt",
+      "sha256": "56dcf774c5be7516cd92116aed1a45dfee87daa0945a611cfac118d272f97cec",
+      "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000042/0000046619-25-000042-index.htm"
+    },
+    "0001501585-25-000035": {
+      "accession": "0001501585-25-000035",
+      "ticker": "HII",
+      "cik": "1501585",
+      "filing_date": "2025-05-01",
+      "sec_acceptance_utc": "2025-05-01T11:14:30.000Z",
+      "path": "data/raw_filings/0001501585-25-000035.txt",
+      "sha256": "48d18668df73d0ec93389d7e617eaa5181a54365ed452998137e2ab3af719c32",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158525000035/0001501585-25-000035-index.htm"
+    },
+    "0001501585-24-000005": {
+      "accession": "0001501585-24-000005",
+      "ticker": "HII",
+      "cik": "1501585",
+      "filing_date": "2024-02-01",
+      "sec_acceptance_utc": "2024-02-01T12:24:39.000Z",
+      "path": "extraction_v2/data/previous_filings/0001501585-24-000005.txt",
+      "sha256": "d100d0a90b1e8f0a984879ae16d6f445669d634900edd577db465deeba050f7c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158524000005/0001501585-24-000005-index.htm"
+    },
+    "0001501585-24-000011": {
+      "accession": "0001501585-24-000011",
+      "ticker": "HII",
+      "cik": "1501585",
+      "filing_date": "2024-05-02",
+      "sec_acceptance_utc": "2024-05-02T11:19:33.000Z",
+      "path": "extraction_v2/data/previous_filings/0001501585-24-000011.txt",
+      "sha256": "9b7f5276408e2d5f7c86f386f7064c9a5f30133d492ff4a29893b78a4f1be5a0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158524000011/0001501585-24-000011-index.htm"
+    },
+    "0001501585-24-000034": {
+      "accession": "0001501585-24-000034",
+      "ticker": "HII",
+      "cik": "1501585",
+      "filing_date": "2024-08-01",
+      "sec_acceptance_utc": "2024-08-01T11:20:47.000Z",
+      "path": "extraction_v2/data/previous_filings/0001501585-24-000034.txt",
+      "sha256": "0660d813122014bb6fda8c05071274caaf7eb198361764637e4bb7f0adbeffe2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158524000034/0001501585-24-000034-index.htm"
+    },
+    "0001501585-24-000040": {
+      "accession": "0001501585-24-000040",
+      "ticker": "HII",
+      "cik": "1501585",
+      "filing_date": "2024-10-31",
+      "sec_acceptance_utc": "2024-10-31T11:15:42.000Z",
+      "path": "extraction_v2/data/previous_filings/0001501585-24-000040.txt",
+      "sha256": "c4059ca24de64691f4b8c529181cbbd3877586b6001dc7152980d0397d59ed83",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158524000040/0001501585-24-000040-index.htm"
+    },
+    "0001501585-25-000004": {
+      "accession": "0001501585-25-000004",
+      "ticker": "HII",
+      "cik": "1501585",
+      "filing_date": "2025-02-06",
+      "sec_acceptance_utc": "2025-02-06T12:13:10.000Z",
+      "path": "extraction_v2/data/previous_filings/0001501585-25-000004.txt",
+      "sha256": "26f25de83ef781a6860b39a9d3c89b74b4a8b2c513d1d992827b88ccdfb7e9c9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158525000004/0001501585-25-000004-index.htm"
+    },
+    "0001501585-26-000004": {
+      "accession": "0001501585-26-000004",
+      "ticker": "HII",
+      "cik": "1501585",
+      "filing_date": "2026-02-05",
+      "sec_acceptance_utc": "2026-02-05T12:16:05.000Z",
+      "path": "data/raw_filings/0001501585-26-000004.txt",
+      "sha256": "4447dda5338f96940996cbb55e2c6c1eeda17d5b503e343ccc3e144a09f05e9a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000004/0001501585-26-000004-index.htm"
+    },
+    "0001501585-25-000097": {
+      "accession": "0001501585-25-000097",
+      "ticker": "HII",
+      "cik": "1501585",
+      "filing_date": "2025-07-31",
+      "sec_acceptance_utc": "2025-07-31T11:18:34.000Z",
+      "path": "extraction_v2/data/previous_filings/0001501585-25-000097.txt",
+      "sha256": "30b1338a308c731433c8286c8851374ab7a89abb097524733d33ae40eaedbcaf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158525000097/0001501585-25-000097-index.htm"
+    },
+    "0001501585-25-000109": {
+      "accession": "0001501585-25-000109",
+      "ticker": "HII",
+      "cik": "1501585",
+      "filing_date": "2025-10-30",
+      "sec_acceptance_utc": "2025-10-30T11:13:51.000Z",
+      "path": "extraction_v2/data/previous_filings/0001501585-25-000109.txt",
+      "sha256": "7be5b13742e42f3f8f9b9bc708527b0958b385235eaff009a850ee049f90fc0f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158525000109/0001501585-25-000109-index.htm"
+    },
+    "0000050863-24-000147": {
+      "accession": "0000050863-24-000147",
+      "ticker": "INTC",
+      "cik": "50863",
+      "filing_date": "2024-10-31",
+      "sec_acceptance_utc": "2024-10-31T20:07:17.000Z",
+      "path": "data/raw_filings/0000050863-24-000147.txt",
+      "sha256": "e401fc08557adbba4cbf29eabad82156fec36a6b05d6b177842d1592cea3ae9c",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000147/0000050863-24-000147-index.htm"
+    },
+    "0000050863-24-000008": {
+      "accession": "0000050863-24-000008",
+      "ticker": "INTC",
+      "cik": "50863",
+      "filing_date": "2024-01-25",
+      "sec_acceptance_utc": "2024-01-25T21:07:43.000Z",
+      "path": "extraction_v2/data/previous_filings/0000050863-24-000008.txt",
+      "sha256": "90968bee3483162f60e12225ef2d046b488bb8c1dfa836e5d175a8e7aee0ac62",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000008/0000050863-24-000008-index.htm"
+    },
+    "0000050863-24-000074": {
+      "accession": "0000050863-24-000074",
+      "ticker": "INTC",
+      "cik": "50863",
+      "filing_date": "2024-04-25",
+      "sec_acceptance_utc": "2024-04-25T20:09:45.000Z",
+      "path": "extraction_v2/data/previous_filings/0000050863-24-000074.txt",
+      "sha256": "6de6d35f9aaa56ff09cb3b7421ee2c63cc320dbaff6eea0893cdc87caba6a15e",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000074/0000050863-24-000074-index.htm"
+    },
+    "0000050863-24-000122": {
+      "accession": "0000050863-24-000122",
+      "ticker": "INTC",
+      "cik": "50863",
+      "filing_date": "2024-08-01",
+      "sec_acceptance_utc": "2024-08-01T20:08:44.000Z",
+      "path": "extraction_v2/data/previous_filings/0000050863-24-000122.txt",
+      "sha256": "c05dcfb8d92744d52a959922abea0b286003a218ebfd9ebca223770c6eaf446e",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000122/0000050863-24-000122-index.htm"
+    },
+    "0000050863-25-000107": {
+      "accession": "0000050863-25-000107",
+      "ticker": "INTC",
+      "cik": "50863",
+      "filing_date": "2025-07-24",
+      "sec_acceptance_utc": "2025-07-24T20:04:12.000Z",
+      "path": "data/raw_filings/0000050863-25-000107.txt",
+      "sha256": "b19f9204787d9dd1ee1277b74a89beca5700d7acf8b3516800ff07ee15f1f494",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000107/0000050863-25-000107-index.htm"
+    },
+    "0000050863-25-000004": {
+      "accession": "0000050863-25-000004",
+      "ticker": "INTC",
+      "cik": "50863",
+      "filing_date": "2025-01-30",
+      "sec_acceptance_utc": "2025-01-30T21:13:45.000Z",
+      "path": "extraction_v2/data/previous_filings/0000050863-25-000004.txt",
+      "sha256": "cdae5286926f80cbb665bf3b4dfc5d6003d35b41ae9db000f69d1fa0e90e4032",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000004/0000050863-25-000004-index.htm"
+    },
+    "0000050863-25-000070": {
+      "accession": "0000050863-25-000070",
+      "ticker": "INTC",
+      "cik": "50863",
+      "filing_date": "2025-04-24",
+      "sec_acceptance_utc": "2025-04-24T20:05:05.000Z",
+      "path": "extraction_v2/data/previous_filings/0000050863-25-000070.txt",
+      "sha256": "7f50593f4d74680e9cb5ce713d8c954f84d19a3f158f7275c466e116bd2cf4f6",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000070/0000050863-25-000070-index.htm"
+    },
+    "0000202058-24-000102": {
+      "accession": "0000202058-24-000102",
+      "ticker": "LHX",
+      "cik": "202058",
+      "filing_date": "2024-04-25",
+      "sec_acceptance_utc": "2024-04-25T20:07:19.000Z",
+      "path": "data/raw_filings/0000202058-24-000102.txt",
+      "sha256": "0f91b740691382460a771192b12b4f52121dcdeae2309cc00bd26fea60943aaa",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000102/0000202058-24-000102-index.htm"
+    },
+    "0000202058-24-000010": {
+      "accession": "0000202058-24-000010",
+      "ticker": "LHX",
+      "cik": "202058",
+      "filing_date": "2024-01-25",
+      "sec_acceptance_utc": "2024-01-25T21:05:30.000Z",
+      "path": "extraction_v2/data/previous_filings/0000202058-24-000010.txt",
+      "sha256": "3a760900bde7343b6e537db64351341cc8fa41fb4e24441ea05e13a87da766f5",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000010/0000202058-24-000010-index.htm"
+    },
+    "0000202058-24-000166": {
+      "accession": "0000202058-24-000166",
+      "ticker": "LHX",
+      "cik": "202058",
+      "filing_date": "2024-10-24",
+      "sec_acceptance_utc": "2024-10-24T20:05:23.000Z",
+      "path": "data/raw_filings/0000202058-24-000166.txt",
+      "sha256": "f9ffb6bc6bd3a564be3fc39902498fa39e9b9714b85ce471fd06ffcd5c43f0d7",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000166/0000202058-24-000166-index.htm"
+    },
+    "0000202058-24-000139": {
+      "accession": "0000202058-24-000139",
+      "ticker": "LHX",
+      "cik": "202058",
+      "filing_date": "2024-07-25",
+      "sec_acceptance_utc": "2024-07-25T20:05:52.000Z",
+      "path": "extraction_v2/data/previous_filings/0000202058-24-000139.txt",
+      "sha256": "74bdc099ace9832cda7acee6ab4fc43f4b75b94689ffdefc2ab59aea6f673dc2",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000139/0000202058-24-000139-index.htm"
+    },
+    "0000936468-24-000050": {
+      "accession": "0000936468-24-000050",
+      "ticker": "LMT",
+      "cik": "936468",
+      "filing_date": "2024-04-23",
+      "sec_acceptance_utc": "2024-04-23T11:31:37.000Z",
+      "path": "data/raw_filings/0000936468-24-000050.txt",
+      "sha256": "eab77f20807c0230dca87839b6af73f9a51614cf1ea0d3f708fbcaf59e17f8a6",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000050/0000936468-24-000050-index.htm"
+    },
+    "0000936468-24-000006": {
+      "accession": "0000936468-24-000006",
+      "ticker": "LMT",
+      "cik": "936468",
+      "filing_date": "2024-01-23",
+      "sec_acceptance_utc": "2024-01-23T12:34:45.000Z",
+      "path": "extraction_v2/data/previous_filings/0000936468-24-000006.txt",
+      "sha256": "a3395a28dc726b73c0cc409b982b6047b39d8327b7442a564ee34c405dd30db6",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000006/0000936468-24-000006-index.htm"
+    },
+    "0001628280-25-035502": {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "cik": "936468",
+      "filing_date": "2025-07-22",
+      "sec_acceptance_utc": "2025-07-22T11:32:49.000Z",
+      "path": "data/raw_filings/0001628280-25-035502.txt",
+      "sha256": "081568707c37b81bb6bc8ce8b471afd6640d9a5b168a6d0bda247f3750a3aca1",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828025035502/0001628280-25-035502-index.htm"
+    },
+    "0000936468-24-000093": {
+      "accession": "0000936468-24-000093",
+      "ticker": "LMT",
+      "cik": "936468",
+      "filing_date": "2024-07-23",
+      "sec_acceptance_utc": "2024-07-23T11:31:54.000Z",
+      "path": "extraction_v2/data/previous_filings/0000936468-24-000093.txt",
+      "sha256": "4b31779f824d73834159278270384fb44a3c7a7ccb892070d838595e6e153a71",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000093/0000936468-24-000093-index.htm"
+    },
+    "0000936468-24-000107": {
+      "accession": "0000936468-24-000107",
+      "ticker": "LMT",
+      "cik": "936468",
+      "filing_date": "2024-10-22",
+      "sec_acceptance_utc": "2024-10-22T11:31:37.000Z",
+      "path": "extraction_v2/data/previous_filings/0000936468-24-000107.txt",
+      "sha256": "ec5214e72c87c60a5f81566aea06d39eec724c543dfeef4ff5cc542d3c382c57",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000107/0000936468-24-000107-index.htm"
+    },
+    "0000936468-25-000006": {
+      "accession": "0000936468-25-000006",
+      "ticker": "LMT",
+      "cik": "936468",
+      "filing_date": "2025-01-28",
+      "sec_acceptance_utc": "2025-01-28T12:32:23.000Z",
+      "path": "extraction_v2/data/previous_filings/0000936468-25-000006.txt",
+      "sha256": "b989578819543794b9b873e8384d2c5bd7cc29fe48d2f07c9ade782f9099f342",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000006/0000936468-25-000006-index.htm"
+    },
+    "0000936468-25-000031": {
+      "accession": "0000936468-25-000031",
+      "ticker": "LMT",
+      "cik": "936468",
+      "filing_date": "2025-04-22",
+      "sec_acceptance_utc": "2025-04-22T11:31:37.000Z",
+      "path": "extraction_v2/data/previous_filings/0000936468-25-000031.txt",
+      "sha256": "1be2eaeae375188fb914dc25149e04c6e1446416d401835bf2ea48e19c1ccee4",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000031/0000936468-25-000031-index.htm"
+    },
+    "0001326801-25-000050": {
+      "accession": "0001326801-25-000050",
+      "ticker": "META",
+      "cik": "1326801",
+      "filing_date": "2025-04-30",
+      "sec_acceptance_utc": "2025-04-30T20:16:00.000Z",
+      "path": "data/raw_filings/0001326801-25-000050.txt",
+      "sha256": "8c52c6a80745a9547a3b82ac4c5927c916ab38023182576106cbadf3b1b6d60a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000050/0001326801-25-000050-index.htm"
+    },
+    "0001326801-24-000065": {
+      "accession": "0001326801-24-000065",
+      "ticker": "META",
+      "cik": "1326801",
+      "filing_date": "2024-07-31",
+      "sec_acceptance_utc": "2024-07-31T20:11:20.000Z",
+      "path": "extraction_v2/data/previous_filings/0001326801-24-000065.txt",
+      "sha256": "370927d014742552b72191eef1a931aac37b98934b4feb9be7fc92c91043b2ef",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000065/0001326801-24-000065-index.htm"
+    },
+    "0001326801-24-000077": {
+      "accession": "0001326801-24-000077",
+      "ticker": "META",
+      "cik": "1326801",
+      "filing_date": "2024-10-30",
+      "sec_acceptance_utc": "2024-10-30T20:08:12.000Z",
+      "path": "extraction_v2/data/previous_filings/0001326801-24-000077.txt",
+      "sha256": "836deb5ed1ffbc3ff244450d3ac717f4a1915ef6f43dd0d14bda71af03f8cb6b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680124000077/0001326801-24-000077-index.htm"
+    },
+    "0001326801-25-000014": {
+      "accession": "0001326801-25-000014",
+      "ticker": "META",
+      "cik": "1326801",
+      "filing_date": "2025-01-29",
+      "sec_acceptance_utc": "2025-01-29T21:47:14.000Z",
+      "path": "extraction_v2/data/previous_filings/0001326801-25-000014.txt",
+      "sha256": "dcc18be11cc865797797c6d9a1a20c9d0d3047096d1bf7f28b21e7f9e8394d91",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000014/0001326801-25-000014-index.htm"
+    },
+    "0001628280-25-036719": {
+      "accession": "0001628280-25-036719",
+      "ticker": "META",
+      "cik": "1326801",
+      "filing_date": "2025-07-30",
+      "sec_acceptance_utc": "2025-07-30T20:13:01.000Z",
+      "path": "data/raw_filings/0001628280-25-036719.txt",
+      "sha256": "ebf0c20c4d2299b9c01559b423495857bb2244404e29cba1ce7044a967e22671",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025036719/0001628280-25-036719-index.htm"
+    },
+    "0001437749-24-014156": {
+      "accession": "0001437749-24-014156",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2024-05-01",
+      "sec_acceptance_utc": "2024-05-01T20:01:38.000Z",
+      "path": "data/raw_filings/0001437749-24-014156.txt",
+      "sha256": "a06d364d719ef518831d2e9f073f5adb8adf147e05bbf44918d69c53f14b742b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774924014156/0001437749-24-014156-index.htm"
+    },
+    "0001437749-24-003353": {
+      "accession": "0001437749-24-003353",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2024-02-07",
+      "sec_acceptance_utc": "2024-02-07T21:01:23.000Z",
+      "path": "extraction_v2/data/previous_filings/0001437749-24-003353.txt",
+      "sha256": "5490b595b085bd60446e9abbcf43e0594815a80deece4e5424cf3ca15abc2134",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774924003353/0001437749-24-003353-index.htm"
+    },
+    "0001437749-26-014182": {
+      "accession": "0001437749-26-014182",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2026-04-30",
+      "sec_acceptance_utc": "2026-04-30T20:01:11.000Z",
+      "path": "data/raw_filings/0001437749-26-014182.txt",
+      "sha256": "3ee648731f8ff205d604be84df8f83a951ba83f8ec2117efeae8e6cce49b160d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774926014182/0001437749-26-014182-index.htm"
+    },
+    "0001437749-24-024285": {
+      "accession": "0001437749-24-024285",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2024-08-01",
+      "sec_acceptance_utc": "2024-08-01T20:01:30.000Z",
+      "path": "extraction_v2/data/previous_filings/0001437749-24-024285.txt",
+      "sha256": "64f214d8eae2e19e38ea58dcb3f88b1c3a5208d4ae56606b764920aa46d70469",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774924024285/0001437749-24-024285-index.htm"
+    },
+    "0001437749-24-032609": {
+      "accession": "0001437749-24-032609",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2024-10-30",
+      "sec_acceptance_utc": "2024-10-30T20:01:14.000Z",
+      "path": "extraction_v2/data/previous_filings/0001437749-24-032609.txt",
+      "sha256": "abe6210ac311121049db0477be0feb02bce69a6b0637185c98c2f228734828dc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774924032609/0001437749-24-032609-index.htm"
+    },
+    "0001437749-25-003024": {
+      "accession": "0001437749-25-003024",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2025-02-06",
+      "sec_acceptance_utc": "2025-02-06T21:01:11.000Z",
+      "path": "extraction_v2/data/previous_filings/0001437749-25-003024.txt",
+      "sha256": "8a02200f95b4e824139dac0c4c6f3cc1d84ac42b01260cbda16f4fa480c1ce2e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774925003024/0001437749-25-003024-index.htm"
+    },
+    "0001437749-25-014082": {
+      "accession": "0001437749-25-014082",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2025-05-01",
+      "sec_acceptance_utc": "2025-05-01T20:01:12.000Z",
+      "path": "extraction_v2/data/previous_filings/0001437749-25-014082.txt",
+      "sha256": "cb5cc70bc5efa7300d05a37a31c444330a6dd6444225de04afe1c27c21ed2ba7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774925014082/0001437749-25-014082-index.htm"
+    },
+    "0001437749-25-024185": {
+      "accession": "0001437749-25-024185",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2025-07-31",
+      "sec_acceptance_utc": "2025-07-31T20:01:09.000Z",
+      "path": "extraction_v2/data/previous_filings/0001437749-25-024185.txt",
+      "sha256": "057af11d2ca395701fc41f42d11548ec37ee3ec9b0ffc3d401fd49b18df3beb3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774925024185/0001437749-25-024185-index.htm"
+    },
+    "0001437749-25-032411": {
+      "accession": "0001437749-25-032411",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2025-10-30",
+      "sec_acceptance_utc": "2025-10-30T20:01:12.000Z",
+      "path": "extraction_v2/data/previous_filings/0001437749-25-032411.txt",
+      "sha256": "65856d8ffa29316c06c6307e602a94182e4f50196108e9003b85176490be10c2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774925032411/0001437749-25-032411-index.htm"
+    },
+    "0001437749-26-003191": {
+      "accession": "0001437749-26-003191",
+      "ticker": "MPWR",
+      "cik": "1280452",
+      "filing_date": "2026-02-05",
+      "sec_acceptance_utc": "2026-02-05T21:01:17.000Z",
+      "path": "extraction_v2/data/previous_filings/0001437749-26-003191.txt",
+      "sha256": "ad88a3843afa534920c0f73f7614812cc24e5783fc31dbeab68a38bdf2a733d5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774926003191/0001437749-26-003191-index.htm"
+    },
+    "0001193125-25-113881": {
+      "accession": "0001193125-25-113881",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2025-05-06",
+      "sec_acceptance_utc": "2025-05-06T21:02:28.000Z",
+      "path": "data/raw_filings/0001193125-25-113881.txt",
+      "sha256": "813992c1b54eea9be52439000bffb0cef49b5d9c17024fe1830771efc54d04de",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312525113881/0001193125-25-113881-index.htm"
+    },
+    "0001835632-24-000004": {
+      "accession": "0001835632-24-000004",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2024-03-07",
+      "sec_acceptance_utc": "2024-03-07T21:07:37.000Z",
+      "path": "extraction_v2/data/previous_filings/0001835632-24-000004.txt",
+      "sha256": "61987245320fb85bcea414898d11e762a01b208ff1e8eef8e0d9ea0a6a061305",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000004/0001835632-24-000004-index.htm"
+    },
+    "0001835632-24-000060": {
+      "accession": "0001835632-24-000060",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2024-05-30",
+      "sec_acceptance_utc": "2024-05-30T20:06:48.000Z",
+      "path": "extraction_v2/data/previous_filings/0001835632-24-000060.txt",
+      "sha256": "a411b8c9323fe9ceca2aa12bd95a29474d3c353263ae1ba3a6a45d4da89046bb",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000060/0001835632-24-000060-index.htm"
+    },
+    "0001835632-24-000140": {
+      "accession": "0001835632-24-000140",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2024-08-29",
+      "sec_acceptance_utc": "2024-08-29T20:06:26.000Z",
+      "path": "extraction_v2/data/previous_filings/0001835632-24-000140.txt",
+      "sha256": "ca5a3c359e76fcbe1438b9ec15d78bf85e96d79fc7b4b8de82fd4d3bf010aa25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000140/0001835632-24-000140-index.htm"
+    },
+    "0001835632-24-000197": {
+      "accession": "0001835632-24-000197",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2024-12-03",
+      "sec_acceptance_utc": "2024-12-03T21:06:41.000Z",
+      "path": "extraction_v2/data/previous_filings/0001835632-24-000197.txt",
+      "sha256": "c05dfadebcbfc95818979e9235ef48bccbe3b7ad06062c3a053ced01ce38b9d3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563224000197/0001835632-24-000197-index.htm"
+    },
+    "0001835632-25-000051": {
+      "accession": "0001835632-25-000051",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2025-03-05",
+      "sec_acceptance_utc": "2025-03-05T21:09:48.000Z",
+      "path": "extraction_v2/data/previous_filings/0001835632-25-000051.txt",
+      "sha256": "3d9a2ea5027aba5faf9ceb2eb1991cacf94c456a3223287520ef67f35974e392",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000051/0001835632-25-000051-index.htm"
+    },
+    "0001835632-26-000014": {
+      "accession": "0001835632-26-000014",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2026-05-27",
+      "sec_acceptance_utc": "2026-05-27T20:06:07.000Z",
+      "path": "data/raw_filings/0001835632-26-000014.txt",
+      "sha256": "e172ea0b064ff2a9d127edcaf0b0e5941ced4c092e299b794cc04aaa1381e273",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000014/0001835632-26-000014-index.htm"
+    },
+    "0001835632-25-000115": {
+      "accession": "0001835632-25-000115",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2025-05-29",
+      "sec_acceptance_utc": "2025-05-29T20:06:20.000Z",
+      "path": "extraction_v2/data/previous_filings/0001835632-25-000115.txt",
+      "sha256": "b065c751fae0f21500f47e02e173d8290bfc7267e05dc96aebb3b122fa068899",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000115/0001835632-25-000115-index.htm"
+    },
+    "0001835632-25-000187": {
+      "accession": "0001835632-25-000187",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2025-08-28",
+      "sec_acceptance_utc": "2025-08-28T20:06:34.000Z",
+      "path": "extraction_v2/data/previous_filings/0001835632-25-000187.txt",
+      "sha256": "5a20842633838a4091ba3dcde94a5ae3d0ce4b5e0f9534c31222bfe59b75034e",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000187/0001835632-25-000187-index.htm"
+    },
+    "0001835632-25-000193": {
+      "accession": "0001835632-25-000193",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2025-12-02",
+      "sec_acceptance_utc": "2025-12-02T21:11:39.000Z",
+      "path": "extraction_v2/data/previous_filings/0001835632-25-000193.txt",
+      "sha256": "3ae07bb1fbbb9052cb42864f910d3871482ed81df7a40462fb1f64bed6ecd1a1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563225000193/0001835632-25-000193-index.htm"
+    },
+    "0001835632-26-000006": {
+      "accession": "0001835632-26-000006",
+      "ticker": "MRVL",
+      "cik": "1835632",
+      "filing_date": "2026-03-05",
+      "sec_acceptance_utc": "2026-03-05T21:06:03.000Z",
+      "path": "extraction_v2/data/previous_filings/0001835632-26-000006.txt",
+      "sha256": "87ce464b870a5930db6183761f6861244424c7331824c22e68af40a2ae58db59",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000006/0001835632-26-000006-index.htm"
+    },
+    "0000950170-24-118955": {
+      "accession": "0000950170-24-118955",
+      "ticker": "MSFT",
+      "cik": "789019",
+      "filing_date": "2024-10-30",
+      "sec_acceptance_utc": "2024-10-30T20:04:07.000Z",
+      "path": "data/raw_filings/0000950170-24-118955.txt",
+      "sha256": "2e84574765ec7c21d07a7cf765ce938ccb08d171e0a67dba5441e921f27b167b",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024118955/0000950170-24-118955-index.htm"
+    },
+    "0000950170-24-008809": {
+      "accession": "0000950170-24-008809",
+      "ticker": "MSFT",
+      "cik": "789019",
+      "filing_date": "2024-01-30",
+      "sec_acceptance_utc": "2024-01-30T21:03:17.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-24-008809.txt",
+      "sha256": "3b255fbe20543c2ccd2d0ed8a2cf5fb2c647aaf998cb8493a38a0f235611dae7",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008809/0000950170-24-008809-index.htm"
+    },
+    "0000950170-24-048268": {
+      "accession": "0000950170-24-048268",
+      "ticker": "MSFT",
+      "cik": "789019",
+      "filing_date": "2024-04-25",
+      "sec_acceptance_utc": "2024-04-25T20:03:19.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-24-048268.txt",
+      "sha256": "ce2dffd3cbdb16ea1c28c82176afa3316ca6ca51c717568389084341d752a70f",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024048268/0000950170-24-048268-index.htm"
+    },
+    "0000950170-24-087835": {
+      "accession": "0000950170-24-087835",
+      "ticker": "MSFT",
+      "cik": "789019",
+      "filing_date": "2024-07-30",
+      "sec_acceptance_utc": "2024-07-30T20:03:22.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-24-087835.txt",
+      "sha256": "8d9940cb451ac5856733d4ac9bb2504fa191b83586646873efc59a7996c9811e",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087835/0000950170-24-087835-index.htm"
+    },
+    "0001193125-26-027198": {
+      "accession": "0001193125-26-027198",
+      "ticker": "MSFT",
+      "cik": "789019",
+      "filing_date": "2026-01-28",
+      "sec_acceptance_utc": "2026-01-28T21:04:38.000Z",
+      "path": "data/raw_filings/0001193125-26-027198.txt",
+      "sha256": "2443aa20c647ee8ef341e3d22994e0678dfa2e80bd1b78bee73dffa65beee133",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/0001193125-26-027198-index.htm"
+    },
+    "0000950170-25-010484": {
+      "accession": "0000950170-25-010484",
+      "ticker": "MSFT",
+      "cik": "789019",
+      "filing_date": "2025-01-29",
+      "sec_acceptance_utc": "2025-01-29T21:08:56.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-25-010484.txt",
+      "sha256": "5fe8cf9db0f5c228ae7345d56fe3abfef27180ea2b6dcc4aa14b21864a4d6306",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025010484/0000950170-25-010484-index.htm"
+    },
+    "0000950170-25-061032": {
+      "accession": "0000950170-25-061032",
+      "ticker": "MSFT",
+      "cik": "789019",
+      "filing_date": "2025-04-30",
+      "sec_acceptance_utc": "2025-04-30T20:06:03.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-25-061032.txt",
+      "sha256": "ff2d223f6ed86f75757e25a0461870a5cbe28e9f1db4806f67daa9e27f4b0757",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061032/0000950170-25-061032-index.htm"
+    },
+    "0000950170-25-100226": {
+      "accession": "0000950170-25-100226",
+      "ticker": "MSFT",
+      "cik": "789019",
+      "filing_date": "2025-07-30",
+      "sec_acceptance_utc": "2025-07-30T20:08:53.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-25-100226.txt",
+      "sha256": "920c550d069a5f94ac39e2dcc6bf0e55f7ac107986fe16aa819409c368552923",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100226/0000950170-25-100226-index.htm"
+    },
+    "0001193125-25-256310": {
+      "accession": "0001193125-25-256310",
+      "ticker": "MSFT",
+      "cik": "789019",
+      "filing_date": "2025-10-29",
+      "sec_acceptance_utc": "2025-10-29T20:07:42.000Z",
+      "path": "extraction_v2/data/previous_filings/0001193125-25-256310.txt",
+      "sha256": "65e88f7aae5a7dd5d3d0fb7801075f219626161cfa95b1bc7f7ceba6fbf525c0",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256310/0001193125-25-256310-index.htm"
+    },
+    "0000723125-25-000019": {
+      "accession": "0000723125-25-000019",
+      "ticker": "MU",
+      "cik": "723125",
+      "filing_date": "2025-06-25",
+      "sec_acceptance_utc": "2025-06-25T20:03:10.000Z",
+      "path": "data/raw_filings/0000723125-25-000019.txt",
+      "sha256": "232d3bd0f8000a782bd6273584501ce6c1bca706c69137c6e78f5e7db545d0f3",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000019/0000723125-25-000019-index.htm"
+    },
+    "0000723125-24-000004": {
+      "accession": "0000723125-24-000004",
+      "ticker": "MU",
+      "cik": "723125",
+      "filing_date": "2024-03-20",
+      "sec_acceptance_utc": "2024-03-20T20:00:45.000Z",
+      "path": "extraction_v2/data/previous_filings/0000723125-24-000004.txt",
+      "sha256": "c74767708d261d31372770e6d8ca068bf5557f6aa3e19ba51c9c7e57ee8fde85",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000004/0000723125-24-000004-index.htm"
+    },
+    "0000723125-24-000016": {
+      "accession": "0000723125-24-000016",
+      "ticker": "MU",
+      "cik": "723125",
+      "filing_date": "2024-06-26",
+      "sec_acceptance_utc": "2024-06-26T20:00:36.000Z",
+      "path": "extraction_v2/data/previous_filings/0000723125-24-000016.txt",
+      "sha256": "ecc5191431f09a605a5b57c45eb247a1e88396a370c4d31fe6d66aa291f3c5bf",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000016/0000723125-24-000016-index.htm"
+    },
+    "0000723125-24-000023": {
+      "accession": "0000723125-24-000023",
+      "ticker": "MU",
+      "cik": "723125",
+      "filing_date": "2024-09-25",
+      "sec_acceptance_utc": "2024-09-25T20:00:27.000Z",
+      "path": "extraction_v2/data/previous_filings/0000723125-24-000023.txt",
+      "sha256": "272e999f15520d1f059f1a2f40f595909f38122f7a3491abec62a40e4ea139ae",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000023/0000723125-24-000023-index.htm"
+    },
+    "0000723125-24-000046": {
+      "accession": "0000723125-24-000046",
+      "ticker": "MU",
+      "cik": "723125",
+      "filing_date": "2024-12-18",
+      "sec_acceptance_utc": "2024-12-18T21:00:20.000Z",
+      "path": "extraction_v2/data/previous_filings/0000723125-24-000046.txt",
+      "sha256": "53afe30f7ec3dec452d658387b889c4686b847c8dc9dd37592d908174c468e50",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312524000046/0000723125-24-000046-index.htm"
+    },
+    "0000723125-25-000006": {
+      "accession": "0000723125-25-000006",
+      "ticker": "MU",
+      "cik": "723125",
+      "filing_date": "2025-03-20",
+      "sec_acceptance_utc": "2025-03-20T20:00:55.000Z",
+      "path": "extraction_v2/data/previous_filings/0000723125-25-000006.txt",
+      "sha256": "c6aebe18c6c8ee89099ca70d0ed34c4f8b43d83b4741d9b4924320ced619b438",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000006/0000723125-25-000006-index.htm"
+    },
+    "0000723125-26-000004": {
+      "accession": "0000723125-26-000004",
+      "ticker": "MU",
+      "cik": "723125",
+      "filing_date": "2026-03-18",
+      "sec_acceptance_utc": "2026-03-18T20:02:14.000Z",
+      "path": "data/raw_filings/0000723125-26-000004.txt",
+      "sha256": "db522aa32999ab8985c5b70250e4144ac0d2cda01ec860fb0f3ec65eeac6cc10",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000004/0000723125-26-000004-index.htm"
+    },
+    "0000723125-25-000024": {
+      "accession": "0000723125-25-000024",
+      "ticker": "MU",
+      "cik": "723125",
+      "filing_date": "2025-09-23",
+      "sec_acceptance_utc": "2025-09-23T20:02:28.000Z",
+      "path": "extraction_v2/data/previous_filings/0000723125-25-000024.txt",
+      "sha256": "729f3bcb5a2b0fba33382b642e78fc6b7866bfba81433825c90b393972bf4c98",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000024/0000723125-25-000024-index.htm"
+    },
+    "0000723125-25-000044": {
+      "accession": "0000723125-25-000044",
+      "ticker": "MU",
+      "cik": "723125",
+      "filing_date": "2025-12-17",
+      "sec_acceptance_utc": "2025-12-17T21:03:26.000Z",
+      "path": "extraction_v2/data/previous_filings/0000723125-25-000044.txt",
+      "sha256": "fe07808b3854c8518a16b7def265b3f4236ec45e74efed4aa6fc108a6f79d5ca",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000044/0000723125-25-000044-index.htm"
+    },
+    "0001133421-25-000022": {
+      "accession": "0001133421-25-000022",
+      "ticker": "NOC",
+      "cik": "1133421",
+      "filing_date": "2025-04-22",
+      "sec_acceptance_utc": "2025-04-22T10:45:19.000Z",
+      "path": "data/raw_filings/0001133421-25-000022.txt",
+      "sha256": "aad5cde5baad44cd63036ddb2c46df3f682b129d3587af81c99b9d2e3ade79f9",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342125000022/0001133421-25-000022-index.htm"
+    },
+    "0001133421-24-000004": {
+      "accession": "0001133421-24-000004",
+      "ticker": "NOC",
+      "cik": "1133421",
+      "filing_date": "2024-01-25",
+      "sec_acceptance_utc": "2024-01-25T11:49:01.000Z",
+      "path": "extraction_v2/data/previous_filings/0001133421-24-000004.txt",
+      "sha256": "b3e52b907de74998766d33fe9e4e74a6f281d8cd7511c09a8f64e1b2ef67ee20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342124000004/0001133421-24-000004-index.htm"
+    },
+    "0001133421-24-000025": {
+      "accession": "0001133421-24-000025",
+      "ticker": "NOC",
+      "cik": "1133421",
+      "filing_date": "2024-04-25",
+      "sec_acceptance_utc": "2024-04-25T10:46:33.000Z",
+      "path": "extraction_v2/data/previous_filings/0001133421-24-000025.txt",
+      "sha256": "db549a2d0a12d720d910e77fcab31819de43d8cd96c4102dd47fdd43eb394945",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342124000025/0001133421-24-000025-index.htm"
+    },
+    "0001133421-24-000050": {
+      "accession": "0001133421-24-000050",
+      "ticker": "NOC",
+      "cik": "1133421",
+      "filing_date": "2024-07-25",
+      "sec_acceptance_utc": "2024-07-25T10:44:45.000Z",
+      "path": "extraction_v2/data/previous_filings/0001133421-24-000050.txt",
+      "sha256": "b20d67d08086dbbb673b25f22fd305b13379a41a43193c197b8106370b408a36",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342124000050/0001133421-24-000050-index.htm"
+    },
+    "0001133421-24-000063": {
+      "accession": "0001133421-24-000063",
+      "ticker": "NOC",
+      "cik": "1133421",
+      "filing_date": "2024-10-24",
+      "sec_acceptance_utc": "2024-10-24T10:45:11.000Z",
+      "path": "extraction_v2/data/previous_filings/0001133421-24-000063.txt",
+      "sha256": "7700b3ef0913692c463289a1a421bd5eb9ef6233c5796f4ee640d250e5d020e1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342124000063/0001133421-24-000063-index.htm"
+    },
+    "0001133421-25-000005": {
+      "accession": "0001133421-25-000005",
+      "ticker": "NOC",
+      "cik": "1133421",
+      "filing_date": "2025-01-30",
+      "sec_acceptance_utc": "2025-01-30T11:45:14.000Z",
+      "path": "extraction_v2/data/previous_filings/0001133421-25-000005.txt",
+      "sha256": "961b87a489c57dd0241a001ae9869557c6afbb515629eed15fa795ccadc0d4d6",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342125000005/0001133421-25-000005-index.htm"
+    },
+    "0001133421-26-000002": {
+      "accession": "0001133421-26-000002",
+      "ticker": "NOC",
+      "cik": "1133421",
+      "filing_date": "2026-01-27",
+      "sec_acceptance_utc": "2026-01-27T11:44:58.000Z",
+      "path": "data/raw_filings/0001133421-26-000002.txt",
+      "sha256": "bd15846597eb36b6e443c056fcae2c3996180373022dedca5940f294656288fc",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000002/0001133421-26-000002-index.htm"
+    },
+    "0001133421-25-000047": {
+      "accession": "0001133421-25-000047",
+      "ticker": "NOC",
+      "cik": "1133421",
+      "filing_date": "2025-07-22",
+      "sec_acceptance_utc": "2025-07-22T10:45:40.000Z",
+      "path": "extraction_v2/data/previous_filings/0001133421-25-000047.txt",
+      "sha256": "cc31afcda70372109e6d5bd07a48b6e5233f66534501196ea017bb02b20ae5bf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342125000047/0001133421-25-000047-index.htm"
+    },
+    "0001133421-25-000052": {
+      "accession": "0001133421-25-000052",
+      "ticker": "NOC",
+      "cik": "1133421",
+      "filing_date": "2025-10-21",
+      "sec_acceptance_utc": "2025-10-21T10:29:41.000Z",
+      "path": "extraction_v2/data/previous_filings/0001133421-25-000052.txt",
+      "sha256": "8afbc2548e30489c8f4dc89c71ca563a503401d5b9bc9be6e2fd18e10a2cf5ca",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342125000052/0001133421-25-000052-index.htm"
+    },
+    "0000950170-24-071916": {
+      "accession": "0000950170-24-071916",
+      "ticker": "ORCL",
+      "cik": "1341439",
+      "filing_date": "2024-06-11",
+      "sec_acceptance_utc": "2024-06-11T20:15:50.000Z",
+      "path": "data/raw_filings/0000950170-24-071916.txt",
+      "sha256": "f04fd1bfe580ae3eab8b459649aaab7afd52c5b00221cc5a4f8e9089127a6c2b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024071916/0000950170-24-071916-index.htm"
+    },
+    "0000950170-24-029250": {
+      "accession": "0000950170-24-029250",
+      "ticker": "ORCL",
+      "cik": "1341439",
+      "filing_date": "2024-03-11",
+      "sec_acceptance_utc": "2024-03-11T20:11:59.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-24-029250.txt",
+      "sha256": "c6655eb0b67b78d2bd15ae42c137183edb0aeaaeb7e2fcfb3ca961e84bb5c998",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024029250/0000950170-24-029250-index.htm"
+    },
+    "0001193125-26-100148": {
+      "accession": "0001193125-26-100148",
+      "ticker": "ORCL",
+      "cik": "1341439",
+      "filing_date": "2026-03-10",
+      "sec_acceptance_utc": "2026-03-10T20:12:51.000Z",
+      "path": "data/raw_filings/0001193125-26-100148.txt",
+      "sha256": "97c7c4d55379eec067c480e52761f159b14caec3435b44b423052829f86ec4d5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526100148/0001193125-26-100148-index.htm"
+    },
+    "0000950170-24-104753": {
+      "accession": "0000950170-24-104753",
+      "ticker": "ORCL",
+      "cik": "1341439",
+      "filing_date": "2024-09-09",
+      "sec_acceptance_utc": "2024-09-09T20:17:34.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-24-104753.txt",
+      "sha256": "edb669c9fb8e3ae0e099df95af99873e681ebfcc8f3efcd36e745d545eaeaa3c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024104753/0000950170-24-104753-index.htm"
+    },
+    "0000950170-24-134537": {
+      "accession": "0000950170-24-134537",
+      "ticker": "ORCL",
+      "cik": "1341439",
+      "filing_date": "2024-12-09",
+      "sec_acceptance_utc": "2024-12-09T21:13:45.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-24-134537.txt",
+      "sha256": "4703f00fda4ff1475f3c136317f0b9750701b146285e3862c736dd4494c34345",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024134537/0000950170-24-134537-index.htm"
+    },
+    "0000950170-25-036295": {
+      "accession": "0000950170-25-036295",
+      "ticker": "ORCL",
+      "cik": "1341439",
+      "filing_date": "2025-03-10",
+      "sec_acceptance_utc": "2025-03-10T20:13:09.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-25-036295.txt",
+      "sha256": "365c8803afef5c791ee256d698af82e2cbd0e8ba895a063e7f8b56763940e931",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025036295/0000950170-25-036295-index.htm"
+    },
+    "0000950170-25-084831": {
+      "accession": "0000950170-25-084831",
+      "ticker": "ORCL",
+      "cik": "1341439",
+      "filing_date": "2025-06-11",
+      "sec_acceptance_utc": "2025-06-11T20:12:02.000Z",
+      "path": "extraction_v2/data/previous_filings/0000950170-25-084831.txt",
+      "sha256": "05e9c1e88b81549186845d19d0e2a59a5a14c44e9e4a80ee974b9e5ef3ecf0d1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025084831/0000950170-25-084831-index.htm"
+    },
+    "0001193125-25-199175": {
+      "accession": "0001193125-25-199175",
+      "ticker": "ORCL",
+      "cik": "1341439",
+      "filing_date": "2025-09-09",
+      "sec_acceptance_utc": "2025-09-09T20:13:19.000Z",
+      "path": "extraction_v2/data/previous_filings/0001193125-25-199175.txt",
+      "sha256": "a994fa7fba39508c1979ee7ec28811f504fd50207242cc4841fe5c8309cbeaee",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525199175/0001193125-25-199175-index.htm"
+    },
+    "0001193125-25-314207": {
+      "accession": "0001193125-25-314207",
+      "ticker": "ORCL",
+      "cik": "1341439",
+      "filing_date": "2025-12-10",
+      "sec_acceptance_utc": "2025-12-10T21:14:38.000Z",
+      "path": "extraction_v2/data/previous_filings/0001193125-25-314207.txt",
+      "sha256": "5229917b0d9a869672b45e41b246a2dd9e0190ce21fa9f70d89c7e8a7497d259",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525314207/0001193125-25-314207-index.htm"
+    },
+    "0001375365-25-000013": {
+      "accession": "0001375365-25-000013",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2025-05-06",
+      "sec_acceptance_utc": "2025-05-06T20:07:05.000Z",
+      "path": "data/raw_filings/0001375365-25-000013.txt",
+      "sha256": "d62f0f0d5e3ca1047366705975aea89cb7c20cad51135d6475bb5b26d30b3690",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000013/0001375365-25-000013-index.htm"
+    },
+    "0001375365-24-000002": {
+      "accession": "0001375365-24-000002",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2024-01-18",
+      "sec_acceptance_utc": "2024-01-18T21:12:08.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-24-000002.txt",
+      "sha256": "2dfbfea5cf2fdcddcd1c470732d54840c8763bff1f8a2f725339e92b5ce49b08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000002/0001375365-24-000002-index.htm"
+    },
+    "0001375365-24-000008": {
+      "accession": "0001375365-24-000008",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2024-01-29",
+      "sec_acceptance_utc": "2024-01-29T21:16:05.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-24-000008.txt",
+      "sha256": "80661a01ca3f3a585f527136c5bddd632473f7e669cad411b024baddf1255559",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000008/0001375365-24-000008-index.htm"
+    },
+    "0001375365-24-000021": {
+      "accession": "0001375365-24-000021",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2024-04-30",
+      "sec_acceptance_utc": "2024-04-30T20:17:50.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-24-000021.txt",
+      "sha256": "f83a748fff81da2c18953869e765774c44a8f29c57338ca578d692ac3f353e6c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000021/0001375365-24-000021-index.htm"
+    },
+    "0001375365-24-000028": {
+      "accession": "0001375365-24-000028",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2024-08-06",
+      "sec_acceptance_utc": "2024-08-06T20:26:52.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-24-000028.txt",
+      "sha256": "e15e06abdc3b6bd2abda4dbded70757ba67273f9a2970547259095e26c1656b7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000028/0001375365-24-000028-index.htm"
+    },
+    "0001375365-24-000038": {
+      "accession": "0001375365-24-000038",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2024-11-05",
+      "sec_acceptance_utc": "2024-11-05T21:19:34.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-24-000038.txt",
+      "sha256": "dba7471db797236ffc87993668e5a3344e8937d31aea84f66f5b6f9c7b538f76",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536524000038/0001375365-24-000038-index.htm"
+    },
+    "0001375365-25-000001": {
+      "accession": "0001375365-25-000001",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2025-02-11",
+      "sec_acceptance_utc": "2025-02-11T21:25:08.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-25-000001.txt",
+      "sha256": "1a47356014f9718eee2ae08c998e5311bf6a88987bceec026f3f866b35fd9464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000001/0001375365-25-000001-index.htm"
+    },
+    "0001375365-25-000012": {
+      "accession": "0001375365-25-000012",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2025-04-29",
+      "sec_acceptance_utc": "2025-04-29T20:37:47.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-25-000012.txt",
+      "sha256": "a0fa4574d59f613173a69faaeaf2a41c38aed9b3871964f769c61027b6742371",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000012/0001375365-25-000012-index.htm"
+    },
+    "0001375365-26-000013": {
+      "accession": "0001375365-26-000013",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2026-05-05",
+      "sec_acceptance_utc": "2026-05-05T20:08:27.000Z",
+      "path": "data/raw_filings/0001375365-26-000013.txt",
+      "sha256": "c87fdbe589735bf5ddd1a03b98d2d5b027c7ef491c2072d197effc1fdfb355fe",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000013/0001375365-26-000013-index.htm"
+    },
+    "0001375365-25-000023": {
+      "accession": "0001375365-25-000023",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2025-08-05",
+      "sec_acceptance_utc": "2025-08-05T20:08:29.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-25-000023.txt",
+      "sha256": "da0dad42a93259aefdfcfb6eb46ef3032ac655dc1654faf8cbcb206dab425214",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000023/0001375365-25-000023-index.htm"
+    },
+    "0001628280-25-045989": {
+      "accession": "0001628280-25-045989",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2025-10-23",
+      "sec_acceptance_utc": "2025-10-23T13:09:02.000Z",
+      "path": "extraction_v2/data/previous_filings/0001628280-25-045989.txt",
+      "sha256": "b267d227ddc6b1a437b35087d2e29c05c8ba0b5b4ee8de2679c90284841d7fad",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000162828025045989/0001628280-25-045989-index.htm"
+    },
+    "0001375365-25-000029": {
+      "accession": "0001375365-25-000029",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2025-11-04",
+      "sec_acceptance_utc": "2025-11-04T21:08:59.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-25-000029.txt",
+      "sha256": "32c31b800ed9bebe34e5a1cc1fb415430e36d0c140467a518c6a546f11aa7133",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000029/0001375365-25-000029-index.htm"
+    },
+    "0001375365-26-000006": {
+      "accession": "0001375365-26-000006",
+      "ticker": "SMCI",
+      "cik": "1375365",
+      "filing_date": "2026-02-03",
+      "sec_acceptance_utc": "2026-02-03T21:51:51.000Z",
+      "path": "extraction_v2/data/previous_filings/0001375365-26-000006.txt",
+      "sha256": "d36805efc9b7aa41dda17894bf1f3e78822eaee67d9050ba58f5314ecdd094a2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000006/0001375365-26-000006-index.htm"
+    },
+    "0001260221-25-000049": {
+      "accession": "0001260221-25-000049",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2025-08-05",
+      "sec_acceptance_utc": "2025-08-05T11:18:49.000Z",
+      "path": "data/raw_filings/0001260221-25-000049.txt",
+      "sha256": "ebc6b536bb2b5fee40ce26b71308febf9c54647e5bfabbffbe12e169b1a97b3b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000049/0001260221-25-000049-index.htm"
+    },
+    "0001260221-24-000019": {
+      "accession": "0001260221-24-000019",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2024-02-08",
+      "sec_acceptance_utc": "2024-02-08T12:18:30.000Z",
+      "path": "extraction_v2/data/previous_filings/0001260221-24-000019.txt",
+      "sha256": "a192e44834bc03a434afca36f70d4d3a3363a3e7dc1c4ff36b156bb8e5f381d2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000019/0001260221-24-000019-index.htm"
+    },
+    "0001260221-24-000043": {
+      "accession": "0001260221-24-000043",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2024-05-07",
+      "sec_acceptance_utc": "2024-05-07T11:18:56.000Z",
+      "path": "extraction_v2/data/previous_filings/0001260221-24-000043.txt",
+      "sha256": "88afc7174faef01d8cc40df938447983a1577834dcf1253140fd8ea248e42f77",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000043/0001260221-24-000043-index.htm"
+    },
+    "0001260221-24-000066": {
+      "accession": "0001260221-24-000066",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2024-08-06",
+      "sec_acceptance_utc": "2024-08-06T11:19:26.000Z",
+      "path": "extraction_v2/data/previous_filings/0001260221-24-000066.txt",
+      "sha256": "96a57d5211e7b4eebd32404112e2c354f5b14354b276a9f1a3d34bb28fa8ace7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000066/0001260221-24-000066-index.htm"
+    },
+    "0001260221-24-000082": {
+      "accession": "0001260221-24-000082",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2024-11-07",
+      "sec_acceptance_utc": "2024-11-07T12:19:30.000Z",
+      "path": "extraction_v2/data/previous_filings/0001260221-24-000082.txt",
+      "sha256": "06cc7190d0e0ca86c394fd684dddda7e3bd2a404afb65c0ac9d27566340ac46d",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000082/0001260221-24-000082-index.htm"
+    },
+    "0001260221-25-000012": {
+      "accession": "0001260221-25-000012",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2025-02-04",
+      "sec_acceptance_utc": "2025-02-04T12:19:52.000Z",
+      "path": "extraction_v2/data/previous_filings/0001260221-25-000012.txt",
+      "sha256": "91ed101e4e3cf8289530b333cc4bed964e83346947c8e7aa88ed26ed28b67ce1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000012/0001260221-25-000012-index.htm"
+    },
+    "0001260221-25-000024": {
+      "accession": "0001260221-25-000024",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2025-05-06",
+      "sec_acceptance_utc": "2025-05-06T11:18:12.000Z",
+      "path": "extraction_v2/data/previous_filings/0001260221-25-000024.txt",
+      "sha256": "bdc4dd08c2cc92743d103268b7051f685272a56ced3298673a5d1aefb0370571",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000024/0001260221-25-000024-index.htm"
+    },
+    "0001260221-26-000033": {
+      "accession": "0001260221-26-000033",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2026-04-14",
+      "sec_acceptance_utc": "2026-04-14T12:22:54.000Z",
+      "path": "data/raw_filings/0001260221-26-000033.txt",
+      "sha256": "ce855e897ebc949be1302bfcfbd40e1a1daa398809a230bee6ec1fc43d599321",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000033/0001260221-26-000033-index.htm"
+    },
+    "0001260221-25-000078": {
+      "accession": "0001260221-25-000078",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2025-11-12",
+      "sec_acceptance_utc": "2025-11-12T12:18:24.000Z",
+      "path": "extraction_v2/data/previous_filings/0001260221-25-000078.txt",
+      "sha256": "3d77308a47c215a8a9838b504988e74b0e5b8894eb5688806045ea0e2de4a20a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000078/0001260221-25-000078-index.htm"
+    },
+    "0001260221-26-000015": {
+      "accession": "0001260221-26-000015",
+      "ticker": "TDG",
+      "cik": "1260221",
+      "filing_date": "2026-02-03",
+      "sec_acceptance_utc": "2026-02-03T12:19:49.000Z",
+      "path": "extraction_v2/data/previous_filings/0001260221-26-000015.txt",
+      "sha256": "319548c9437d884c31780c3f8a5a347adf94732c6bf864fb9e10532541f9d948",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000015/0001260221-26-000015-index.htm"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "accession": "0001193125-25-113881",
+  "qualitative": [
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Marvell described the current macroeconomic environment as uncertain.",
+      "source_text": "We have decided to postpone our investor day given the current uncertain macroeconomic environment.",
+      "extraction_type": "explicit",
+      "period": "May 2025",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "None of the five supplied earlier Marvell filings describes a current uncertain macroeconomic environment."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The filing directly states the uncertainty, but the negative business implication is inferred from the wording; no specific financial effect is disclosed."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Marvell postponed its Investor Day from June 10, 2025, to a future date in calendar 2026 because of the dynamic macroeconomic environment.",
+      "source_text": "In light of the dynamic macroeconomic environment, the company has decided to postpone its previously scheduled Investor Day from June 10, 2025, to a future date in calendar 2026.",
+      "extraction_type": "explicit",
+      "period": "June 10, 2025 to calendar 2026",
+      "direction": "unclear",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "None of the five supplied earlier Marvell filings mentions this Investor Day or its postponement."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The postponement and its timing are explicit, while the effect of postponing an investor event on the business is ambiguous."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Marvell continues to make progress in its custom AI silicon business.",
+      "source_text": "At the same time, we continue to make great progress in our custom AI silicon business and look forward to sharing updates on the expanded opportunities since our AI Day a year ago",
+      "extraction_type": "explicit",
+      "period": "May 2025",
+      "direction": "positive",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0001835632-25-000051",
+        "previous_source_text": "Our custom AI silicon programs have now entered volume production",
+        "explanation": "The March 5, 2025 filing similarly reported progress in Marvell's custom AI silicon business, which had entered volume production."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The filing directly reports continued progress, but the statement is general and the period is inferred from the filing date."
+      }
+    },
+    {
+      "category": "management_outlook",
+      "statement": "Marvell sees a growing opportunity for custom silicon in AI infrastructure, with expanded opportunities since its AI Day a year earlier.",
+      "source_text": "Marvell’s senior leadership team will share their perspective on the rapidly evolving AI technology landscape and discuss the growing opportunity for custom silicon. ... we continue to make great progress in our custom AI silicon business and look forward to sharing updates on the expanded opportunities since our AI Day a year ago",
+      "extraction_type": "explicit",
+      "period": "year leading up to May 2025 and beyond",
+      "direction": "positive",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0001835632-25-000051",
+        "previous_source_text": "Marvell has secured multiple new design wins, including several custom silicon programs that will fuel future growth.",
+        "explanation": "The March 5, 2025 filing also described custom silicon programs as a source of future growth."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "Management directly describes expanding opportunities, but the future outlook is qualitative and its time horizon is not precisely defined."
+      }
+    },
+    {
+      "category": "management_outlook",
+      "statement": "Marvell reaffirmed the midpoint of its first-quarter fiscal 2026 revenue outlook at approximately $1.875 billion and narrowed the range from plus or minus 5% to plus or minus 2%.",
+      "source_text": "The Company also reaffirmed the midpoint of its revenue outlook for the first quarter of fiscal 2026, as previously provided on March 5, 2025, and announced a narrower guidance range. Net revenue is now expected to be approximately $1.875 billion, within a range of +/- 2%, compared to the prior range of +/- 5%.",
+      "extraction_type": "explicit",
+      "period": "first quarter of fiscal 2026",
+      "direction": "unclear",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0001835632-25-000051",
+        "previous_source_text": "First Quarter of Fiscal 2026 Financial Outlook ... Net revenue is expected to be $1.875 billion +/- 5%.",
+        "explanation": "The March 5, 2025 filing gave the same revenue midpoint for the first quarter of fiscal 2026 with a wider range of plus or minus 5%."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The guidance update is explicit, but narrowing the range around an unchanged midpoint has no clear positive or negative business implication."
+      }
+    }
+  ]
+}

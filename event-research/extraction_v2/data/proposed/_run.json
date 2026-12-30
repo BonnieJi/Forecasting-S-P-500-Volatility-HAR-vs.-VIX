@@ -1,0 +1,8 @@
+{
+  "method": "AI agents following the version 2 prompts; deterministic finalization",
+  "guidance_prompt_sha256": "1b3761be398dbec20c5844fae3f99525b0ca52704e7ae0aee832b530ea49909f",
+  "qualitative_prompt_sha256": "68b9ee8ea38e38d7bba1b87ee164ba345769e55b51912312a08a2417fb22d8bc",
+  "filings": 40,
+  "qualitative_filings": 5,
+  "human_validation": "pending"
+}

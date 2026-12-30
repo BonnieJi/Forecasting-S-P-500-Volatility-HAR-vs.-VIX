@@ -1,0 +1,1066 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001628280-25-035502",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 18155,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Sales",
+        "source_text": "Sales | $18,155 | $18,122 | $36,118 | $35,317",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 73750,
+        "high": 74750,
+        "unit": "million",
+        "currency": "USD",
+        "period": "full year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "2025 outlook for sales, current update; range is marked approximate",
+        "source_text": "Sales | ~$73,750 - $74,750 | ~$73,750 - $74,750",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.46,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share, including $5.83 per share of program losses and other charges",
+        "source_text": "Diluted earnings per share | $1.46 | $6.85 | $8.75 | $13.24",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 21.7,
+        "high": 22.0,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "full year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "2025 outlook for diluted earnings per share, current update; range is marked approximate",
+        "source_text": "Diluted earnings per share | ~$21.70 - $22.00 | ~$27.00 - $27.30",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 4.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Gross profit divided by sales; not printed in the filing",
+        "source_text": "Sales | $18,155 | $18,122 | $36,118 | $35,317 ... Gross profit | 734 | 2,130 | 3,057 | 4,123",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -7.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Calculated from unrounded gross margins for the quarters ended June 29, 2025 and June 30, 2024",
+        "source_text": "Sales | $18,155 | $18,122 | $36,118 | $35,317 ... Gross profit | 734 | 2,130 | 3,057 | 4,123",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 4.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total consolidated operating margin",
+        "source_text": "Total consolidated operating margin | 4.1% | 11.9% | 8.6% | 11.8%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Total business segment operating margin, which excludes unallocated items",
+        "source_text": "Total business segment operating margin | 3.1% | 11.3% | 7.4% | 10.7%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -7.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Total consolidated operating margin versus the quarter ended June 30, 2024",
+        "source_text": "Total consolidated operating margin | 4.1% | 11.9% | 8.6% | 11.8%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -8.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended June 29, 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Total business segment operating margin versus the quarter ended June 30, 2024",
+        "source_text": "Total business segment operating margin | 3.1% | 11.3% | 7.4% | 10.7%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 166530,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "June 29, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total backlog",
+        "source_text": "Total backlog | $166,530 | $176,040",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": -9510,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "June 29, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Change in total backlog from Dec. 31, 2024 to June 29, 2025 (six months, neither year-over-year nor quarter-over-quarter)",
+        "source_text": "Total backlog | $166,530 | $176,040",
+        "extraction_type": "calculated"
+      }
+    ]
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 73750,
+        "high": 74750,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP revenue: approximately $73750 million to $74750 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | Current Update | April 2025 ... Sales | ~$73,750 - $74,750 | ~$73,750 - $74,750",
+        "midpoint": {
+          "value": 74250.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 73750,
+        "high": 74750,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP revenue: approximately $73750 million to $74750 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | 2025 Outlook ... Sales | ~$73,750 - $74,750",
+        "midpoint": {
+          "value": 74250.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "We are maintaining full year 2025 guidance for sales, cash from operations, capital expense, free cash flow, and share repurchases."
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "business_segment_operating_profit",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 6600,
+        "high": 6700,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company non-GAAP business segment operating profit: approximately $6600 million to $6700 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | Current Update | April 2025 ... Business segment operating profit 1 | ~$6,600 - $6,700 | ~$8,100 - $8,200",
+        "midpoint": {
+          "value": 6650.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 8100,
+        "high": 8200,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company non-GAAP business segment operating profit: approximately $8100 million to $8200 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | 2025 Outlook ... Business segment operating profit 1 | ~$8,100 - $8,200",
+        "midpoint": {
+          "value": 8150.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -1500.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "total_fas_cas_pension_adjustment",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1125,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company total fas cas pension adjustment: approximately $1125 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | Current Update | April 2025 ... Total FAS/CAS pension adjustment | ~$1,125 | ~$1,125",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1125,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company total fas cas pension adjustment: approximately $1125 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | 2025 Outlook ... Total FAS/CAS pension adjustment | ~$1,125",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 21.7,
+        "high": 22.0,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP diluted eps: approximately $21.7 per share to $22 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | Current Update | April 2025 ... Diluted earnings per share | ~$21.70 - $22.00 | ~$27.00 - $27.30",
+        "midpoint": {
+          "value": 21.85,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 27.0,
+        "high": 27.3,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP diluted eps: approximately $27 per share to $27.3 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | 2025 Outlook ... Diluted earnings per share | ~$27.00 - $27.30",
+        "midpoint": {
+          "value": 27.15,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -5.299999999999997,
+        "unit": "per_share",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_cash_flow",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 8500,
+        "high": 8700,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP operating cash flow: approximately $8500 million to $8700 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | Current Update | April 2025 ... Cash from operations | ~$8,500 - $8,700 | ~$8,500 - $8,700",
+        "midpoint": {
+          "value": 8600.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 8500,
+        "high": 8700,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP operating cash flow: approximately $8500 million to $8700 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | 2025 Outlook ... Cash from operations | ~$8,500 - $8,700",
+        "midpoint": {
+          "value": 8600.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "We are maintaining full year 2025 guidance for sales, cash from operations, capital expense, free cash flow, and share repurchases."
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "capital_expenditures",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1900,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP capital expenditures: approximately $1900 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | Current Update | April 2025 ... Capital expenditures | ~$1,900 | ~$1,900",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1900,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP capital expenditures: approximately $1900 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | 2025 Outlook ... Capital expenditures | ~$1,900",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "We are maintaining full year 2025 guidance for sales, cash from operations, capital expense, free cash flow, and share repurchases."
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "free_cash_flow",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 6600,
+        "high": 6800,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company non-GAAP free cash flow: approximately $6600 million to $6800 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | Current Update | April 2025 ... Free cash flow 1 | ~$6,600 - $6,800 | ~$6,600 - $6,800",
+        "midpoint": {
+          "value": 6700.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 6600,
+        "high": 6800,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company non-GAAP free cash flow: approximately $6600 million to $6800 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "2025 Financial Outlook ... (in millions, except per share data) | 2025 Outlook ... Free cash flow 1 | ~$6,600 - $6,800",
+        "midpoint": {
+          "value": 6700.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "We are maintaining full year 2025 guidance for sales, cash from operations, capital expense, free cash flow, and share repurchases."
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "fas_cas_operating_adjustment",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1520,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company fas cas operating adjustment: approximately $1520 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "(in millions) | Current Update | April 2025 ... FAS/CAS operating adjustment 1 | ~1,520 | ~1,520",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1520,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company fas cas operating adjustment: approximately $1520 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "(in millions) | 2025 Outlook ... FAS/CAS operating adjustment 1 | ~1,520",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "intangible_asset_amortization",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 255,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company intangible asset amortization: approximately $255 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "(in millions) | Current Update | April 2025 ... Intangible asset amortization expense | ~(255) | ~(240)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 240,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company intangible asset amortization: approximately $240 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "(in millions) | 2025 Outlook ... Intangible asset amortization expense | ~(240)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Recorded as a positive expense; the reconciliation presents the expense in parentheses.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "other_unallocated_items",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -335,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company other unallocated items: approximately -$335 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "(in millions) | Current Update | April 2025 ... Other, net | ~(335) | ~(465)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -465,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company other unallocated items: approximately -$465 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "(in millions) | 2025 Outlook ... Other, net | ~(465)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 7530,
+        "high": 7630,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP operating income: approximately $7530 million to $7630 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "(in millions) | Current Update | April 2025 ... Consolidated operating profit (GAAP) | ~$7,530 - $7,630 | ~$8,915 - $9,015",
+        "midpoint": {
+          "value": 7580.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 8915,
+        "high": 9015,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2025 company GAAP operating income: approximately $8915 million to $9015 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "(in millions) | 2025 Outlook ... Consolidated operating profit (GAAP) | ~$8,915 - $9,015",
+        "midpoint": {
+          "value": 8965.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -1385.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "cas_pension_cost",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1570,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 company cas pension cost: $1570 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "Selected Financial Data ... (unaudited; in millions) ... 2025 Outlook | 2024 Actual ... Less: CAS pension cost | 1,570 | 1,684",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1570,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 company cas pension cost: $1570 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "Selected Financial Data ... (unaudited; in millions) ... 2025 Outlook | 2024 Actual ... FAS pension (expense) income | $(445) | $2",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "fas_pension_expense_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -445,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 company GAAP fas pension expense income: -$445 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "Selected Financial Data ... (unaudited; in millions) ... 2025 Outlook | 2024 Actual ... FAS pension (expense) income | $(445) | $2",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -445,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2025 company GAAP fas pension expense income: -$445 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-25-000031",
+        "source_text": "Selected Financial Data ... (unaudited; in millions) ... 2025 Outlook | 2024 Actual ... Total FAS (expense) income and CAS cost",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "share_repurchases",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Lockheed Martin is maintaining its full-year 2025 guidance for share repurchases.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "We are maintaining full year 2025 guidance for sales, cash from operations, capital expense, free cash flow, and share repurchases.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "We are maintaining full year 2025 guidance for sales, cash from operations, capital expense, free cash flow, and share repurchases."
+      },
+      "notes": "No numerical share repurchase guidance for 2025 was found in the supplied earlier filings.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "unspecified",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Lockheed Martin expects a growth inflection as a result of heightened interest and demand for its products and technologies.",
+        "extraction_type": "explicit",
+        "source_accession": "0001628280-25-035502",
+        "source_text": "We remain committed to delivering these critical capabilities that our customers are counting on and are fully focused on the growth inflection we expect as the result of heightened interest and demand for Lockheed Martin’s products and technologies.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001628280-25-035502",
+    "sec_filing_date": "2025-07-22",
+    "sec_acceptance_utc": "2025-07-22T11:32:49+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

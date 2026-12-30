@@ -1,0 +1,232 @@
+{
+  "totals": {
+    "facts": 459,
+    "type:explicit": 336,
+    "period:quarterly": 418,
+    "type:calculated": 123,
+    "recalculated_margin_changes": 6,
+    "period:annual_or_date": 38,
+    "guidance_change_records": 38,
+    "period:long_term": 3
+  },
+  "flags": [
+    {
+      "accession": "0000813672-25-000108",
+      "ticker": "CDNS",
+      "filing_date": "2025-07-28",
+      "field": "backlog_change",
+      "item": 0,
+      "check": "comparison_unspecified",
+      "detail": "$6.4 billion at Q2 2025 less $6.8 billion at the end of 2024; a two-quarter change, neither yoy nor qoq",
+      "source_text": "(In Billions) | 2021 | 2022 | 2023 | 2024 | Q2 2025 ... Backlog | $4.4 | $5.8 | $6.0 | $6.8 | $6.4"
+    },
+    {
+      "accession": "0000813672-26-000044",
+      "ticker": "CDNS",
+      "filing_date": "2026-04-27",
+      "field": "guidance_magnitude",
+      "item": 5,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Cash Flow from Operations ($ Millions) | $1,729 | ~$2,000 | $1,875 - $1,975"
+    },
+    {
+      "accession": "0001501585-25-000035",
+      "ticker": "HII",
+      "filing_date": "2025-05-01",
+      "field": "revenue_guidance",
+      "item": 0,
+      "check": "long_term_target",
+      "detail": "Long-term target stored in revenue_guidance: by 2030.",
+      "source_text": "Mid to Long Term: Top line growth of 4%+; $15B enterprise revenue by 2030"
+    },
+    {
+      "accession": "0001501585-26-000004",
+      "ticker": "HII",
+      "filing_date": "2026-02-05",
+      "field": "revenue_guidance",
+      "item": 0,
+      "check": "long_term_target",
+      "detail": "Long-term target stored in revenue_guidance: medium term (next three to five years).",
+      "source_text": "Medium term2 HII revenue growth of approximately 6% ... Medium term growth represents our expected compound annual growth rate over the next three to five years."
+    },
+    {
+      "accession": "0001501585-26-000004",
+      "ticker": "HII",
+      "filing_date": "2026-02-05",
+      "field": "revenue_guidance",
+      "item": 1,
+      "check": "long_term_target",
+      "detail": "Long-term target stored in revenue_guidance: by 2030.",
+      "source_text": "Medium Term Opportunity: Top line CAGR of ~6%; $16B+ enterprise revenue by 2030"
+    },
+    {
+      "accession": "0000202058-24-000102",
+      "ticker": "LHX",
+      "filing_date": "2024-04-25",
+      "field": "guidance_magnitude",
+      "item": 2,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "2024 adjusted segment operating margin1 guidance increases from ~15% to >15%*"
+    },
+    {
+      "accession": "0000202058-24-000166",
+      "ticker": "LHX",
+      "filing_date": "2024-10-24",
+      "field": "guidance_magnitude",
+      "item": 2,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Adjusted segment operating margin | 15.7% | 15.0% | 70 bps | 15.5% | 14.7% | 80 bps | ~15.5% (Prior: 15.2% - 15.4%)"
+    },
+    {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "filing_date": "2025-07-22",
+      "field": "backlog_change",
+      "item": 0,
+      "check": "comparison_unspecified",
+      "detail": "Change in total backlog from Dec. 31, 2024 to June 29, 2025 (six months, neither year-over-year nor quarter-over-quarter)",
+      "source_text": "Total backlog | $166,530 | $176,040"
+    },
+    {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "filing_date": "2025-07-22",
+      "field": "guidance_magnitude",
+      "item": 0,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Sales | ~$73,750 - $74,750 | ~$73,750 - $74,750"
+    },
+    {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "filing_date": "2025-07-22",
+      "field": "guidance_magnitude",
+      "item": 1,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Diluted earnings per share | ~$21.70 - $22.00 | ~$27.00 - $27.30"
+    },
+    {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "filing_date": "2025-07-22",
+      "field": "guidance_magnitude",
+      "item": 2,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Business segment operating profit 1 | ~$6,600 - $6,700 | ~$8,100 - $8,200"
+    },
+    {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "filing_date": "2025-07-22",
+      "field": "guidance_magnitude",
+      "item": 3,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Consolidated operating profit (GAAP) | ~$7,530 - $7,630 | ~$8,915 - $9,015"
+    },
+    {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "filing_date": "2025-07-22",
+      "field": "guidance_magnitude",
+      "item": 4,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Cash from operations | ~$8,500 - $8,700 | ~$8,500 - $8,700"
+    },
+    {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "filing_date": "2025-07-22",
+      "field": "guidance_magnitude",
+      "item": 5,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Capital expenditures | ~$1,900 | ~$1,900"
+    },
+    {
+      "accession": "0001628280-25-035502",
+      "ticker": "LMT",
+      "filing_date": "2025-07-22",
+      "field": "guidance_magnitude",
+      "item": 6,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Free cash flow 1 | ~$6,600 - $6,800 | ~$6,600 - $6,800"
+    },
+    {
+      "accession": "0001193125-25-113881",
+      "ticker": "MRVL",
+      "filing_date": "2025-05-06",
+      "field": "guidance_magnitude",
+      "item": 0,
+      "check": "qualified_guidance_change",
+      "detail": "Quotation contains an approximation or inequality; inspect whether numeric fields preserve it.",
+      "source_text": "Net revenue is now expected to be approximately $1.875 billion, within a range of +/- 2%, compared to the prior range of +/- 5%."
+    },
+    {
+      "accession": "0001835632-26-000014",
+      "ticker": "MRVL",
+      "filing_date": "2026-05-27",
+      "field": "revenue_actual",
+      "item": 0,
+      "check": "actual_guidance_wording",
+      "detail": "Actual-result quotation also mentions guidance or outlook.",
+      "source_text": "Net revenue for the first quarter of fiscal 2027 was $2.418 billion, $18.0 million above the mid-point of the Company’s guidance provided on March 5, 2026."
+    },
+    {
+      "accession": "0001133421-25-000022",
+      "ticker": "NOC",
+      "filing_date": "2025-04-22",
+      "field": "contract_order_value",
+      "item": 0,
+      "check": "aggregated_orders",
+      "detail": "New awards for restricted programs (group of programs, not one contract)",
+      "source_text": "Significant first quarter new awards include $4.6 billion for restricted programs"
+    },
+    {
+      "accession": "0001133421-26-000002",
+      "ticker": "NOC",
+      "filing_date": "2026-01-27",
+      "field": "contract_order_value",
+      "item": 0,
+      "check": "aggregated_orders",
+      "detail": "New awards for restricted programs (group of programs, not one contract)",
+      "source_text": "Significant fourth quarter new awards include $4.0 billion for restricted programs"
+    },
+    {
+      "accession": "0000950170-24-071916",
+      "ticker": "ORCL",
+      "filing_date": "2024-06-11",
+      "field": "contract_order_value",
+      "item": 0,
+      "check": "aggregated_orders",
+      "detail": "Combined value of over 30 AI sales contracts, stated as more than $12.5 billion; no value is given for any single contract",
+      "source_text": "In Q4 alone, Oracle signed over 30 AI sales contracts totaling more than $12.5 billion"
+    },
+    {
+      "accession": "0000950170-24-071916",
+      "ticker": "ORCL",
+      "filing_date": "2024-06-11",
+      "field": "backlog_change",
+      "item": 0,
+      "check": "provenance",
+      "detail": "Change in Total Remaining Performance Obligations (RPO); the comparison period is not stated for this line and is taken as year over year like the other headline growth rates",
+      "source_text": "Q4 Total Remaining Performance Obligations up 44% to $98 billion"
+    }
+  ],
+  "flag_counts": {
+    "comparison_unspecified": 2,
+    "qualified_guidance_change": 11,
+    "long_term_target": 3,
+    "actual_guidance_wording": 1,
+    "aggregated_orders": 3,
+    "provenance": 1
+  }
+}

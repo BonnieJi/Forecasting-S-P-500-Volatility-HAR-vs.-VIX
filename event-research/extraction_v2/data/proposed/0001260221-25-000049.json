@@ -1,0 +1,1466 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001260221-25-000049",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 2237,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "third quarter ended June 28, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "Net sales of $2,237 million, up 9% from $2,046 million in the prior year's quarter;",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 8760,
+        "high": 8820,
+        "unit": "million",
+        "currency": "USD",
+        "period": "fiscal 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Net sales",
+        "source_text": "Net sales are anticipated to be in the range of $8,760 million to $8,820 million compared with $7,940 million in fiscal 2024, an increase of 10.7% at the midpoint;",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 8.47,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter ended June 28, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Basic and diluted earnings per share",
+        "source_text": "Earnings per share—Basic and diluted | $8.47 | $7.96 | $24.31 | $19.81",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 9.6,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "third quarter ended June 28, 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Adjusted earnings per share",
+        "source_text": "Adjusted earnings per share of $9.60, up 7% from $9.00 in the prior year's quarter; and",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 32.39,
+        "high": 33.21,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP earnings per share",
+        "source_text": "Earnings per share is expected to be in the range of $32.39 to $33.21 per share based upon weighted average shares outstanding of 58.175 million shares",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": null,
+        "low": 36.33,
+        "high": 37.15,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "fiscal 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Adjusted earnings per share",
+        "source_text": "Adjusted earnings per share is expected to be in the range of $36.33 to $37.15 per share compared with $33.99 per share in fiscal 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 59.54,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter ended June 28, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Gross profit of 1,332 divided by net sales of 2,237 (in millions)",
+        "source_text": "NET SALES | $2,237 | $2,046 | $6,394 | $5,754 ... GROSS PROFIT | 1,332 | 1,220 | 3,841 | 3,413",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 46.45,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "third quarter ended June 28, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Income from operations of 1,039 divided by net sales of 2,237 (in millions)",
+        "source_text": "NET SALES | $2,237 | $2,046 | $6,394 | $5,754 ... INCOME FROM OPERATIONS | 1,039 | 934 | 3,004 | 2,588",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 8760,
+        "high": 8820,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 net sales expected to be $8,760 to $8,820 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Net sales are anticipated to be in the range of $8,760 million to $8,820 million compared with $7,940 million in fiscal 2024, an increase of 10.7% at the midpoint;",
+        "midpoint": {
+          "value": 8790.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 8750,
+        "high": 8950,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 net sales expected to be $8,750 to $8,950 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Net sales are anticipated to be in the range of $8,750 million to $8,950 million compared with $7,940 million in fiscal 2024, an increase of 11.5% at the midpoint;",
+        "midpoint": {
+          "value": 8850.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "lowered",
+        "source_text": "we are decreasing our sales guidance primarily due to lower than expected commercial OEM sales, driven mainly by lower than anticipated OEM build rates and inventory destocking."
+      },
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": -60.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "narrowed",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1932,
+        "high": 1980,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 net income expected to be $1,932 to $1,980 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Net income is anticipated to be in the range of $1,932 million to $1,980 million compared with $1,715 million in fiscal 2024, an increase of 14.1% at the midpoint;",
+        "midpoint": {
+          "value": 1956.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 1925,
+        "high": 2037,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 net income expected to be $1,925 to $2,037 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Net income is anticipated to be in the range of $1,925 million to $2,037 million compared with $1,715 million in fiscal 2024, an increase of 15.5% at the midpoint;",
+        "midpoint": {
+          "value": 1981.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": -25.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "narrowed",
+      "conflicts": []
+    },
+    {
+      "metric": "eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 32.39,
+        "high": 33.21,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 earnings per share expected to be $32.39 to $33.21 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Earnings per share is expected to be in the range of $32.39 to $33.21 per share based upon weighted average shares outstanding of 58.175 million shares, compared with $25.62 per share in fiscal 2024, which is an increase of 28.0% at the midpoint;",
+        "midpoint": {
+          "value": 32.8,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 32.27,
+        "high": 34.19,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 earnings per share expected to be $32.27 to $34.19 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Earnings per share is expected to be in the range of $32.27 to $34.19 per share based upon weighted average shares outstanding of 58.15 million shares, compared with $25.62 per share in fiscal 2024, which is an increase of 29.7% at the midpoint;",
+        "midpoint": {
+          "value": 33.230000000000004,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": -0.4300000000000068,
+        "unit": "per_share",
+        "extraction_type": "calculated"
+      },
+      "range_change": "narrowed",
+      "conflicts": []
+    },
+    {
+      "metric": "ebitda_as_defined",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 4695,
+        "high": 4755,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 EBITDA As Defined expected to be $4,695 to $4,755 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •EBITDA As Defined is anticipated to be in the range of $4,695 million to $4,755 million compared with $4,173 million in fiscal 2024, an increase of 13.2% at the midpoint (corresponding to an EBITDA As Defined margin guide of approximately 53.8% for fiscal 2025);",
+        "midpoint": {
+          "value": 4725.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 4615,
+        "high": 4755,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 EBITDA As Defined expected to be $4,615 to $4,755 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •EBITDA As Defined is anticipated to be in the range of $4,615 million to $4,755 million compared with $4,173 million in fiscal 2024, an increase of 12.3% at the midpoint (corresponding to an EBITDA As Defined margin guide of approximately 52.9% for fiscal 2025);",
+        "midpoint": {
+          "value": 4685.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "We are raising the mid-point of our fiscal 2025 EBITDA As Defined guidance to reflect our operating performance to date and expectations for the fourth quarter."
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 40.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "narrowed",
+      "conflicts": []
+    },
+    {
+      "metric": "adjusted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 36.33,
+        "high": 37.15,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 adjusted earnings per share expected to be $36.33 to $37.15 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Adjusted earnings per share is expected to be in the range of $36.33 to $37.15 per share compared with $33.99 per share in fiscal 2024, an increase of 8.1% at the midpoint; and",
+        "midpoint": {
+          "value": 36.739999999999995,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 35.51,
+        "high": 37.43,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 adjusted earnings per share expected to be $35.51 to $37.43 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Adjusted earnings per share is expected to be in the range of $35.51 to $37.43 per share compared with $33.99 per share in fiscal 2024, an increase of 7.3% at the midpoint; and",
+        "midpoint": {
+          "value": 36.47,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "At the mid-point we are decreasing sales guidance by $60 million, and increasing EBITDA As Defined guidance by $40 million and adjusted earnings per share guidance by $0.27 per share."
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.269999999999996,
+        "unit": "per_share",
+        "extraction_type": "calculated"
+      },
+      "range_change": "narrowed",
+      "conflicts": []
+    },
+    {
+      "metric": "ebitda_as_defined_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 53.8,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Fiscal 2025 EBITDA As Defined margin expected to be approximately 53.8%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "•EBITDA As Defined is anticipated to be in the range of $4,695 million to $4,755 million compared with $4,173 million in fiscal 2024, an increase of 13.2% at the midpoint (corresponding to an EBITDA As Defined margin guide of approximately 53.8% for fiscal 2025);",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 52.9,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Fiscal 2025 EBITDA As Defined margin expected to be approximately 52.9%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "•EBITDA As Defined is anticipated to be in the range of $4,615 million to $4,755 million compared with $4,173 million in fiscal 2024, an increase of 12.3% at the midpoint (corresponding to an EBITDA As Defined margin guide of approximately 52.9% for fiscal 2025);",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 10.7,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 net sales expected to increase 10.7% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Net sales are anticipated to be in the range of $8,760 million to $8,820 million compared with $7,940 million in fiscal 2024, an increase of 10.7% at the midpoint;",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 11.5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 net sales expected to increase 11.5% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Net sales are anticipated to be in the range of $8,750 million to $8,950 million compared with $7,940 million in fiscal 2024, an increase of 11.5% at the midpoint;",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Year-over-year growth rate stated at the midpoint of the company's guidance.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "net_income_growth",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 14.1,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 net income expected to increase 14.1% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Net income is anticipated to be in the range of $1,932 million to $1,980 million compared with $1,715 million in fiscal 2024, an increase of 14.1% at the midpoint;",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 15.5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 net income expected to increase 15.5% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Net income is anticipated to be in the range of $1,925 million to $2,037 million compared with $1,715 million in fiscal 2024, an increase of 15.5% at the midpoint;",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Year-over-year growth rate stated at the midpoint of the company's guidance.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "eps_growth",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 28,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 earnings per share expected to increase 28.0% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Earnings per share is expected to be in the range of $32.39 to $33.21 per share based upon weighted average shares outstanding of 58.175 million shares, compared with $25.62 per share in fiscal 2024, which is an increase of 28.0% at the midpoint;",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 29.7,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 earnings per share expected to increase 29.7% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Earnings per share is expected to be in the range of $32.27 to $34.19 per share based upon weighted average shares outstanding of 58.15 million shares, compared with $25.62 per share in fiscal 2024, which is an increase of 29.7% at the midpoint;",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Year-over-year growth rate stated at the midpoint of the company's guidance.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "ebitda_as_defined_growth",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 13.2,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 EBITDA As Defined expected to increase 13.2% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •EBITDA As Defined is anticipated to be in the range of $4,695 million to $4,755 million compared with $4,173 million in fiscal 2024, an increase of 13.2% at the midpoint (corresponding to an EBITDA As Defined margin guide of approximately 53.8% for fiscal 2025);",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 12.3,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 EBITDA As Defined expected to increase 12.3% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •EBITDA As Defined is anticipated to be in the range of $4,615 million to $4,755 million compared with $4,173 million in fiscal 2024, an increase of 12.3% at the midpoint (corresponding to an EBITDA As Defined margin guide of approximately 52.9% for fiscal 2025);",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Year-over-year growth rate stated at the midpoint of the company's guidance.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "adjusted_eps_growth",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 8.1,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 adjusted earnings per share expected to increase 8.1% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Adjusted earnings per share is expected to be in the range of $36.33 to $37.15 per share compared with $33.99 per share in fiscal 2024, an increase of 8.1% at the midpoint; and",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 7.3,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 adjusted earnings per share expected to increase 7.3% over fiscal 2024 at the midpoint.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "TransDigm expects fiscal 2025 financial guidance to be as follows: ... •Adjusted earnings per share is expected to be in the range of $35.51 to $37.43 per share compared with $33.99 per share in fiscal 2024, an increase of 7.3% at the midpoint; and",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Year-over-year growth rate stated at the midpoint of the company's guidance.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Commercial OEM",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fiscal 2025 Commercial OEM revenue growth in the flat to low single-digit percentage range.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "Fiscal 2025 outlook is based on the following market growth assumptions: ... ◦Commercial OEM revenue growth in the flat to low single-digit percentage range;",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fiscal 2025 Commercial OEM revenue growth in the low single-digit to mid single-digit percentage range.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "Fiscal 2025 outlook is based on the following market growth assumptions: ... ◦Commercial OEM revenue growth in the low single-digit to mid single-digit percentage range;",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Commercial aftermarket",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fiscal 2025 Commercial aftermarket revenue growth in the high single-digit to low double-digit percentage range; and.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "Fiscal 2025 outlook is based on the following market growth assumptions: ... ◦Commercial aftermarket revenue growth in the high single-digit to low double-digit percentage range; and",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fiscal 2025 Commercial aftermarket revenue growth in the high single-digit to low double-digit percentage range; and.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "Fiscal 2025 outlook is based on the following market growth assumptions: ... ◦Commercial aftermarket revenue growth in the high single-digit to low double-digit percentage range; and",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "we are maintaining the full year market channel growth assumption for the commercial aftermarket and defense market as underlying market fundamentals have not meaningfully changed."
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Defense",
+      "basis": null,
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fiscal 2025 Defense revenue growth in the high single-digit to low double-digit percentage range..",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "Fiscal 2025 outlook is based on the following market growth assumptions: ... ◦Defense revenue growth in the high single-digit to low double-digit percentage range.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fiscal 2025 Defense revenue growth in the high single-digit to low double-digit percentage range..",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "Fiscal 2025 outlook is based on the following market growth assumptions: ... ◦Defense revenue growth in the high single-digit to low double-digit percentage range.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "we are maintaining the full year market channel growth assumption for the commercial aftermarket and defense market as underlying market fundamentals have not meaningfully changed."
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "depreciation_and_amortization",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 380,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Depreciation and amortization expense of 380 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Depreciation and amortization expense | 380",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 380,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Depreciation and amortization expense of 380 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Depreciation and amortization expense | 380",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Disclosed in the reconciliation of fiscal 2025 guidance midpoints.",
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "interest_expense_net",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1560,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Interest expense-net of 1,560 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Interest expense-net | 1,560",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1540,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Interest expense-net of 1,540 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Interest expense-net | 1,540",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Disclosed in the reconciliation of fiscal 2025 guidance midpoints.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "income_tax_provision",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 618,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Income tax provision of 618 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Income tax provision | 618",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 625,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Income tax provision of 625 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Income tax provision | 625",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Disclosed in the reconciliation of fiscal 2025 guidance midpoints.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "ebitda",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4514,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: EBITDA of 4,514 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... EBITDA | 4,514",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 4526,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: EBITDA of 4,526 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... EBITDA | 4,526",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Disclosed in the reconciliation of fiscal 2025 guidance midpoints.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "acquisition_transaction_and_integration_expenses",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 40,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Acquisition transaction and integration-related expenses of 40 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Acquisition transaction and integration-related expenses (1) | 40",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 30,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Acquisition transaction and integration-related expenses of 30 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Acquisition transaction and integration-related expenses (1) | 30",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Disclosed in the reconciliation of fiscal 2025 guidance midpoints.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "stock_and_deferred_compensation_expense",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 180,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Non-cash stock and deferred compensation expense of 180 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Non-cash stock and deferred compensation expense (1) | 180",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 180,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Non-cash stock and deferred compensation expense of 180 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Non-cash stock and deferred compensation expense (1) | 180",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Disclosed in the reconciliation of fiscal 2025 guidance midpoints.",
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "refinancing_costs",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 7,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Refinancing costs of 7 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Refinancing costs (1) | 7",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Disclosed in the reconciliation of fiscal 2025 guidance midpoints.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "other_ebitda_adjustments",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -16,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Other, net of (16) million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Other, net (1) | (16)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -51,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Fiscal 2025 guidance reconciliation: Other, net of (51) million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "FOR THE FISCAL YEAR ENDING SEPTEMBER 30, 2025 | Table 6 ... (Amounts in millions, except per share amounts) ... GUIDANCE MIDPOINT ... Fiscal Year Ended September 30, 2025 ... Other, net (1) | (51)",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Disclosed in the reconciliation of fiscal 2025 guidance midpoints.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "weighted_average_shares",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 58175000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 EPS guidance assumes 58.175 million weighted average shares outstanding.",
+        "extraction_type": "calculated",
+        "source_accession": "0001260221-25-000049",
+        "source_text": "•Earnings per share is expected to be in the range of $32.39 to $33.21 per share based upon weighted average shares outstanding of 58.175 million shares, compared with $25.62 per share in fiscal 2024, which is an increase of 28.0% at the midpoint;",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 58150000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Fiscal 2025 EPS guidance assumes 58.15 million weighted average shares outstanding.",
+        "extraction_type": "calculated",
+        "source_accession": "0001260221-25-000024",
+        "source_text": "•Earnings per share is expected to be in the range of $32.27 to $34.19 per share based upon weighted average shares outstanding of 58.15 million shares, compared with $25.62 per share in fiscal 2024, which is an increase of 29.7% at the midpoint;",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Share counts printed in millions were converted to absolute counts because the schema has no scaled count unit.",
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001260221-25-000049",
+    "sec_filing_date": "2025-08-05",
+    "sec_acceptance_utc": "2025-08-05T11:18:49+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

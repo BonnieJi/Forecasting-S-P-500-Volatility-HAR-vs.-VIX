@@ -1,0 +1,929 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001437749-24-014156",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 457.9,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue was $457.9 million for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 480.0,
+        "high": 500.0,
+        "unit": "million",
+        "currency": "USD",
+        "period": "second quarter ending June 30, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total revenue",
+        "source_text": "Revenue in the range of $480.0 million to $500.0 million.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.89,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted net income per share",
+        "source_text": "GAAP net income was $92.5 million and $1.89 per diluted share for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 2.81,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended March 31, 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted net income per share",
+        "source_text": "Non-GAAP net income (1) was $137.5 million and $2.81 per diluted share for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 55.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP gross margin",
+        "source_text": "GAAP gross margin was 55.1% for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 55.7,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended March 31, 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP gross margin",
+        "source_text": "Non-GAAP gross margin (1) was 55.7% for the quarter ended March 31, 2024",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -0.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "GAAP gross margin versus Q4'23",
+        "source_text": "Gross Margin | 55.1% | 55.3% | 57.4% | Down 0.2 pts | Down 2.3 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -2.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "GAAP gross margin versus Q1'23",
+        "source_text": "Gross Margin | 55.1% | 55.3% | 57.4% | Down 0.2 pts | Down 2.3 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "Non-GAAP gross margin versus Q4'23; printed as flat",
+        "source_text": "Gross Margin | 55.7% | 55.7% | 57.7% | Flat | Down 2.0 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -2.0,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Non-GAAP gross margin versus Q1'23",
+        "source_text": "Gross Margin | 55.7% | 55.7% | 57.7% | Flat | Down 2.0 pts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 20.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "GAAP operating margin",
+        "source_text": "Operating Margin | 20.9% | 24.1% | 27.6% | Down 3.2 pts | Down 6.7 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 33.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP operating margin",
+        "source_text": "Operating Margin | 33.1% | 34.4% | 36.4% | Down 1.3 pts | Down 3.3 pts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -3.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "GAAP operating margin versus Q4'23",
+        "source_text": "Operating Margin | 20.9% | 24.1% | 27.6% | Down 3.2 pts | Down 6.7 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -6.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "GAAP operating margin versus Q1'23",
+        "source_text": "Operating Margin | 20.9% | 24.1% | 27.6% | Down 3.2 pts | Down 6.7 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -1.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "Non-GAAP operating margin versus Q4'23",
+        "source_text": "Operating Margin | 33.1% | 34.4% | 36.4% | Down 1.3 pts | Down 3.3 pts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -3.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'24",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Non-GAAP operating margin versus Q1'23",
+        "source_text": "Operating Margin | 33.1% | 34.4% | 36.4% | Down 1.3 pts | Down 3.3 pts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 480.0,
+        "high": 500.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Revenue in the range of $480.0 million to $500.0 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "The following are MPS’s financial targets for the second quarter ending June 30, 2024: ... ● | Revenue in the range of $480.0 million to $500.0 million.",
+        "midpoint": {
+          "value": 490.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 55.1,
+        "high": 55.7,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "GAAP gross margin between 55.1% and 55.7%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "The following are MPS’s financial targets for the second quarter ending June 30, 2024: ... ● | GAAP gross margin between 55.1% and 55.7% . Non-GAAP gross margin (1) between 55.4% and 56.0% , which excludes the impact from stock-based compensation and related expenses as well as the impact from amortization of acquisition-related intangible assets.",
+        "midpoint": {
+          "value": 55.400000000000006,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 55.4,
+        "high": 56.0,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Non-GAAP gross margin between 55.4% and 56.0%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "The following are MPS’s financial targets for the second quarter ending June 30, 2024: ... ● | GAAP gross margin between 55.1% and 55.7% . Non-GAAP gross margin (1) between 55.4% and 56.0% , which excludes the impact from stock-based compensation and related expenses as well as the impact from amortization of acquisition-related intangible assets.",
+        "midpoint": {
+          "value": 55.7,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 147.9,
+        "high": 151.9,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "GAAP operating expenses between $147.9 million and $151.9 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "The following are MPS’s financial targets for the second quarter ending June 30, 2024: ... ● | GAAP operating expenses between $147.9 million and $151.9 million. Non-GAAP operating expenses (1) between $106.1 million and $108.1 million, which excludes estimated stock-based compensation and related expenses in the range of $41.8 million to $43.8 million.",
+        "midpoint": {
+          "value": 149.9,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 106.1,
+        "high": 108.1,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Non-GAAP operating expenses between $106.1 million and $108.1 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "The following are MPS’s financial targets for the second quarter ending June 30, 2024: ... ● | GAAP operating expenses between $147.9 million and $151.9 million. Non-GAAP operating expenses (1) between $106.1 million and $108.1 million, which excludes estimated stock-based compensation and related expenses in the range of $41.8 million to $43.8 million.",
+        "midpoint": {
+          "value": 107.1,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_stock_based_compensation",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 41.8,
+        "high": 43.8,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Estimated stock-based compensation and related expenses included in operating expenses of $41.8 million to $43.8 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "The following are MPS’s financial targets for the second quarter ending June 30, 2024: ... ● | GAAP operating expenses between $147.9 million and $151.9 million. Non-GAAP operating expenses (1) between $106.1 million and $108.1 million, which excludes estimated stock-based compensation and related expenses in the range of $41.8 million to $43.8 million.",
+        "midpoint": {
+          "value": 42.8,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "stock_based_compensation",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 43.2,
+        "high": 45.2,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Total stock-based compensation and related expenses of $43.2 million to $45.2 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "The following are MPS’s financial targets for the second quarter ending June 30, 2024: ... ● | Total stock-based compensation and related expenses of $43.2 million to $45.2 million.",
+        "midpoint": {
+          "value": 44.2,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "cost_of_goods_sold_stock_based_compensation",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1.4,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Approximately $1.4 million of stock-based compensation and related expenses would be charged to cost of goods sold.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "For the second quarter of 2024 ending June 30, we are forecasting: ... • | Total stock-based compensation and related expenses in the range of $43.2 million to $45.2 million including approximately $1.4 million that would be charged to cost of goods sold.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "other_income_before_foreign_exchange",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 5.3,
+        "high": 5.7,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Other income of $5.3 million to $5.7 million before foreign exchange gains or losses.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "The following are MPS’s financial targets for the second quarter ending June 30, 2024: ... ● | Other income of $5.3 million to $5.7 million before foreign exchange gains or losses.",
+        "midpoint": {
+          "value": 5.5,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 12.5,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "exact",
+        "statement": "Non-GAAP tax rate of 12.5% for 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "● | Non-GAAP tax rate of 12.5% for 2024.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_shares",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2024",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 48800000,
+        "high": 49200000,
+        "value": null,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Fully diluted shares outstanding between 48.8 million and 49.2 million.",
+        "extraction_type": "calculated",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "The following are MPS’s financial targets for the second quarter ending June 30, 2024: ... ● | Fully diluted shares outstanding between 48.8 million and 49.2 million.",
+        "midpoint": {
+          "value": 49000000.0,
+          "unit": "count",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share counts were converted from millions of shares to a count because the million unit requires a currency.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "business_conditions",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "H2 fiscal 2024",
+      "period_type": "half_year",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "MPS remains cautious about business conditions in the second half of 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0001437749-24-014156",
+        "source_text": "we continue to be cautious about second half 2024 business conditions.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The earlier filing expressed caution about near-term business conditions without specifying the second half of 2024.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001437749-24-014156",
+    "sec_filing_date": "2024-05-01",
+    "sec_acceptance_utc": "2024-05-01T20:01:38+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

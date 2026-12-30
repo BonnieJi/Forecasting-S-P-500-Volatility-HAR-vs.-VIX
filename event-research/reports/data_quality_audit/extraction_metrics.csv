@@ -1,0 +1,27 @@
+scope,measure,numerator,denominator,value,wilson_95_low,wilson_95_high,definition
+40 filings,normalized quotation match,459.0,459,1.0,0.9917002706920811,1.0000000000000002,"Numerical facts whose quotation is found after normalizing case, spacing and punctuation."
+40 filings,literal quotation match,459.0,459,1.0,0.9917002706920811,1.0000000000000002,Numerical facts whose quotation pieces occur literally; ellipsis-separated pieces are checked individually.
+40 filings,SEC XBRL agreement,129.0,129,1.0,0.9710823800431216,1.0,Agreement among numerical facts with comparable SEC data.
+40 filings,numerical precision,459.0,459,1.0,0.9917002706920811,1.0000000000000002,Share without a material numerical error. Minor and uncertain cases remain in the numerator.
+40 filings,strict numerical precision,448.0,459,0.9760348583877996,0.9576012355365775,0.9865665603075171,"Share with no material, minor or uncertain issue recorded."
+40 filings,guidance accuracy under original prompt,36.0,40,0.9,0.7694822477247771,0.9604204713173936,Filings whose guidance label follows the original single-filing prompt.
+40 filings,guidance agreement with historical reference,21.0,40,0.525,0.3749736210669248,0.670645298873211,Filings whose guidance label matches the historical comparison requested for this audit.
+5 complete filings,numerical precision,31.0,31,1.0,0.889744604539564,1.0,Extracted numerical facts without a material error.
+5 complete filings,recall within extraction schema,34.0,39,0.8717948717948718,0.7329425662025455,0.9439718246302862,Fully captured reference facts divided by reference facts covered by the extraction schema.
+5 complete filings,recall of all material facts,35.0,187,0.18716577540106952,0.13776739286374406,0.2491582745305309,Fully captured reference facts divided by all material facts identified in the requested topics.
+5 complete filings,partial-credit recall of all material facts,41.0,187,0.2192513368983957,,,Captured facts count as one and partial facts as one half.
+BA 2024-10-11,recall within extraction schema,2.0,2,1.0,0.34238022750665303,1.0,Fully captured reference facts divided by reference facts covered by the extraction schema.
+BA 2024-10-11,recall of all material facts,2.0,23,0.08695652173913043,0.024180004484220363,0.26795981075743663,Fully captured reference facts divided by all material facts identified in the requested topics.
+BA 2024-10-11,partial-credit recall of all material facts,5.0,23,0.21739130434782608,,,Captured facts count as one and partial facts as one half.
+GOOGL 2026-02-04,recall within extraction schema,6.0,6,1.0,0.6096657120978346,1.0,Fully captured reference facts divided by reference facts covered by the extraction schema.
+GOOGL 2026-02-04,recall of all material facts,7.0,55,0.12727272727272726,0.06304210427364634,0.24017027655909076,Fully captured reference facts divided by all material facts identified in the requested topics.
+GOOGL 2026-02-04,partial-credit recall of all material facts,7.5,55,0.13636363636363635,,,Captured facts count as one and partial facts as one half.
+LHX 2024-10-24,recall within extraction schema,10.0,12,0.8333333333333334,0.5519691377470266,0.9530348578161463,Fully captured reference facts divided by reference facts covered by the extraction schema.
+LHX 2024-10-24,recall of all material facts,10.0,61,0.16393442622950818,0.09156011605679612,0.2761283853173453,Fully captured reference facts divided by all material facts identified in the requested topics.
+LHX 2024-10-24,partial-credit recall of all material facts,11.0,61,0.18032786885245902,,,Captured facts count as one and partial facts as one half.
+MRVL 2025-05-06,recall within extraction schema,3.0,3,1.0,0.4385029682449546,1.0,Fully captured reference facts divided by reference facts covered by the extraction schema.
+MRVL 2025-05-06,recall of all material facts,3.0,6,0.5,0.1876163064826506,0.8123836935173494,Fully captured reference facts divided by all material facts identified in the requested topics.
+MRVL 2025-05-06,partial-credit recall of all material facts,3.0,6,0.5,,,Captured facts count as one and partial facts as one half.
+SMCI 2026-05-05,recall within extraction schema,13.0,16,0.8125,0.5699111903802586,0.9340840092857187,Fully captured reference facts divided by reference facts covered by the extraction schema.
+SMCI 2026-05-05,recall of all material facts,13.0,42,0.30952380952380953,0.19071102858794878,0.4602599393608908,Fully captured reference facts divided by all material facts identified in the requested topics.
+SMCI 2026-05-05,partial-credit recall of all material facts,14.5,42,0.34523809523809523,,,Captured facts count as one and partial facts as one half.

@@ -1,0 +1,924 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001133421-25-000022",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 9468,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total sales",
+        "source_text": "Total sales | 9,468 | 10,133 | (7%)",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 42000,
+        "high": 42500,
+        "unit": "million",
+        "currency": "USD",
+        "period": "full year 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Sales guidance as of 4/22/2025, reaffirmed",
+        "source_text": "2025 Guidance ... Sales | $42,000 — $42,500",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 3.32,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted; includes a B-21 loss provision of $2.74 per diluted share",
+        "source_text": "First quarter 2025 net earnings totaled $481 million, or $3.32 per diluted share",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 24.95,
+        "high": 25.35,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "full year 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "MTM-adjusted EPS (diluted), as of 4/22/2025",
+        "source_text": "2025 Guidance ... MTM-adjusted EPS 1 | $24.95 — $25.35",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 6.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total operating margin rate",
+        "source_text": "Operating margin rate | 6.1% | 10.6% | (450) bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 6.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Segment operating margin rate, all four segments combined; excludes FAS pension service expense and unallocated corporate items",
+        "source_text": "Segment operating margin rate 1 | 6.0% | 10.9% | (490) bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -450,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Total operating margin rate",
+        "source_text": "Operating margin rate | 6.1% | 10.6% | (450) bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -490,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter 2025",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Segment operating margin rate, all four segments combined",
+        "source_text": "Segment operating margin rate 1 | 6.0% | 10.9% | (490) bps",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": [
+      {
+        "value": 4.6,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for restricted programs (group of programs, not one contract)",
+        "source_text": "Significant first quarter new awards include $4.6 billion for restricted programs",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.1,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for F-35 programs",
+        "source_text": "Significant first quarter new awards include ... $1.1 billion for F-35 programs",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.5,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for the Integrated Battle Command System (IBCS) program",
+        "source_text": "Significant first quarter new awards include ... $0.5 billion for the Integrated Battle Command System (IBCS) program",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.3,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for Triton",
+        "source_text": "Significant first quarter new awards include ... $0.3 billion for Triton",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.3,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "New awards for E-2",
+        "source_text": "Significant first quarter new awards include ... $0.3 billion for E-2",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog": [
+      {
+        "value": 92797,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "March 31, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Total backlog, funded ($39,942 million) plus unfunded ($52,855 million)",
+        "source_text": "Total backlog | $39,942 | $52,855 | $92,797 | $91,468 | 1%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "March 31, 2025",
+        "basis": null,
+        "comparison": "qoq",
+        "description": "Change in total backlog from December 31, 2024",
+        "source_text": "Total backlog | $39,942 | $52,855 | $92,797 | $91,468 | 1%",
+        "extraction_type": "explicit"
+      }
+    ]
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 42000.0,
+        "high": 42500.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2025 Sales guidance: $42,000 — $42,500 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Guidance ... ($ in millions, except per share amounts) | As of 4/22/2025 ... Sales | $42,000 — $42,500",
+        "midpoint": {
+          "value": 42250.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 42000.0,
+        "high": 42500.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2025 Sales guidance: $42,000 — $42,500 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Guidance ... ($ in millions, except per share amounts) | As of 1/30/2025 ... Sales | $42,000 — $42,500",
+        "midpoint": {
+          "value": 42250.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming 2025 guidance for sales and free cash flow1"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "segment_operating_income",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 4200.0,
+        "high": 4350.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2025 Segment operating income guidance: $4,200 — $4,350 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Guidance ... ($ in millions, except per share amounts) | As of 4/22/2025 ... Segment operating income 1 | $4,200 — $4,350",
+        "midpoint": {
+          "value": 4275.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 4650.0,
+        "high": 4800.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2025 Segment operating income guidance: $4,650 — $4,800 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Guidance ... ($ in millions, except per share amounts) | As of 1/30/2025 ... Segment operating income 1 | $4,650 — $4,800",
+        "midpoint": {
+          "value": 4725.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The current filing lists the prior range without explicitly describing the change in words.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -450.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "mtm_adjusted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 24.95,
+        "high": 25.35,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2025 MTM-adjusted EPS guidance: $24.95 — $25.35 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Guidance ... ($ in millions, except per share amounts) | As of 4/22/2025 ... MTM-adjusted EPS 1 | $24.95 — $25.35",
+        "midpoint": {
+          "value": 25.15,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 27.85,
+        "high": 28.25,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2025 MTM-adjusted EPS guidance: $27.85 — $28.25 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Guidance ... ($ in millions, except per share amounts) | As of 1/30/2025 ... MTM-adjusted EPS 1 | $27.85 — $28.25",
+        "midpoint": {
+          "value": 28.05,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The current filing lists the prior range without explicitly describing the change in words.",
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": -2.900000000000002,
+        "unit": "per_share",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "free_cash_flow",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 2850.0,
+        "high": 3250.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2025 Free cash flow guidance: $2,850 — $3,250 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Guidance ... ($ in millions, except per share amounts) | As of 4/22/2025 ... Free cash flow 1 | $2,850 — $3,250",
+        "midpoint": {
+          "value": 3050.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 2850.0,
+        "high": 3250.0,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "exact",
+        "statement": "2025 Free cash flow guidance: $2,850 — $3,250 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Guidance ... ($ in millions, except per share amounts) | As of 1/30/2025 ... Free cash flow 1 | $2,850 — $3,250",
+        "midpoint": {
+          "value": 3050.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirming 2025 guidance for sales and free cash flow1"
+      },
+      "notes": null,
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Aeronautics Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Aeronautics Systems sales expected to be Low $13 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Segment Guidance ... As of 4/22/2025 ... Sales ($B) | OM Rate % ... Aeronautics Systems | Low $13 | Low to Mid 6%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Aeronautics Systems sales expected to be Low $13 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Segment Guidance ... As of 1/30/2025 ... Sales ($B) | OM Rate % ... Aeronautics Systems | Low $13 | Mid to High 9%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Aeronautics Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Aeronautics Systems operating margin rate expected to be Low to Mid 6%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Segment Guidance ... As of 4/22/2025 ... Sales ($B) | OM Rate % ... Aeronautics Systems | Low $13 | Low to Mid 6%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Aeronautics Systems operating margin rate expected to be Mid to High 9%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Segment Guidance ... As of 1/30/2025 ... Sales ($B) | OM Rate % ... Aeronautics Systems | Low $13 | Mid to High 9%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Defense Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Defense Systems sales expected to be Low $8 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Segment Guidance ... As of 4/22/2025 ... Sales ($B) | OM Rate % ... Defense Systems | Low $8 | Mid to High 9%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Defense Systems sales expected to be Low $8 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Segment Guidance ... As of 1/30/2025 ... Sales ($B) | OM Rate % ... Defense Systems | Low $8 | Mid to High 9%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Defense Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Defense Systems operating margin rate expected to be Mid to High 9%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Segment Guidance ... As of 4/22/2025 ... Sales ($B) | OM Rate % ... Defense Systems | Low $8 | Mid to High 9%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Defense Systems operating margin rate expected to be Mid to High 9%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Segment Guidance ... As of 1/30/2025 ... Sales ($B) | OM Rate % ... Defense Systems | Low $8 | Mid to High 9%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Mission Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 12,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "2025 Mission Systems sales expected to be ~$12 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Segment Guidance ... As of 4/22/2025 ... Sales ($B) | OM Rate % ... Mission Systems | ~$12 | Mid 14%",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 12,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "2025 Mission Systems sales expected to be ~$12 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Segment Guidance ... As of 1/30/2025 ... Sales ($B) | OM Rate % ... Mission Systems | ~$12 | Mid 14%",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Mission Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Mission Systems operating margin rate expected to be Mid 14%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Segment Guidance ... As of 4/22/2025 ... Sales ($B) | OM Rate % ... Mission Systems | ~$12 | Mid 14%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Mission Systems operating margin rate expected to be Mid 14%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Segment Guidance ... As of 1/30/2025 ... Sales ($B) | OM Rate % ... Mission Systems | ~$12 | Mid 14%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Space Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 11,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "2025 Space Systems sales expected to be ~$11 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Segment Guidance ... As of 4/22/2025 ... Sales ($B) | OM Rate % ... Space Systems | ~$11 | High 10%",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 11,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "2025 Space Systems sales expected to be ~$11 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Segment Guidance ... As of 1/30/2025 ... Sales ($B) | OM Rate % ... Space Systems | ~$11 | High 10%",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "Space Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2025",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Space Systems operating margin rate expected to be High 10%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000022",
+        "source_text": "2025 Segment Guidance ... As of 4/22/2025 ... Sales ($B) | OM Rate % ... Space Systems | ~$11 | High 10%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "2025 Space Systems operating margin rate expected to be High 10%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001133421-25-000005",
+        "source_text": "2025 Segment Guidance ... As of 1/30/2025 ... Sales ($B) | OM Rate % ... Space Systems | ~$11 | High 10%",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001133421-25-000022",
+    "sec_filing_date": "2025-04-22",
+    "sec_acceptance_utc": "2025-04-22T10:45:19+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

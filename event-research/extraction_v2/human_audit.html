@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human extraction audit</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,sans-serif;color:#1d2430;background:#f5f6f8}
+header{background:#17243a;color:white;padding:14px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header h1{font-size:19px;margin:0 auto 0 0}
+header a{color:white}
+.filters{padding:12px 20px;display:flex;gap:10px;flex-wrap:wrap;background:white;border-bottom:1px solid #d8dde5}
+main{display:grid;grid-template-columns:320px minmax(0,1fr);gap:16px;padding:16px 20px}
+#list{background:white;border:1px solid #d8dde5;border-radius:8px;height:calc(100vh - 180px);overflow:auto}
+.entry{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #e5e8ee;border-radius:0;background:white;padding:10px}
+.entry.active{background:#e7efff}
+.entry small{display:block;color:#526071}
+section{background:white;border:1px solid #d8dde5;border-radius:8px;padding:16px;margin-bottom:14px}
+h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}
+dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:7px 12px;margin:0}
+dt{font-weight:600;color:#465267}dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f7f9;padding:12px;border-radius:6px;font:13px/1.5 ui-monospace,monospace}
+#full{max-height:520px;overflow:auto}
+button,select,input,textarea{font:inherit;padding:7px 9px;border:1px solid #b8c0cc;border-radius:5px}
+button{background:white;cursor:pointer}button.primary{background:#1f5fbf;color:white;border-color:#1f5fbf}
+button:disabled{opacity:.5;cursor:default}
+label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.wide{grid-column:1/-1}
+textarea{min-height:75px;resize:vertical}
+.badge{display:inline-block;padding:2px 9px;border-radius:12px;background:#e8ebf0;font-weight:600}
+.explicit{background:#dcefe3;color:#175c32}.calculated{background:#dce8fa;color:#174b91}.inferred{background:#fce8c8;color:#7a4800}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#message{min-height:22px;margin-top:8px}.error{color:#b42318}
+mark{background:#ffe58a}
+@media(max-width:800px){main{grid-template-columns:1fr;padding:10px}#list{height:220px}dl{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h1>Human extraction audit</h1>
+<span id="progress"></span>
+<label style="color:white">Reviewer<input id="reviewer" autocomplete="name" placeholder="Your name"></label>
+<a href="/api/download">Download working CSV</a>
+</header>
+<div class="filters">
+<label>Priority<select id="priority"><option value="">All priorities</option><option value="1">1 — All guidance directions</option><option value="2">2 — Five complete filings</option><option value="3">3 — Remaining records</option><option value="4">4 — Proposed extraction</option></select></label>
+<label>Filing<select id="filing"><option value="">All filings</option></select></label>
+<label>Extraction type<select id="type"><option value="">All types</option><option value="explicit">Explicit</option><option value="calculated">Calculated</option><option value="inferred">Inferred</option><option value="__none">Not specified / empty</option></select></label>
+<label>Status<select id="status"><option value="">All records</option><option value="pending">Pending</option><option value="done">Reviewed</option></select></label>
+<label>Search<input id="search" type="search" placeholder="Field, value or quotation"></label>
+</div>
+<main>
+<nav id="list" aria-label="Review records"></nav>
+<div>
+<section id="detail"><p>Select a record.</p></section>
+<section>
+<h3>Add a missed fact</h3>
+<div class="form">
+<label>Filing<select id="add-filing"></select></label>
+<label>Field<input id="add-field" placeholder="For example, demand"></label>
+<label class="wide">Missed fact<textarea id="add-fact"></textarea></label>
+<label class="wide">Supporting quotation<textarea id="add-quote"></textarea></label>
+<label class="wide">Reviewer notes<textarea id="add-note"></textarea></label>
+</div>
+<div class="actions"><button id="add">Add missed fact</button></div>
+<div id="add-message" role="status"></div>
+</section>
+</div>
+</main>
+<script>
+const token="__TOKEN__";
+const $=id=>document.getElementById(id);
+let rows=[],verdicts=[],selected=null,limit=100,sourceRequest=0;
+const editable=["verdict","correct_value","comment","reviewer","reviewed_at_utc"];
+const labels={correct:"Correct",incorrect_value:"Incorrect value",incorrect_unit:"Incorrect unit",incorrect_period:"Incorrect period",incorrect_interpretation:"Incorrect interpretation",unsupported:"Unsupported",missed_fact:"Missed fact",uncertain:"Uncertain"};
+
+function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
+function option(select,value,text){const o=el("option",text);o.value=value;select.appendChild(o);}
+async function api(url,data){
+ const r=await fetch(url,data===undefined?{}:{method:"POST",headers:{"Content-Type":"application/json","X-Review-Token":token},body:JSON.stringify(data)});
+ const d=await r.json();if(!r.ok)throw new Error(d.error||"Request failed");return d;
+}
+function current(){return rows.find(r=>r.review_id===selected);}
+function filtered(){
+ const p=$("priority").value,f=$("filing").value,t=$("type").value,s=$("status").value,q=$("search").value.toLowerCase();
+ return rows.filter(r=>(!p||r.priority===p)&&(!f||r.accession===f)&&(!t||(t==="__none"?!r.extraction_type:r.extraction_type===t))&&(!s||(s==="pending"?!r.verdict:!!r.verdict))&&(!q||[r.ticker,r.field,r.extracted,r.source_text,r.description,r.accession].join(" ").toLowerCase().includes(q)));
+}
+function dirty(){
+ const r=current();if(!r||!$("verdict"))return false;
+ return $("verdict").value!==r.verdict||$("correct").value!==r.correct_value||$("comment").value!==r.comment;
+}
+function discard(){return !dirty()||confirm("Discard unsaved changes to this record?");}
+function progress(s){$("progress").textContent=`${s.reviewed} of ${s.total} reviewed`;}
+function renderList(){
+ const list=$("list");list.replaceChildren();const f=filtered();
+ list.appendChild(el("div",`${f.length} matching records`,"entry"));
+ for(const r of f.slice(0,limit)){
+  const b=el("button",undefined,"entry"+(r.review_id===selected?" active":""));
+  b.appendChild(el("strong",`${r.ticker} ${r.filing_date} · ${r.field}`));
+  b.appendChild(el("small",r.extracted||r.description||"(empty)"));
+  b.appendChild(el("small",`Priority ${r.priority} · ${r.extraction_type||"type not specified"} · ${r.verdict?labels[r.verdict]||r.verdict:"Pending"}`));
+  b.onclick=()=>{if(r.review_id!==selected&&discard())select(r.review_id);};
+  list.appendChild(b);
+ }
+ if(f.length>limit){const b=el("button","Show more records","entry");b.onclick=()=>{limit+=100;renderList();};list.appendChild(b);}
+}
+function pair(dl,k,v){if(v===undefined||v===null||v==="")return;dl.appendChild(el("dt",k));const d=el("dd");if(v instanceof Node)d.appendChild(v);else d.textContent=v;dl.appendChild(d);}
+function highlight(target,text,quote){
+ target.replaceChildren();
+ const pieces=(quote||"").split(/\s*(?:\.\.\.|…)\s*/).map(x=>x.trim()).filter(Boolean);
+ let ranges=[];
+ for(const p of pieces){
+   // Match despite differences in whitespace and line breaks.
+   const pattern=p.split(/\s+/).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("\\s+");
+   const m=new RegExp(pattern,"i").exec(text);if(m)ranges.push([m.index,m.index+m[0].length]);
+ }
+ ranges.sort((a,b)=>a[0]-b[0]);let pos=0;
+ for(const [a,b] of ranges){if(a<pos)continue;target.appendChild(document.createTextNode(text.slice(pos,a)));target.appendChild(el("mark",text.slice(a,b)));pos=b;}
+ target.appendChild(document.createTextNode(text.slice(pos)));
+}
+async function loadSource(path,quote){
+ const req=++sourceRequest;
+ try{const d=await api("/api/source?path="+encodeURIComponent(path));if(req!==sourceRequest)return;
+ const pre=$("full");highlight(pre,d.text,quote);pre.scrollTop=0;const mark=pre.querySelector("mark");
+ if(mark)pre.scrollTop=Math.max(0,mark.offsetTop-pre.offsetTop-80);
+ }catch(e){$("message").textContent=e.message;}
+}
+function select(id){
+ selected=id;const r=current();renderList();const box=$("detail");box.replaceChildren();
+ if(!r){box.appendChild(el("p","Select a record."));return;}
+ $("add-filing").value=r.accession;
+ box.appendChild(el("h2",`${r.ticker} · ${r.filing_date} · ${r.field}`));
+ const dl=el("dl");
+ pair(dl,"Accession",r.accession);pair(dl,"Priority",`${r.priority} — ${r.priority_reason}`);
+ pair(dl,"Field",r.field+(r.item!==""?` [${r.item}]`:""));
+ pair(dl,"Extracted value",r.extracted||"(no extracted value)");
+ const badge=el("span",r.extraction_type||"Not specified", "badge "+(r.extraction_type||""));pair(dl,"Extraction type",badge);
+ pair(dl,"Unit / currency",[r.unit,r.currency].filter(Boolean).join(" / "));
+ pair(dl,"Period",r.period);pair(dl,"Actual or guidance",r.actual_or_guidance);
+ pair(dl,"Accounting basis",r.basis);pair(dl,"Comparison",r.comparison);
+ pair(dl,"Description",r.description);pair(dl,"Supporting quotation",r.source_text||"(none)");
+ pair(dl,"Automated check",r.machine_check);pair(dl,"SEC data check",r.sec_check);
+ pair(dl,"Filing notes",r.filing_notes);
+ const link=el("a","Open SEC filing");link.href=r.sec_link;link.target="_blank";link.rel="noopener noreferrer";pair(dl,"SEC",link);
+ box.appendChild(dl);
+ const h=el("h3","Context around quotation");h.style.marginTop="16px";box.appendChild(h);
+ const c=el("pre");if(r.source_context)highlight(c,r.source_context,r.source_text);else c.textContent="No quotation context. Read the full filing below.";box.appendChild(c);
+
+ const review=el("div");review.style.marginTop="18px";review.appendChild(el("h3","Your review"));
+ const form=el("div",undefined,"form");
+ function field(label,id,control,wide){const l=el("label",label,wide?"wide":"");control.id=id;l.appendChild(control);form.appendChild(l);return control;}
+ const v=field("Verdict","verdict",el("select"));option(v,"","Pending — no verdict");for(const x of verdicts)option(v,x,labels[x]||x);v.value=r.verdict;
+ const correct=field("Correct value","correct",el("input"));correct.value=r.correct_value;
+ const note=field("Reviewer notes","comment",el("textarea"),true);note.value=r.comment;
+ review.appendChild(form);
+ if(r.reviewer)review.appendChild(el("p",`Last saved by ${r.reviewer} at ${r.reviewed_at_utc}`));
+ const actions=el("div",undefined,"actions");
+ const save=el("button","Save","primary"),next=el("button","Save and next");
+ const prev=el("button","Previous record"),skip=el("button","Next record");
+ actions.append(save,next,prev,skip);review.appendChild(actions);
+ const msg=el("div",undefined);msg.id="message";msg.setAttribute("role","status");review.appendChild(msg);box.appendChild(review);
+
+ const source=el("h3","Source filing");source.style.marginTop="20px";box.appendChild(source);
+ const chooser=el("select");chooser.id="source-choice";chooser.setAttribute("aria-label","Source document");
+ option(chooser,r.source_filing,"Current filing — "+r.source_filing);
+ for(const p of (r.previous_filings||"").split(";").filter(Boolean))chooser.appendChild(new Option("Earlier filing — "+p,p));
+ chooser.onchange=()=>loadSource(chooser.value,chooser.value===r.source_filing?r.source_text:"");
+ box.appendChild(chooser);const full=el("pre");full.id="full";box.appendChild(full);loadSource(r.source_filing,r.source_text);
+
+ function move(step){const f=filtered();const i=f.findIndex(x=>x.review_id===id);let target;
+  if(i>=0)target=f[i+step];else target=f[0];
+  if(target)select(target.review_id);else $("message").textContent="No further record in this filtered list.";
+ }
+ async function submit(advance){
+  const f=filtered(),i=f.findIndex(x=>x.review_id===id);
+  const following=i>=0?f[i+1]:null;
+  try{
+   const expected={};for(const k of editable)expected[k]=r[k];
+   const d=await api("/api/save",{review_id:id,expected,values:{verdict:v.value,correct_value:correct.value,comment:note.value,reviewer:$("reviewer").value}});
+   rows[rows.findIndex(x=>x.review_id===id)]=d.row;progress(d.summary);
+   if(advance&&following)select(following.review_id);else{select(id);$("message").textContent="Saved.";}
+  }catch(e){$("message").textContent=e.message;$("message").className="error";}
+ }
+ save.onclick=()=>submit(false);next.onclick=()=>submit(true);
+ prev.onclick=()=>{if(discard())move(-1);};skip.onclick=()=>{if(discard())move(1);};
+}
+async function init(){
+ const d=await api("/api/rows");rows=d.rows;
+ // The CSV escapes leading formula characters for spreadsheets; hide that escape only in the display.
+ for(const r of rows)for(const k of ["extracted","source_text","description"])if(/^'[=+\-@]/.test(r[k]||""))r[k]=r[k].slice(1);verdicts=d.verdicts;progress(d.summary);
+ for(const [a,f] of Object.entries(d.filings)){const t=`${f.ticker} ${f.filing_date} (${a})`;option($("filing"),a,t);option($("add-filing"),a,t);}
+ for(const id of ["priority","filing","type","status","search"])$(id).addEventListener("input",()=>{limit=100;renderList();});
+ if(rows.length)select(rows[0].review_id);
+}
+$("add").onclick=async()=>{
+ try{
+  if(dirty())throw new Error("Save or discard changes to the current record first.");
+  const d=await api("/api/add",{accession:$("add-filing").value,field:$("add-field").value,correct_value:$("add-fact").value,source_text:$("add-quote").value,comment:$("add-note").value,reviewer:$("reviewer").value});
+  rows.push(d.row);progress(d.summary);
+  for(const id of ["add-field","add-fact","add-quote","add-note"])$(id).value="";
+  $("add-message").className="";$("add-message").textContent="Added missed fact.";select(d.row.review_id);
+ }catch(e){$("add-message").className="error";$("add-message").textContent=e.message;}
+};
+window.addEventListener("beforeunload",e=>{if(dirty()){e.preventDefault();e.returnValue="";}});
+init().catch(e=>{$("detail").textContent=e.message;});
+</script>
+</body>
+</html>

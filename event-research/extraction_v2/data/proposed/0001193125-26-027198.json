@@ -1,0 +1,154 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001193125-26-027198",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 81.3,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "quarter ended December 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Revenue was $81.3 billion and increased 17% (up 15% in constant currency)",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": [
+      {
+        "value": 5.16,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended December 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "Diluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 4.14,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "quarter ended December 31, 2025",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted EPS excluding the impact from investments in OpenAI",
+        "source_text": "Diluted earnings per share on a GAAP basis was $5.16 and increased 60%, and on a non-GAAP basis was $4.14 and increased 24% (up 21% in constant currency)",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 68.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended December 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "55,295 / 81,273",
+        "source_text": "Total revenue | 81,273 | 69,632 | 158,946 | 135,217 ... Gross margin | 55,295 | 47,833 | 108,925 | 93,319",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": -0.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended December 31, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "55,295 / 81,273 less 47,833 / 69,632",
+        "source_text": "Total revenue | 81,273 | 69,632 | 158,946 | 135,217 ... Gross margin | 55,295 | 47,833 | 108,925 | 93,319",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 47.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended December 31, 2025",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "38,275 / 81,273",
+        "source_text": "Total revenue | 81,273 | 69,632 | 158,946 | 135,217 ... Operating income | 38,275 | 31,653 | 76,236 | 62,205",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 1.6,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "quarter ended December 31, 2025",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "38,275 / 81,273 less 31,653 / 69,632",
+        "source_text": "Total revenue | 81,273 | 69,632 | 158,946 | 135,217 ... Operating income | 38,275 | 31,653 | 76,236 | 62,205",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": [
+      {
+        "value": 625,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "quarter ended December 31, 2025",
+        "basis": null,
+        "comparison": null,
+        "description": "Commercial remaining performance obligation, as the filing calls it; not total-company backlog",
+        "source_text": "commercial remaining performance obligation increased 110% to $625 billion.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "backlog_change": [
+      {
+        "value": 110,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "quarter ended December 31, 2025",
+        "basis": null,
+        "comparison": "yoy",
+        "description": "Change in commercial remaining performance obligation",
+        "source_text": "commercial remaining performance obligation increased 110% to $625 billion.",
+        "extraction_type": "explicit"
+      }
+    ]
+  },
+  "guidance": [],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001193125-26-027198",
+    "sec_filing_date": "2026-01-28",
+    "sec_acceptance_utc": "2026-01-28T21:04:38+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

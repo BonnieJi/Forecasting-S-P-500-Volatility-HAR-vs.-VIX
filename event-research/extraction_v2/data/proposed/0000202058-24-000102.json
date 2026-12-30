@@ -1,0 +1,1364 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000202058-24-000102",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 5211,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "first quarter 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Total company revenue",
+        "source_text": "Revenue | $5,211 | $4,471 | 17% | $20.8B - $21.3B | $20.7B - $21.3B",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": null,
+        "low": 20.8,
+        "high": 21.3,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Current full year 2024 guidance",
+        "source_text": "Revenue | $5,211 | $4,471 | 17% | $20.8B - $21.3B | $20.7B - $21.3B",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 1.48,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "reported first quarter 2024 net income attributable to L3Harris of $283 million, or diluted earnings per share (EPS) of $1.48, on first quarter revenue of $5.2 billion.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 3.06,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted EPS",
+        "source_text": "First quarter 2024 non-GAAP1 net income attributable to L3Harris was $584 million, or non-GAAP1 diluted EPS of $3.06.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": null,
+        "low": 12.7,
+        "high": 13.05,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Current full year 2024 non-GAAP EPS guidance",
+        "source_text": "2024 non-GAAP EPS guidance range increases from $12.40 - $12.80 to $12.70 - $13.05*",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": [
+      {
+        "value": 7.3,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter 2024",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Operating margin",
+        "source_text": "Operating margin of 7.3%; Adjusted segment operating margin1 of 15.1%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 15.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter 2024",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Adjusted segment operating margin, consolidated",
+        "source_text": "Operating margin of 7.3%; Adjusted segment operating margin1 of 15.1%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -150,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter 2024",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "Change in operating margin",
+        "source_text": "Operating margin | 7.3% | 8.8% | (150) bps",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 80,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "first quarter 2024",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Change in adjusted segment operating margin",
+        "source_text": "Adjusted segment operating margin 1 | 15.1% | 14.3% | 80 bps | > 15% | ~15%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 20.8,
+        "high": 21.3,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company GAAP revenue: $20.8 billion to $21.3 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUMMARY FINANCIAL RESULTS AND 2024 GUIDANCE ... First Quarter | 2024 Guidance* ... ($ millions, except per share data) | 2024 | 2023 | Change | Current | Prior ... Revenue | $5,211 | $4,471 | 17% | $20.8B - $21.3B | $20.7B - $21.3B",
+        "midpoint": {
+          "value": 21.05,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 20.7,
+        "high": 21.3,
+        "value": null,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company GAAP revenue: $20.7 billion to $21.3 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUMMARY FINANCIAL RESULTS AND 2024 GUIDANCE ... Fourth Quarter | Full Year | 2024* ... ($ millions, except per share data) | 2023 | 2022 | Change | 2023 | 2022 | Change | Guidance ... Revenue | $5,340 | $4,578 | 17% | $19,419 | $17,062 | 14% | $20.7B - $21.3B",
+        "midpoint": {
+          "value": 21.0,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "we are increasing 2024 profitability guidance, while reaffirming revenue and free cash flow commitments."
+      },
+      "notes": "The CEO described revenue commitments as reaffirmed, while the guidance table raises the lower end from $20.7 billion to $20.8 billion.",
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": 0.05000000000000071,
+        "unit": "billion",
+        "extraction_type": "calculated"
+      },
+      "range_change": "narrowed",
+      "conflicts": [
+        "Filing states reaffirmed; numerical comparison gives raised."
+      ]
+    },
+    {
+      "metric": "adjusted_segment_operating_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "lower_bound",
+        "low": 15,
+        "high": null,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "strict_inequality",
+        "statement": "fiscal 2024 company non-GAAP adjusted segment operating margin: more than 15%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUMMARY FINANCIAL RESULTS AND 2024 GUIDANCE ... First Quarter | 2024 Guidance* ... ($ millions, except per share data) | 2024 | 2023 | Change | Current | Prior ... Adjusted segment operating margin 1 | 15.1% | 14.3% | 80 bps | > 15% | ~15%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 15,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company non-GAAP adjusted segment operating margin: approximately 15%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUMMARY FINANCIAL RESULTS AND 2024 GUIDANCE ... Fourth Quarter | Full Year | 2024* ... ($ millions, except per share data) | 2023 | 2022 | Change | 2023 | 2022 | Change | Guidance ... Segment operating margin 1 | 15.1% | 14.6% | 50 bps | 14.8% | 15.4% | (60) bps | ~15%",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "2024 adjusted segment operating margin1 guidance increases from ~15% to >15%*"
+      },
+      "notes": "The January filing called this measure segment operating margin; the April filing identifies its prior guidance as approximately 15%.",
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 12.7,
+        "high": 13.05,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company non-GAAP diluted eps: $12.7 per share to $13.05 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUMMARY FINANCIAL RESULTS AND 2024 GUIDANCE ... First Quarter | 2024 Guidance* ... ($ millions, except per share data) | 2024 | 2023 | Change | Current | Prior ... Non-GAAP EPS 1 | $3.06 | $2.86 | 7% | $12.70 - $13.05 | $12.40 - $12.80",
+        "midpoint": {
+          "value": 12.875,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 12.4,
+        "high": 12.8,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company non-GAAP diluted eps: $12.4 per share to $12.8 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUMMARY FINANCIAL RESULTS AND 2024 GUIDANCE ... Fourth Quarter | Full Year | 2024* ... ($ millions, except per share data) | 2023 | 2022 | Change | 2023 | 2022 | Change | Guidance ... Non-GAAP EPS 1 | $3.35 | $3.27 | 2% | $12.36 | $12.90 | (4)% | $12.40 - $12.80",
+        "midpoint": {
+          "value": 12.600000000000001,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "2024 non-GAAP EPS guidance range increases from $12.40 - $12.80 to $12.70 - $13.05*"
+      },
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": 0.2749999999999986,
+        "unit": "per_share",
+        "extraction_type": "calculated"
+      },
+      "range_change": "narrowed",
+      "conflicts": []
+    },
+    {
+      "metric": "adjusted_free_cash_flow",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2.2,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company non-GAAP adjusted free cash flow: approximately $2.2 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUMMARY FINANCIAL RESULTS AND 2024 GUIDANCE ... First Quarter | 2024 Guidance* ... ($ millions, except per share data) | 2024 | 2023 | Change | Current | Prior ... Adjusted free cash flow 1 | $(156) | $315 | (150)% | ~$2.2B | ~$2.2B",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2.2,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company non-GAAP adjusted free cash flow: approximately $2.2 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUMMARY FINANCIAL RESULTS AND 2024 GUIDANCE ... Fourth Quarter | Full Year | 2024* ... ($ millions, except per share data) | 2023 | 2022 | Change | 2023 | 2022 | Change | Guidance ... Free cash flow 1 | $747 | $748 | —% | $2,009 | $2,029 | (1)% | ~$2.2B",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "we are increasing 2024 profitability guidance, while reaffirming revenue and free cash flow commitments."
+      },
+      "notes": "The January filing labeled this free cash flow. The April filing presents the same prior value under adjusted free cash flow. The January definition referred to merger, acquisition and divestiture-related expenses, whereas the April definition refers to merger, acquisition and severance cash.",
+      "direction": "reaffirmed",
+      "comparison_type": "explicit",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Space & Airborne Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 7000,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 Space & Airborne Systems GAAP revenue: approximately $7000 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "Space & Airborne Systems (SAS) ... First Quarter | 2024 Guidance ... ($ millions) | 2024 | 2023 | Change | Current | Prior ... Revenue | $1,751 | $1,655 | 6% | ~$7,000 | $6,900 - $7,100",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 6900,
+        "high": 7100,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 Space & Airborne Systems GAAP revenue: $6900 million to $7100 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "Space & Airborne Systems (SAS) ... Fourth Quarter | Full Year | Guidance ... ($ millions) | 2023 | 2022 | Change | 2023 | 2022 | Change | 2024 ... Revenue | $1,800 | $1,702 | 6% | $6,856 | $6,384 | 7% | $6,900 - $7,100",
+        "midpoint": {
+          "value": 7000.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "adjusted_segment_operating_margin",
+      "scope": "Space & Airborne Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 12,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 Space & Airborne Systems non-GAAP adjusted segment operating margin: approximately 12%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "Space & Airborne Systems (SAS) ... First Quarter | 2024 Guidance ... ($ millions) | 2024 | 2023 | Change | Current | Prior ... Operating margin | 12.3% | 11.3% | 100 bps | ~12%* | mid-high 11%*",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Space & Airborne Systems 2024 operating margin expected to be mid-high 11%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "Space & Airborne Systems (SAS) ... Fourth Quarter | Full Year | Guidance ... ($ millions) | 2023 | 2022 | Change | 2023 | 2022 | Change | 2024 ... Operating margin | 10.6% | 11.3% | (70) bps | 11.0% | 10.4% | 60 bps",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The asterisk on the current segment margin guidance refers to the non-GAAP reconciliation note.",
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Integrated Mission Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 6400,
+        "high": 6600,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 Integrated Mission Systems GAAP revenue: $6400 million to $6600 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "Integrated Mission Systems (IMS) ... First Quarter | 2024 Guidance ... ($ millions) | 2024 | 2023 | Change | Current | Prior ... Operating margin | 11.4% | 10.9% | 50 bps | low-mid 11%* | low-mid 11%*",
+        "midpoint": {
+          "value": 6500.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 6400,
+        "high": 6600,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 Integrated Mission Systems GAAP revenue: $6400 million to $6600 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "Integrated Mission Systems (IMS) ... Fourth Quarter | Full Year | Guidance ... ($ millions) | 2023 | 2022 | Change | 2023 | 2022 | Change | 2024 ... Operating margin | (4.6%) | 10.4% | nm | 6.9% | 7.5% | (60) bps",
+        "midpoint": {
+          "value": 6500.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "adjusted_segment_operating_margin",
+      "scope": "Integrated Mission Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Integrated Mission Systems 2024 operating margin expected to be low-mid 11%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "Integrated Mission Systems (IMS) ... First Quarter | 2024 Guidance ... ($ millions) | 2024 | 2023 | Change | Current | Prior ... Revenue: First quarter revenue decreased 2%, primarily from lower ISR aircraft procurement activity compared with first quarter 2023.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Integrated Mission Systems 2024 operating margin expected to be low-mid 11%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "Integrated Mission Systems (IMS) ... Fourth Quarter | Full Year | Guidance ... ($ millions) | 2023 | 2022 | Change | 2023 | 2022 | Change | 2024 ... Segment operating margin 1 | 11.9% | 10.4% | 150 bps | 11.2% | 13.0% | (180) bps | low-mid 11%*",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The asterisk on the current segment margin guidance refers to the non-GAAP reconciliation note.",
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Communication Systems",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 5300,
+        "high": 5400,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 Communication Systems GAAP revenue: $5300 million to $5400 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "Communication Systems (CS) ... First Quarter | 2024 Guidance ... ($ millions) | 2024 | 2023 | Change | Current | Prior ... Revenue: First quarter revenue increased 11%, primarily from higher volumes in Tactical Communications, Integrated Vision Systems and Broadband Communications.",
+        "midpoint": {
+          "value": 5350.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 5300,
+        "high": 5400,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 Communication Systems GAAP revenue: $5300 million to $5400 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "Communication Systems (CS) ... Fourth Quarter | Full Year | Guidance ... ($ millions) | 2023 | 2022 | Change | 2023 | 2022 | Change | 2024 ... Revenue | $1,363 | $1,193 | 14% | $5,070 | $4,217 | 20% | $5,300 - 5,400",
+        "midpoint": {
+          "value": 5350.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "adjusted_segment_operating_margin",
+      "scope": "Communication Systems",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Communication Systems 2024 operating margin expected to be low-mid 24%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "Communication Systems (CS) ... First Quarter | 2024 Guidance ... ($ millions) | 2024 | 2023 | Change | Current | Prior ... Operating Margin: First quarter operating margin increased 110 bps primarily from the benefit of higher volume and improved operational performance in Integrated Vision Systems, partially offset by higher domestic tactical radio mix.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Communication Systems 2024 operating margin expected to be low-mid 24%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "Communication Systems (CS) ... Fourth Quarter | Full Year | Guidance ... ($ millions) | 2023 | 2022 | Change | 2023 | 2022 | Change | 2024 ... Segment operating margin 1 | 26.1% | 24.9% | 120 bps | 24.2% | 24.2% | — bps | low-mid 24%*",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The asterisk on the current segment margin guidance refers to the non-GAAP reconciliation note.",
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Aerojet Rocketdyne",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 2400,
+        "high": 2500,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 Aerojet Rocketdyne GAAP revenue: $2400 million to $2500 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "Aerojet Rocketdyne (AR) ... First Quarter | 2024 Guidance ... ($ millions) | 2024 | 2023 | Change | Current | Prior ... Revenue | $542 | $— | $2,400 - $2,500 | $2,400 - $2,500",
+        "midpoint": {
+          "value": 2450.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 2400,
+        "high": 2500,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 Aerojet Rocketdyne GAAP revenue: $2400 million to $2500 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "Aerojet Rocketdyne (AR) ... Fourth Quarter | Full Year | Guidance ... ($ millions) | 2023 | 2022 | Change | 2023 | 2022 | Change | 2024 ... Revenue | $597 | $1,052 | $2,400 - $2,500",
+        "midpoint": {
+          "value": 2450.0,
+          "unit": "million",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "million",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "adjusted_segment_operating_margin",
+      "scope": "Aerojet Rocketdyne",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Aerojet Rocketdyne 2024 operating margin expected to be high 11%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "Aerojet Rocketdyne (AR) ... First Quarter | 2024 Guidance ... ($ millions) | 2024 | 2023 | Change | Current | Prior ... Operating margin | 13.3% | —% | high 11%* | high 11%*",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Aerojet Rocketdyne 2024 operating margin expected to be high 11%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "Aerojet Rocketdyne (AR) ... Fourth Quarter | Full Year | Guidance ... ($ millions) | 2023 | 2022 | Change | 2023 | 2022 | Change | 2024 ... Operating margin | 11.1% | 11.6% | high 11%*",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "The asterisk on the current segment margin guidance refers to the non-GAAP reconciliation note.",
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "fas_cas_operating_adjustment",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 30,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company fas cas operating adjustment: approximately $30 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... 2024 | 2023 ... Other Information | Current | Prior | Actuals ... FAS/CAS operating adjustment | ~$30 million | ~$40 million | $110 million",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 40,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company fas cas operating adjustment: approximately $40 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... Other Information | 2024 | 2023 ... FAS/CAS operating adjustment | ~$40 million | $110 million",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "lowered",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "non_service_fas_pension_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 310,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company GAAP non service fas pension income: approximately $310 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... 2024 | 2023 ... Other Information | Current | Prior | Actuals ... Non-service FAS pension income | ~$310 million | ~$260 million | $310 million",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 260,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company GAAP non service fas pension income: approximately $260 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... Other Information | 2024 | 2023 ... Non-service FAS pension income | ~$260 million | $310 million",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "raised",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "net_interest_expense",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 650,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company GAAP net interest expense: approximately $650 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... 2024 | 2023 ... Other Information | Current | Prior | Actuals ... Net interest expense | ~$650 million | ~$650 million | $543 million",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 650,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company GAAP net interest expense: approximately $650 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... Other Information | 2024 | 2023 ... Net interest expense* | ~$650 million | $544 million",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 13,
+        "high": 13.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2024 company non-GAAP tax rate: 13% to 13.5%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... 2024 | 2023 ... Other Information | Current | Prior | Actuals ... Effective tax rate on non-GAAP income 1 * | 13.0% - 13.5% | 13.0% - 13.5% | 13.0%",
+        "midpoint": {
+          "value": 13.25,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 13,
+        "high": 13.5,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "fiscal 2024 company non-GAAP tax rate: 13% to 13.5%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... Other Information | 2024 | 2023 ... Effective tax rate on non-GAAP income 1* | 13.0% - 13.5% | 13.0%",
+        "midpoint": {
+          "value": 13.25,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": 0.0,
+        "unit": "percent",
+        "extraction_type": "calculated"
+      },
+      "range_change": "unchanged",
+      "conflicts": []
+    },
+    {
+      "metric": "average_diluted_shares_change",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Average diluted shares expected to be flat to up slightly.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... 2024 | 2023 ... Other Information | Current | Prior | Actuals ... Average diluted shares | flat - up slightly | flat - up slightly | 190.6",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Average diluted shares expected to be flat to up slightly.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... Other Information | 2024 | 2023 ... Average diluted shares | Flat - up slightly | 190.6",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "capital_expenditures_percent_of_sales",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company capital expenditures percent of sales: approximately 2%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... 2024 | 2023 ... Other Information | Current | Prior | Actuals ... Capital expenditures | ~2% sales | ~2% sales | 2% sales",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company capital expenditures percent of sales: approximately 2%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "SUPPLEMENTAL INFORMATION: ... Other Information | 2024 | 2023 ... Capital expenditures | ~2% sales | 2% sales",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "lhx_next_implementation_costs",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "LHX NeXt program through 2025",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 400,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "LHX NeXt program through 2025 company lhx next implementation costs: $400 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "LHX NeXt implementation costs | Costs associated with transforming multiple functions, systems and processes to increase agility and competitiveness. Costs related to the LHX NeXt initiative are expected to continue through 2025, and are expected to include workforce optimization costs ($64M in 1Q24) and incremental IT expenses for implementation of new systems, third-party consulting expenses and other related costs, including costs related to personnel dedicat ed to this project ($63M in 1Q24), totaling $400M.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 400,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "LHX NeXt program through 2025 company lhx next implementation costs: $400 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "LHX NeXt implementation costs | Costs associated with transforming multiple functions, systems and processes to increase agility and competitiveness. Costs related to the LHX NeXt effort are expected to continue through 2025, and are expected to include workforce optimization costs, incremental IT expenses for implementation of new systems, third party consulting expenses and other related costs totaling $400M.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "lhx_next_cost_savings",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "LHX NeXt program exiting year 3",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "LHX NeXt program exiting year 3 company lhx next cost savings: $1 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "We expect gross run-rate savings of $1B exiting year 3.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "LHX NeXt program exiting year 3 company lhx next cost savings: $1 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "We expect gross run-rate savings of $1B exiting year 3.",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "calculated",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "financial_framework",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "2024-2026",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Management remains confident in the financial framework laid out at investor day.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000102",
+        "source_text": "With our progress, we remain confident in the financial framework that we laid out at investor day which is driven by operational rigor and structural enhancements from our LHX NeXt initiative.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Management was confident of achieving the financial framework shared at investor day.",
+        "extraction_type": "explicit",
+        "source_accession": "0000202058-24-000010",
+        "source_text": "We are confident on achieving the financial framework that we shared in early December at our investor day, while we execute on our 2024-2026 capital allocation priorities of reducing leverage and returning excess cash to shareholders.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000202058-24-000102",
+    "sec_filing_date": "2024-04-25",
+    "sec_acceptance_utc": "2024-04-25T20:07:19+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

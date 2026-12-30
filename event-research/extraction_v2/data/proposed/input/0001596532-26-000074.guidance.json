@@ -1,0 +1,119 @@
+{
+  "accession": "0001596532-26-000074",
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 2.8,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Revenue expected to be approximately $2.8 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0001596532-26-000074",
+        "source_text": "For the second quarter of 2026, we expect: ... •Revenue of approximately $2.8 billion;"
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null
+    },
+    {
+      "metric": "operating_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 46,
+        "high": 47,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Non-GAAP operating margin expected to be 46% to 47%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001596532-26-000074",
+        "source_text": "For the second quarter of 2026, we expect: ... •Non-GAAP operating margin of 46 - 47%;"
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 0.88,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Non-GAAP diluted net income per share expected to be approximately $0.88.",
+        "extraction_type": "explicit",
+        "source_accession": "0001596532-26-000074",
+        "source_text": "For the second quarter of 2026, we expect: ... •Non-GAAP diluted net income per share of approximately $0.88."
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null
+    }
+  ]
+}

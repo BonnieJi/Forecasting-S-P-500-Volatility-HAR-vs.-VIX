@@ -1,0 +1,771 @@
+{
+  "schema_version": "2.0",
+  "accession": "0000002488-26-000072",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 10253,
+        "low": null,
+        "high": null,
+        "unit": "million",
+        "currency": "USD",
+        "period": "Q1'26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Revenue ($M) | $10,253 | $7,438 | Up 38% | $10,270 | Flat",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 11.2,
+        "low": 10.9,
+        "high": 11.5,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "second quarter of 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Approximately $11.2 billion, plus or minus $300 million; low and high calculated",
+        "source_text": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.84,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q1'26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted earnings per share, including discontinued operations",
+        "source_text": "Diluted earnings per share | $0.84 | $0.44 | Up 91% | $0.92 | Down 9%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1.37,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Q1'26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Non-GAAP diluted earnings per share",
+        "source_text": "Diluted earnings per share | $1.37 | $0.96 | Up 43% | $1.53 | Down 10%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": null,
+    "gross_margin_actual": [
+      {
+        "value": 53,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP gross margin | 53% | 54% | 50%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 55,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP gross margin | 55% | 57% | 54%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Gross margin | 53% | 50% | Up 3 ppts | 54% | Down 1 ppt",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "Gross margin | 53% | 50% | Up 3 ppts | 54% | Down 1 ppt",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Rounded figure from the press release table",
+        "source_text": "Gross margin | 55% | 54% | Up 1 ppt | 57% | Down 2 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 170,
+        "low": null,
+        "high": null,
+        "unit": "basis_points",
+        "currency": null,
+        "period": "Q1 2026",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "Same change as the 1 ppt figure, stated in basis points in the presentation",
+        "source_text": "was up 170bps y/y driven by a favorable product mix, including a higher Data Center revenue contribution",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "Gross margin | 55% | 54% | Up 1 ppt | 57% | Down 2 ppts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 14,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin | 14% | 17% | 11%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 25,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin | 25% | 28% | 24%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": 3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating margin | 14% | 11% | Up 3 ppts | 17% | Down 3 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "Operating margin | 14% | 11% | Up 3 ppts | 17% | Down 3 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": null,
+        "source_text": "Operating margin | 25% | 24% | Up 1 ppt | 28% | Down 3 ppts",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": -3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "Q1'26",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": null,
+        "source_text": "Operating margin | 25% | 24% | Up 1 ppt | 28% | Down 3 ppts",
+        "extraction_type": "explicit"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 10.9,
+        "high": 11.5,
+        "value": 11.2,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Revenue expected to be approximately $11.2 billion, plus or minus $300 million.",
+        "extraction_type": "calculated",
+        "source_accession": "0000002488-26-000072",
+        "source_text": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million.",
+        "midpoint": {
+          "value": 11.2,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_yoy",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 46,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Revenue at the midpoint of the range represents year-over-year growth of approximately 46%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-26-000072",
+        "source_text": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million. ... The mid-point of the revenue range represents year-over-year growth of approximately 46% and a sequential increase of approximately 9%.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_qoq",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 9,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Revenue at the midpoint of the range represents sequential growth of approximately 9%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-26-000072",
+        "source_text": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million. ... The mid-point of the revenue range represents year-over-year growth of approximately 46% and a sequential increase of approximately 9%.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 56,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Non-GAAP gross margin expected to be approximately 56%.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-26-000072",
+        "source_text": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million. ... Non-GAAP gross margin is expected to be approximately 56%.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 3.3,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Non-GAAP operating expenses expected to be approximately $3.3 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-26-000072",
+        "source_text": "Financial Outlook – NON-GAAP1 ... All items, except revenue, are on a non-GAAP basis. ... Q2’26 ~$11.2 Billion +/- $300 Million Revenue ~56%Gross Margin ~$3.3 BillionOperating Expenses $60 MillionInterest Expense/Other Income (Expense), net 13% of pre-tax incomeEffective Tax Rate ~1.66 Billion sharesDiluted Share Count2",
+        "midpoint": {
+          "value": null,
+          "unit": "billion",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "interest_expense_other_income_expense_net",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 60,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Non-GAAP interest expense/other income (expense), net expected to be $60 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-26-000072",
+        "source_text": "Financial Outlook – NON-GAAP1 ... All items, except revenue, are on a non-GAAP basis. ... Q2’26 ~$11.2 Billion +/- $300 Million Revenue ~56%Gross Margin ~$3.3 BillionOperating Expenses $60 MillionInterest Expense/Other Income (Expense), net 13% of pre-tax incomeEffective Tax Rate ~1.66 Billion sharesDiluted Share Count2",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "effective_tax_rate",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 13,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Non-GAAP effective tax rate expected to be 13% of pre-tax income.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-26-000072",
+        "source_text": "Financial Outlook – NON-GAAP1 ... All items, except revenue, are on a non-GAAP basis. ... Q2’26 ~$11.2 Billion +/- $300 Million Revenue ~56%Gross Margin ~$3.3 BillionOperating Expenses $60 MillionInterest Expense/Other Income (Expense), net 13% of pre-tax incomeEffective Tax Rate ~1.66 Billion sharesDiluted Share Count2",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_share_count",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1660000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": "approximate",
+        "statement": "Diluted share count expected to be approximately 1.66 billion shares.",
+        "extraction_type": "calculated",
+        "source_accession": "0000002488-26-000072",
+        "source_text": "Financial Outlook – NON-GAAP1 ... All items, except revenue, are on a non-GAAP basis. ... Q2’26 ~$11.2 Billion +/- $300 Million Revenue ~56%Gross Margin ~$3.3 BillionOperating Expenses $60 MillionInterest Expense/Other Income (Expense), net 13% of pre-tax incomeEffective Tax Rate ~1.66 Billion sharesDiluted Share Count2",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share count converted to an absolute count because the schema requires a currency for million and billion units.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "Server",
+      "basis": "GAAP",
+      "fiscal_period": "unspecified",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "AMD expects server growth to accelerate meaningfully as it scales supply to meet demand.",
+        "extraction_type": "explicit",
+        "source_accession": "0000002488-26-000072",
+        "source_text": "Looking ahead, we expect server growth to accelerate meaningfully as we scale supply to meet demand.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0000002488-26-000072",
+    "sec_filing_date": "2026-05-05",
+    "sec_acceptance_utc": "2026-05-05T20:16:06+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

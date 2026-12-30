@@ -1,0 +1,1019 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001835632-26-000014",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 2.418,
+        "low": null,
+        "high": null,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Net revenue for the first quarter of fiscal 2027 was $2.418 billion, $18.0 million above the mid-point of the Company’s guidance provided on March 5, 2026.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "revenue_guidance": [
+      {
+        "value": 2.7,
+        "low": 2.565,
+        "high": 2.835,
+        "unit": "billion",
+        "currency": "USD",
+        "period": "Second Quarter of Fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Low and high are calculated from +/- 5%. The outlook table shows the same figure for non-GAAP net revenue.",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... Net revenue is expected to be $2.700 billion +/- 5%.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "eps_actual": [
+      {
+        "value": 0.04,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "GAAP net income for the first quarter of fiscal 2027 was $34.5 million, or $0.04 per diluted share.",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 0.8,
+        "low": null,
+        "high": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted EPS",
+        "source_text": "Non-GAAP net income for the first quarter of fiscal 2027 was $718.0 million, or $0.80 per diluted share.",
+        "extraction_type": "explicit"
+      }
+    ],
+    "eps_guidance": [
+      {
+        "value": 0.37,
+        "low": 0.32,
+        "high": 0.42,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Second Quarter of Fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Diluted EPS. Low and high are calculated from +/- $0.05.",
+        "source_text": "GAAP diluted net income per share is expected to be $0.37 +/- $0.05 per share.",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.93,
+        "low": 0.88,
+        "high": 0.98,
+        "unit": "per_share",
+        "currency": "USD",
+        "period": "Second Quarter of Fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": "Diluted EPS. Low and high are calculated from +/- $0.05.",
+        "source_text": "Non-GAAP diluted net income per share is expected to be $0.93 +/- $0.05 per share.",
+        "extraction_type": "calculated"
+      }
+    ],
+    "gross_margin_actual": [
+      {
+        "value": 52.1,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Q1 Gross Margin: 52.1% GAAP gross margin; 58.9% non-GAAP gross margin",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 58.9,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Q1 Gross Margin: 52.1% GAAP gross margin; 58.9% non-GAAP gross margin",
+        "extraction_type": "explicit"
+      }
+    ],
+    "gross_margin_change": [
+      {
+        "value": 1.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "52.1% less 50.3%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... GAAP gross margin | 52.1% | 51.7% | 50.3%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.4,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "52.1% less 51.7%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... GAAP gross margin | 52.1% | 51.7% | 50.3%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -0.9,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "58.9% less 59.8%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... Non-GAAP gross margin | 58.9% | 59.0% | 59.8%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -0.1,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "58.9% less 59.0%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... Non-GAAP gross margin | 58.9% | 59.0% | 59.8%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "operating_margin_actual": [
+      {
+        "value": 14.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "GAAP operating margin | 14.0% | 18.2% | 14.3%",
+        "extraction_type": "explicit"
+      },
+      {
+        "value": 35.0,
+        "low": null,
+        "high": null,
+        "unit": "percent",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": null,
+        "description": null,
+        "source_text": "Non-GAAP operating margin | 35.0% | 35.7% | 34.2%",
+        "extraction_type": "explicit"
+      }
+    ],
+    "operating_margin_change": [
+      {
+        "value": -0.3,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": "yoy",
+        "description": "14.0% less 14.3%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... GAAP operating margin | 14.0% | 18.2% | 14.3%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -4.2,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "GAAP",
+        "comparison": "qoq",
+        "description": "14.0% less 18.2%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... GAAP operating margin | 14.0% | 18.2% | 14.3%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": 0.8,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": "yoy",
+        "description": "35.0% less 34.2%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... Non-GAAP operating margin | 35.0% | 35.7% | 34.2%",
+        "extraction_type": "calculated"
+      },
+      {
+        "value": -0.7,
+        "low": null,
+        "high": null,
+        "unit": "percentage_points",
+        "currency": null,
+        "period": "first quarter of fiscal 2027",
+        "basis": "non-GAAP",
+        "comparison": "qoq",
+        "description": "35.0% less 35.7%",
+        "source_text": "May 2, 2026 | January 31, 2026 | May 3, 2025 ... Non-GAAP operating margin | 35.0% | 35.7% | 34.2%",
+        "extraction_type": "calculated"
+      }
+    ],
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 2.565,
+        "high": 2.835,
+        "value": 2.7,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Net revenue is expected to be $2.700 billion +/- 5%.",
+        "extraction_type": "calculated",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... •Net revenue is expected to be $2.700 billion +/- 5%.",
+        "midpoint": {
+          "value": 2.7,
+          "unit": "billion",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "The reconciliation table presents the same net revenue outlook on both GAAP and non-GAAP bases.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "billion",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_yoy",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 35,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Second-quarter revenue at the midpoint represents 35% year-over-year growth.",
+        "extraction_type": "explicit",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "guided second-quarter revenue to $2.7 billion at the mid-point, representing 35% year-over-year growth.",
+        "midpoint": {
+          "value": null,
+          "unit": "percent",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 52.1,
+        "high": 53.1,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "GAAP gross margin is expected to be 52.1% to 53.1%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... •GAAP gross margin is expected to be 52.1% to 53.1%.",
+        "midpoint": {
+          "value": 52.6,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "gross_margin",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 58.25,
+        "high": 59.25,
+        "value": null,
+        "unit": "percent",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Non-GAAP gross margin is expected to be 58.25% to 59.25%.",
+        "extraction_type": "explicit",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... •Non-GAAP gross margin is expected to be 58.25% to 59.25%.",
+        "midpoint": {
+          "value": 58.75,
+          "unit": "percent",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "percent",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 960,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "GAAP operating expenses are expected to be approximately $960 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... •GAAP operating expenses are expected to be approximately $960 million.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "operating_expenses",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 600,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Non-GAAP operating expenses are expected to be approximately $600 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... •Non-GAAP operating expenses are expected to be approximately $600 million.",
+        "midpoint": {
+          "value": null,
+          "unit": "million",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "million",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "basic_weighted_average_shares",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 899000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Basic weighted-average shares outstanding are expected to be 899 million.",
+        "extraction_type": "calculated",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... •Basic weighted-average shares outstanding are expected to be 899 million.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share counts were converted from millions of shares to a count because the million unit requires a currency.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_weighted_average_shares",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 915000000,
+        "unit": "count",
+        "currency": null,
+        "qualifier": null,
+        "statement": "Diluted weighted-average shares outstanding are expected to be 915 million.",
+        "extraction_type": "calculated",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... •Diluted weighted-average shares outstanding are expected to be 915 million.",
+        "midpoint": {
+          "value": null,
+          "unit": "count",
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": "Share counts were converted from millions of shares to a count because the million unit requires a currency.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "count",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 0.32,
+        "high": 0.42,
+        "value": 0.37,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "GAAP diluted net income per share is expected to be $0.37 +/- $0.05 per share.",
+        "extraction_type": "calculated",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... •GAAP diluted net income per share is expected to be $0.37 +/- $0.05 per share.",
+        "midpoint": {
+          "value": 0.37,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "Q2 fiscal 2027",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 0.88,
+        "high": 0.98,
+        "value": 0.93,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Non-GAAP diluted net income per share is expected to be $0.93 +/- $0.05 per share.",
+        "extraction_type": "calculated",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "Second Quarter of Fiscal 2027 Financial Outlook ... •Non-GAAP diluted net income per share is expected to be $0.93 +/- $0.05 per share.",
+        "midpoint": {
+          "value": 0.9299999999999999,
+          "unit": "per_share",
+          "extraction_type": "calculated"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": "per_share",
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue_growth_trajectory",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2027",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Marvell expects revenue growth to continue accelerating each quarter throughout fiscal 2027.",
+        "extraction_type": "explicit",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "We expect revenue growth to continue accelerating each quarter throughout fiscal 2027, driven by continued strength in our data center business",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Marvell expects year-over-year revenue growth to accelerate each quarter in fiscal 2027.",
+        "extraction_type": "explicit",
+        "source_accession": "0001835632-26-000006",
+        "source_text": "We expect year-over-year revenue growth to accelerate each quarter in fiscal 2027, driven by continued strength in our data center business",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": null,
+      "direction": "unclear",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2027",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Marvell significantly raised its revenue outlook for fiscal 2027 compared with the guidance provided last quarter.",
+        "extraction_type": "explicit",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "we are significantly raising Marvell’s revenue outlook for both fiscal 2027 and fiscal 2028 compared with the guidance we provided last quarter.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "we are significantly raising Marvell’s revenue outlook for both fiscal 2027 and fiscal 2028 compared with the guidance we provided last quarter."
+      },
+      "notes": "No earlier eligible filing discloses the annual company-wide revenue outlook for this fiscal year, and the current filing does not quote the previous outlook.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    },
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2028",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Marvell significantly raised its revenue outlook for fiscal 2028 compared with the guidance provided last quarter.",
+        "extraction_type": "explicit",
+        "source_accession": "0001835632-26-000014",
+        "source_text": "we are significantly raising Marvell’s revenue outlook for both fiscal 2027 and fiscal 2028 compared with the guidance we provided last quarter.",
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "previous": {
+        "status": "unavailable",
+        "form": null,
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": null,
+        "extraction_type": null,
+        "source_accession": null,
+        "source_text": null,
+        "midpoint": {
+          "value": null,
+          "unit": null,
+          "extraction_type": "unavailable"
+        }
+      },
+      "comparability": "unavailable",
+      "stated_change": {
+        "direction": "raised",
+        "source_text": "we are significantly raising Marvell’s revenue outlook for both fiscal 2027 and fiscal 2028 compared with the guidance we provided last quarter."
+      },
+      "notes": "No earlier eligible filing discloses the annual company-wide revenue outlook for this fiscal year, and the current filing does not quote the previous outlook.",
+      "direction": "unknown",
+      "comparison_type": "unavailable",
+      "midpoint_change": {
+        "value": null,
+        "unit": null,
+        "extraction_type": "unavailable"
+      },
+      "range_change": "unavailable",
+      "conflicts": []
+    }
+  ],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001835632-26-000014",
+    "sec_filing_date": "2026-05-27",
+    "sec_acceptance_utc": "2026-05-27T20:06:07+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

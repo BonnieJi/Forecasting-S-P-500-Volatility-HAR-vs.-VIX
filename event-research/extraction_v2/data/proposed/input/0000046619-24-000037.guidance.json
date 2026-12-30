@@ -1,0 +1,166 @@
+{
+  "accession": "0000046619-24-000037",
+  "guidance": [
+    {
+      "metric": "operating_cash_flow",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO forecasts strong operating cash flow for fiscal 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-24-000037",
+        "source_text": "We continue to forecast strong cash flow from operations for fiscal 2024."
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO forecasts strong operating cash flow for fiscal 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-24-000012",
+        "source_text": "We continue to forecast strong cash flow from operations for fiscal 2024."
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "We continue to forecast strong cash flow from operations for fiscal 2024."
+      },
+      "notes": null
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Flight Support Group",
+      "basis": null,
+      "fiscal_period": "remainder of fiscal 2024",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO anticipates net sales growth for the Flight Support Group during the remainder of fiscal 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-24-000037",
+        "source_text": "As we look ahead to the remainder of fiscal 2024, we continue to anticipate net sales growth in both the Flight Support Group and the Electronic Technologies Group, principally driven by contributions from our fiscal 2023 acquisitions and demand for the majority of our products."
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO anticipates net sales growth for the Flight Support Group during the remainder of fiscal 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-24-000012",
+        "source_text": "As we look ahead to the remainder of fiscal 2024, we continue to anticipate net sales growth in both the Flight Support Group and the Electronic Technologies Group, principally driven by contributions from our fiscal 2023 acquisitions and demand for the majority of our products."
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "As we look ahead to the remainder of fiscal 2024, we continue to anticipate net sales growth in both the Flight Support Group and the Electronic Technologies Group, principally driven by contributions from our fiscal 2023 acquisitions and demand for the majority of our products."
+      },
+      "notes": "Both filings refer to the remainder of fiscal 2024, but each covers the portion of the year remaining after that filing."
+    },
+    {
+      "metric": "revenue_growth",
+      "scope": "Electronic Technologies Group",
+      "basis": null,
+      "fiscal_period": "remainder of fiscal 2024",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO anticipates net sales growth for the Electronic Technologies Group during the remainder of fiscal 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-24-000037",
+        "source_text": "As we look ahead to the remainder of fiscal 2024, we continue to anticipate net sales growth in both the Flight Support Group and the Electronic Technologies Group, principally driven by contributions from our fiscal 2023 acquisitions and demand for the majority of our products."
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO anticipates net sales growth for the Electronic Technologies Group during the remainder of fiscal 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-24-000012",
+        "source_text": "As we look ahead to the remainder of fiscal 2024, we continue to anticipate net sales growth in both the Flight Support Group and the Electronic Technologies Group, principally driven by contributions from our fiscal 2023 acquisitions and demand for the majority of our products."
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "As we look ahead to the remainder of fiscal 2024, we continue to anticipate net sales growth in both the Flight Support Group and the Electronic Technologies Group, principally driven by contributions from our fiscal 2023 acquisitions and demand for the majority of our products."
+      },
+      "notes": "Both filings refer to the remainder of fiscal 2024, but each covers the portion of the year remaining after that filing."
+    },
+    {
+      "metric": "earnings_growth",
+      "scope": "Electronic Technologies Group",
+      "basis": null,
+      "fiscal_period": "remainder of fiscal 2024",
+      "period_type": "unspecified",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO forecasts strong earnings growth for the Electronic Technologies Group during the remainder of fiscal 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-24-000037",
+        "source_text": "which supports our forecasted strong net sales and earnings growth for the remainder of fiscal 2024"
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "HEICO forecasts strong earnings growth for the Electronic Technologies Group during the remainder of fiscal 2024.",
+        "extraction_type": "explicit",
+        "source_accession": "0000046619-24-000012",
+        "source_text": "which supports our forecasted strong net sales and earnings growth for the remainder of fiscal 2024"
+      },
+      "comparability": "comparable",
+      "stated_change": null,
+      "notes": "Both filings refer to the remainder of fiscal 2024, but each covers the portion of the year remaining after that filing. This statement appears in the Electronic Technologies Group discussion."
+    }
+  ]
+}

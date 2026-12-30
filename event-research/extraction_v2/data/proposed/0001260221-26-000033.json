@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "accession": "0001260221-26-000033",
+  "numeric_facts": {
+    "revenue_actual": [
+      {
+        "value": 2542.5,
+        "low": 2540,
+        "high": 2545,
+        "unit": "million",
+        "currency": "USD",
+        "period": "thirteen-week period ended March 28, 2026",
+        "basis": "GAAP",
+        "comparison": null,
+        "description": "Preliminary, unaudited net sales range; value is the midpoint",
+        "source_text": "Net sales of approximately $2,540 million to $2,545 million; and",
+        "extraction_type": "calculated"
+      }
+    ],
+    "revenue_guidance": null,
+    "eps_actual": null,
+    "eps_guidance": null,
+    "gross_margin_actual": null,
+    "gross_margin_change": null,
+    "operating_margin_actual": null,
+    "operating_margin_change": null,
+    "contract_order_value": null,
+    "backlog": null,
+    "backlog_change": null
+  },
+  "guidance": [],
+  "qualitative": null,
+  "timestamps": {
+    "accession": "0001260221-26-000033",
+    "sec_filing_date": "2026-04-14",
+    "sec_acceptance_utc": "2026-04-14T12:22:54+00:00",
+    "verified_public_availability_utc": null,
+    "verified_public_availability_source": null,
+    "public_availability_status": "unknown",
+    "pipeline_first_seen_utc": null
+  },
+  "human_validation": "pending"
+}

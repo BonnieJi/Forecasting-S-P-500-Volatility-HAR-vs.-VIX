@@ -1,0 +1,46 @@
+{
+  "accession": "0001193125-25-113881",
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "Q1 fiscal 2026",
+      "period_type": "quarterly",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 1.8375,
+        "high": 1.9125,
+        "value": 1.875,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "Net revenue expected to be approximately $1.875 billion, plus or minus 2%.",
+        "extraction_type": "calculated",
+        "source_accession": "0001193125-25-113881",
+        "source_text": "Net revenue is now expected to be approximately $1.875 billion, within a range of +/- 2%, compared to the prior range of +/- 5%."
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 1.78125,
+        "high": 1.96875,
+        "value": 1.875,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "Net revenue expected to be $1.875 billion, plus or minus 5%.",
+        "extraction_type": "calculated",
+        "source_accession": "0001835632-25-000051",
+        "source_text": "First Quarter of Fiscal 2026 Financial Outlook ... •Net revenue is expected to be $1.875 billion +/- 5%."
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "The Company also reaffirmed the midpoint of its revenue outlook for the first quarter of fiscal 2026, as previously provided on March 5, 2025, and announced a narrower guidance range."
+      },
+      "notes": "The midpoint was reaffirmed and the guidance range narrowed from plus or minus 5% to plus or minus 2%."
+    }
+  ]
+}

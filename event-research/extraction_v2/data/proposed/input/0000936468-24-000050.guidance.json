@@ -1,0 +1,538 @@
+{
+  "accession": "0000936468-24-000050",
+  "guidance": [
+    {
+      "metric": "revenue",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 68500,
+        "high": 70000,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company GAAP revenue: $68500 million to $70000 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Net sales | $68,500 - $70,000"
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 68500,
+        "high": 70000,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company GAAP revenue: $68500 million to $70000 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Net sales | $68,500 - $70,000"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "business_segment_operating_profit",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 7175,
+        "high": 7375,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company non-GAAP business segment operating profit: $7175 million to $7375 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Business segment operating profit 2 | $7,175 - $7,375"
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 7175,
+        "high": 7375,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company non-GAAP business segment operating profit: $7175 million to $7375 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Business segment operating profit 2 | $7,175- $7,375"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "total_fas_cas_pension_adjustment",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1685,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company total fas cas pension adjustment: approximately $1685 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Total FAS/CAS pension adjustment 3 | ~$1,685"
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1685,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company total fas cas pension adjustment: approximately $1685 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Total FAS/CAS pension adjustment 3 | ~$1,685"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "diluted_eps",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 25.65,
+        "high": 26.35,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company GAAP diluted eps: $25.65 per share to $26.35 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Diluted earnings per share 4 | $25.65 - $26.35"
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 25.65,
+        "high": 26.35,
+        "value": null,
+        "unit": "per_share",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company GAAP diluted eps: $25.65 per share to $26.35 per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Diluted earnings per share 4 | $25.65 - $26.35"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": "The outlook excludes future gains or losses from changes in valuations related to deferred compensation plans and early-stage company investments."
+    },
+    {
+      "metric": "operating_cash_flow",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 7750,
+        "high": 8050,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company GAAP operating cash flow: $7750 million to $8050 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Cash from operations | $7,750 - $8,050"
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 7750,
+        "high": 8050,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company GAAP operating cash flow: $7750 million to $8050 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Cash from operations | $7,750 - $8,050"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "capital_expenditures",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1750,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company GAAP capital expenditures: approximately $1750 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Capital expenditures | ~$1,750"
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1750,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company GAAP capital expenditures: approximately $1750 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Capital expenditures | ~$1,750"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "free_cash_flow",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 6000,
+        "high": 6300,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company non-GAAP free cash flow: $6000 million to $6300 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Free cash flow 2 | $6,000 - $6,300"
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 6000,
+        "high": 6300,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": null,
+        "statement": "fiscal 2024 company non-GAAP free cash flow: $6000 million to $6300 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "2024 Financial Outlook ... (in millions, except per share data) | 2024 Outlook 1 ... Free cash flow 2 | $6,000 - $6,300"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "fas_cas_operating_adjustment",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1625,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company fas cas operating adjustment: approximately $1625 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "(in millions) | 2024 Outlook ... FAS/CAS operating adjustment 1 | ~1,625"
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1625,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company fas cas operating adjustment: approximately $1625 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "(in millions) | 2024 Outlook ... FAS/CAS operating adjustment 1 | ~1,625"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "intangible_asset_amortization",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 245,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company intangible asset amortization: approximately $245 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "(in millions) | 2024 Outlook ... Intangible asset amortization expense | ~(245)"
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 245,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company intangible asset amortization: approximately $245 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "(in millions) | 2024 Outlook ... Intangible asset amortization expense | ~(245)"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": "Recorded as a positive expense; the reconciliation presents the expense in parentheses."
+    },
+    {
+      "metric": "other_unallocated_items",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -400,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company other unallocated items: approximately -$400 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "(in millions) | 2024 Outlook ... Other, net | ~(400)"
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": -400,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company other unallocated items: approximately -$400 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "(in millions) | 2024 Outlook ... Other, net | ~(400)"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "operating_income",
+      "scope": "company",
+      "basis": "GAAP",
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "range",
+        "low": 8155,
+        "high": 8355,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company GAAP operating income: approximately $8155 million to $8355 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "(in millions) | 2024 Outlook ... Consolidated operating profit (GAAP) | ~$8,155 - $8,355"
+      },
+      "previous": {
+        "status": "available",
+        "form": "range",
+        "low": 8155,
+        "high": 8355,
+        "value": null,
+        "unit": "million",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company GAAP operating income: approximately $8155 million to $8355 million.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "(in millions) | 2024 Outlook ... Consolidated operating profit (GAAP) | ~$8,155 – $8,355"
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "cas_pension_cost",
+      "scope": "company",
+      "basis": null,
+      "fiscal_period": "fiscal 2024",
+      "period_type": "annual",
+      "current": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1.7,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company cas pension cost: approximately $1.7 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "The total FAS/CAS pension adjustment is presented as a single amount and includes total expected U.S. Government cost accounting standards (CAS) pension cost of approximately $1.7 billion."
+      },
+      "previous": {
+        "status": "available",
+        "form": "point",
+        "low": null,
+        "high": null,
+        "value": 1.7,
+        "unit": "billion",
+        "currency": "USD",
+        "qualifier": "approximate",
+        "statement": "fiscal 2024 company cas pension cost: approximately $1.7 billion.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "The total FAS/CAS pension adjustment is presented as a single amount and includes total expected U.S. Government cost accounting standards (CAS) pension cost of approximately $1.7 billion."
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "Reaffirms 2024 financial outlook"
+      },
+      "notes": null
+    },
+    {
+      "metric": "free_cash_flow_per_share_growth",
+      "scope": "company",
+      "basis": "non-GAAP",
+      "fiscal_period": "long term",
+      "period_type": "long_term",
+      "current": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Lockheed Martin remains committed to meaningful long-term growth in free cash flow per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000050",
+        "source_text": "we remain committed to delivering meaningful free cash flow per share growth over the long-term."
+      },
+      "previous": {
+        "status": "available",
+        "form": "qualitative",
+        "low": null,
+        "high": null,
+        "value": null,
+        "unit": null,
+        "currency": null,
+        "qualifier": null,
+        "statement": "Lockheed Martin targeted mid-single digit growth in free cash flow per share.",
+        "extraction_type": "explicit",
+        "source_accession": "0000936468-24-000006",
+        "source_text": "in support of our mid-single digit growth target in free cash flow per share."
+      },
+      "comparability": "comparable",
+      "stated_change": {
+        "direction": "reaffirmed",
+        "source_text": "we remain committed to delivering meaningful free cash flow per share growth over the long-term."
+      },
+      "notes": null
+    }
+  ]
+}

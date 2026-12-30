@@ -1,0 +1,401 @@
+{
+  "accession": "0000202058-24-000166",
+  "qualitative": [
+    {
+      "category": "customer_orders_and_cancellations",
+      "statement": "L3Harris received $7.2 billion in orders in the third quarter of 2024, with a book-to-bill ratio of 1.4x.",
+      "source_text": "Orders of $7.2 billion; book-to-bill of 1.4x",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Orders1 of $5.2 billion; book-to-bill of 1.0x",
+        "explanation": "Second-quarter 2024 orders were $5.2 billion with book-to-bill of 1.0x; third-quarter orders and book-to-bill were higher."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Organic revenue grew 5% in the third quarter of 2024, primarily due to continued robust demand for resilient communication products and night vision devices.",
+      "source_text": "Third quarter revenue increased 8%, primarily driven by the acquisition of Aerojet Rocketdyne (AR) and 5% total organic growth, primarily from continued robust demand for our resilient communication products and night vision devices in our Communication Systems (CS) segment.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Second quarter revenue increased 13%, primarily driven by the acquisition of Aerojet Rocketdyne (AR) and 1% total organic growth from increased demand for tactical and broadband communication products in our Communication Systems (CS) segment.",
+        "explanation": "The second quarter also reported communication-product demand, but organic growth was 1%, compared with 5% in the third quarter."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Software-defined tactical radio growth was especially strong internationally, particularly in NATO countries.",
+      "source_text": "Growth for software defined tactical radios was especially strong across international markets, in particular from NATO countries, reflecting demand for our superior capabilities for critical battlefield communications equipment and waveforms.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "positive",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "This is a third-quarter disclosure about international and NATO demand for software-defined tactical radios. Not found in the three supplied earlier L3Harris filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Integrated Mission Systems revenue increased due to higher aircraft missionization volumes and increased demand for advanced electronics for space and munitions programs.",
+      "source_text": "Third quarter revenue increased primarily from higher aircraft missionization volumes, increased advanced electronics demand for space and munitions programs, and higher volumes in our Commercial Aviation Solutions business, the divestiture of which is pending closure.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "positive",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "This describes third-quarter growth drivers in aircraft missionization and advanced electronics. Not found in the three supplied earlier L3Harris filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Commercial Aviation volumes increased in the third quarter of 2024.",
+      "source_text": "higher volumes in our Commercial Aviation business, the divestiture of which is pending closure.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "In the Integrated Mission Systems (IMS) segment, growth in Maritime programs was offset by lower volumes associated with our Commercial Aviation business, the divestiture of which is pending closure.",
+        "explanation": "Commercial Aviation volumes were lower in the second quarter and higher in the third quarter."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "The divestiture of Commercial Aviation Solutions remained pending closure.",
+      "source_text": "higher volumes in our Commercial Aviation Solutions business, the divestiture of which is pending closure.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "unclear",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "lower volumes associated with our Commercial Aviation business, the divestiture of which is pending closure.",
+        "explanation": "The second-quarter filing also stated that the Commercial Aviation divestiture was pending closure."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The pending divestiture is directly stated, but the filing does not specify whether the transaction itself is favorable or unfavorable."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "Third-quarter GAAP operating margin decreased 30 basis points, primarily because of higher unallocated items, including an increased valuation allowance related to the pending Commercial Aviation Solutions divestiture and higher fair values of non-qualified retirement plan liabilities.",
+      "source_text": "Third quarter operating margin decreased 30 bps to 9.4% primarily driven by an increase in unallocated items, including an increase in valuation allowance related to the pending Commercial Aviation Solutions business divestiture and increases in fair value of non-qualified retirement plan liabilities.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "a loss associated with the pending divestiture of our Commercial Aviation Solutions business.",
+        "explanation": "The second-quarter filing disclosed a loss associated with the pending Commercial Aviation Solutions divestiture; the current filing reports an increased valuation allowance affecting third-quarter margin."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Space & Airborne Systems revenue was flat, reflecting the second-quarter divestiture of the antenna business; excluding that divestiture, organic revenue increased 2%.",
+      "source_text": "Third quarter revenue was flat, reflecting the divestiture of the antenna business in the second quarter. Excluding the divestiture impact, organic revenue increased 2%, primarily from growth of classified programs in Intel and Cyber, and increased volume in our FAA mission-critical safety of flight networks business.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "mixed",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Second quarter revenue was flat year-over-year, resulting from continued growth in Space Systems and classified program growth in Intel and Cyber, which was offset by lower volumes in our Airborne Combat Systems business and lower revenues from the divestiture of the antenna business. Excluding this divestiture, organic revenue increased 1%.",
+        "explanation": "The second quarter similarly reported flat Space & Airborne Systems revenue, an impact from the antenna business divestiture, and growth in classified Intel and Cyber programs."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "demand_acceleration_or_deterioration",
+      "statement": "Lower F-35 related volumes partially offset organic revenue growth as TR-3 development ramped down in Airborne Combat Systems.",
+      "source_text": "Organic revenue was partially offset by lower F-35 related volumes as TR-3 development ramps down in our Airborne Combat Systems business.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "This growth was offset by lower volumes in our Airborne Combat Systems business.",
+        "explanation": "The second quarter reported lower Airborne Combat Systems volumes; the current filing specifically attributes lower F-35 related volumes to the ramp-down of TR-3 development."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "operational_constraints",
+      "statement": "Challenges on classified development programs affected Space & Airborne Systems growth and reduced its operating margin.",
+      "source_text": "Growth was also impacted by challenges on classified development programs, LHX NeXt cost savings and the absence of a non-recurring license sale that positively impacted 2023. ... Third quarter operating margin decreased 90 bps, primarily due to the absence of an $18 million non-recurring license sale that positively impacted 2023 and challenges on classified development programs",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "This is a third-quarter disclosure of challenges on classified development programs. Not found in the three supplied earlier L3Harris filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "The absence of an $18 million non-recurring license sale that benefited the third quarter of 2023 reduced Space & Airborne Systems operating margin.",
+      "source_text": "Third quarter operating margin decreased 90 bps, primarily due to the absence of an $18 million non-recurring license sale that positively impacted 2023 and challenges on classified development programs",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "This comparison concerns the third quarter of 2023 license sale. Not found in the three supplied earlier L3Harris filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Adjusted segment operating margin expanded 70 basis points to 15.7%, supported by LHX NeXt cost savings, higher volume and favorable mix in Communication Systems, and improved program performance in Integrated Mission Systems.",
+      "source_text": "Adjusted segment operating margin: Expanded 70 bps to 15.7%, with solid contribution from LHX NeXt cost savings, strong performance from higher volume and favorable mix in our CS segment, and improved program performance in our IMS segment.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Adjusted segment operating margin1: Expanded 80 bps to 15.6% due to improved operational and program performance across the SAS, IMS and CS segments, including LHX NeXt driven cost savings.",
+        "explanation": "Both quarters reported margin expansion and LHX NeXt savings, but the second quarter cited improvements across SAS, IMS and CS, while the third quarter cited CS and IMS."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Communication Systems operating margin increased 350 basis points due to higher volumes, favorable high-margin international mix, proprietary waveform license sales and LHX NeXt savings.",
+      "source_text": "Third quarter operating margin increased 350 bps as a result of strong performance from higher volumes, favorable high margin international mix, proprietary waveform license sales, and LHX NeXt cost savings.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Second quarter operating margin decreased 80 bps primarily from higher domestic tactical radio mix and timing of software sales, partially offset by LHX NeXt cost savings and the favorable impact of legal settlements.",
+        "explanation": "Communication Systems margin declined in the second quarter, when domestic tactical radio mix was higher, and increased in the third quarter with favorable international mix."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "An unfavorable mix in aircraft missionization partially offset the increase in Integrated Mission Systems operating margin.",
+      "source_text": "partially offset by unfavorable mix impact in our aircraft missionization business.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "This is a third-quarter disclosure about aircraft missionization mix. Not found in the three supplied earlier L3Harris filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Aerojet Rocketdyne contributed a full quarter of results in the third quarter of 2024, compared with a partial quarter in 2023 following its July 28, 2023 acquisition.",
+      "source_text": "Third quarter results are attributed to program execution across both sectors, Missile Solutions and Space Propulsion and Power Systems, reflecting a full quarter of contribution for 2024 and a partial quarter for 2023, from the July 28, 2023 acquisition date.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Second quarter revenue increased 13%, primarily driven by the acquisition of Aerojet Rocketdyne (AR)",
+        "explanation": "The acquisition also drove second-quarter revenue growth; the current disclosure describes the transition to a comparison with a partial acquisition quarter."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The acquisition timing is directly stated; the positive direction is inferred from the additional revenue contribution."
+      }
+    },
+    {
+      "category": "material_risks",
+      "statement": "Higher interest expense partially offset increases in both GAAP and non-GAAP diluted earnings per share.",
+      "source_text": "GAAP: Third quarter diluted EPS increased 4% to $2.10 due to an increase in operating income and lower FAS/CAS operating adjustment, partially offset by higher interest expense. ... Non-GAAP: Increased 5% to $3.34 driven by higher adjusted segment operating income, partially offset by higher interest expense.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Non-GAAP1: Increased 9% to $3.24 driven by higher adjusted segment operating income1, partially offset by higher interest expense.",
+        "explanation": "The second-quarter filing also reported that higher interest expense partially offset EPS growth."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "Working capital timing partially offset increases in operating cash flow and adjusted free cash flow.",
+      "source_text": "Cash from Operations: Third quarter cash from operations increased 44% to $780 million driven by net income growth and decreases in transaction costs related to the AJRD acquisition, partially offset by timing of working capital. ... Adjusted free cash flow: Increased 18% to $728 million driven by net income growth and decreases in capital expenditures, partially offset by timing of working capital.",
+      "extraction_type": "explicit",
+      "period": "third quarter of 2024",
+      "direction": "negative",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Cash from Operations: Second quarter cash from operations was $754 million driven by net income growth and improved working capital performance.",
+        "explanation": "Working capital performance improved operating cash flow in the second quarter, whereas working capital timing partially offset cash flow growth in the third quarter."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "management_outlook",
+      "statement": "L3Harris raised its 2024 revenue, adjusted segment operating margin and non-GAAP diluted EPS guidance.",
+      "source_text": "2024 revenue guidance range increased to $21.1B - $21.3B ... 2024 adjusted segment operating margin guidance increased to ~15.5% ... 2024 non-GAAP diluted EPS guidance range increased to $12.95 - $13.15",
+      "extraction_type": "explicit",
+      "period": "fiscal 2024",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "We are raising our revenue, margin and EPS guidance for the year, underscoring the tangible results of our LHX NeXt initiative",
+        "explanation": "The second-quarter filing also raised these three guidance measures; the current filing raises them again to the newly stated levels."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "L3Harris increased its 2024 LHX NeXt cost savings target from $400 million to at least $600 million and expects to reach its overall $1 billion target a year early.",
+      "source_text": "We are making impressive progress on our LHX NeXt initiative and expect to exceed the 2024 cost savings target of $400 million. As a result, we are updating our 2024 savings target to at least $600 million and now expect to reach the overall target of $1 billion a year early.",
+      "extraction_type": "explicit",
+      "period": "2024 and subsequent years",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "We expect gross run-rate savings of $1B exiting year 3.",
+        "explanation": "The second-quarter filing expected $1 billion of gross run-rate savings exiting year 3; the current filing brings that timing forward by a year and raises the 2024 target."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "management_outlook",
+      "statement": "Management sees a pipeline of additional cost savings opportunities that could allow L3Harris to exceed its $1 billion savings target.",
+      "source_text": "Our pipeline provides opportunity for additional cost savings opportunities to exceed the $1 billion target.",
+      "extraction_type": "explicit",
+      "period": "unspecified",
+      "direction": "positive",
+      "novelty": {
+        "status": "new",
+        "previous_accession": null,
+        "previous_source_text": null,
+        "explanation": "This is a newly stated possibility of exceeding the overall savings target. Not found in the three supplied earlier L3Harris filings from January, April and July 2024."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The statement describes a possibility rather than a committed target, and no period is specified."
+      }
+    },
+    {
+      "category": "management_outlook",
+      "statement": "Management is confident that L3Harris will deliver 2026 segment operating margins of at least 16%.",
+      "source_text": "All of this gives us confidence to deliver 2026 segment operating margins of at least 16%.",
+      "extraction_type": "explicit",
+      "period": "fiscal 2026",
+      "direction": "positive",
+      "novelty": {
+        "status": "updated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Our first half results reflect progress toward achieving our 2026 financial framework.",
+        "explanation": "The second-quarter filing referred generally to the 2026 financial framework; the current filing specifies a 2026 segment operating margin of at least 16%."
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "The filing directly states the fact and its period, and the business implication is clear."
+      }
+    },
+    {
+      "category": "changes_in_business_conditions",
+      "statement": "LHX NeXt implementation costs are expected to continue through 2025.",
+      "source_text": "Costs related to the LHX NeXt initiative are expected to continue through 2025",
+      "extraction_type": "explicit",
+      "period": "through 2025",
+      "direction": "negative",
+      "novelty": {
+        "status": "repeated",
+        "previous_accession": "0000202058-24-000139",
+        "previous_source_text": "Costs related to the LHX NeXt initiative are expected to continue through 2025",
+        "explanation": "The second-quarter filing gave the same expected duration for LHX NeXt implementation costs."
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "The duration is directly stated; the negative direction reflects the cost burden, while the initiative itself is intended to generate savings."
+      }
+    }
+  ]
+}

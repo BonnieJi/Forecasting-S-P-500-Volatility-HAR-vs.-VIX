@@ -1,0 +1,26 @@
+model,name,features,evaluation_events,events_all_features_observed,events_any_feature_observed,events_predicted_after_imputation,missing_cell_share,sparse_features,constant_features
+ridge_A,"Ridge | A: price, volume and timing",9,278,278,278,278,0.0,,
+ridge_B,Ridge | B: filing fundamentals,11,278,0,272,278,0.434270765206017,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign, order_value_to_revenue",
+ridge_C,Ridge | C: existing qualitative proxies,8,278,252,278,278,0.08183453237410072,,"proxy_type_export_control, proxy_type_disruption"
+ridge_D,Ridge | D: combined A + B + C,28,278,0,278,278,0.19398766700924974,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign, order_value_to_revenue","proxy_type_export_control, proxy_type_disruption"
+ridge_B_no_orders,Ridge | B without orders (exploratory),10,278,1,272,278,0.38453237410071944,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign",
+ridge_D_no_orders,Ridge | D without orders (exploratory),27,278,1,278,278,0.16666666666666666,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign","proxy_type_export_control, proxy_type_disruption"
+ridge_AB,Ridge | A + B (exploratory),20,278,0,278,278,0.23884892086330936,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign, order_value_to_revenue",
+ridge_AC,Ridge | A + C (exploratory),17,278,252,278,278,0.038510368176047395,,"proxy_type_export_control, proxy_type_disruption"
+ridge_BC,Ridge | B + C (exploratory),19,278,0,278,278,0.285876561908368,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign, order_value_to_revenue","proxy_type_export_control, proxy_type_disruption"
+bayes_A,"Bayes | A: price, volume and timing",9,278,278,278,278,0.0,,
+bayes_B,Bayes | B: filing fundamentals,11,278,0,272,278,0.434270765206017,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign, order_value_to_revenue",
+bayes_C,Bayes | C: existing qualitative proxies,8,278,252,278,278,0.08183453237410072,,"proxy_type_export_control, proxy_type_disruption"
+bayes_D,Bayes | D: combined A + B + C,28,278,0,278,278,0.19398766700924974,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign, order_value_to_revenue","proxy_type_export_control, proxy_type_disruption"
+bayes_B_no_orders,Bayes | B without orders (exploratory),10,278,1,272,278,0.38453237410071944,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign",
+bayes_D_no_orders,Bayes | D without orders (exploratory),27,278,1,278,278,0.16666666666666666,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign","proxy_type_export_control, proxy_type_disruption"
+ml_A,"ML | A: price, volume and timing",9,278,278,278,278,0.0,,
+ml_B,ML | B: filing fundamentals,11,278,0,272,278,0.434270765206017,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign, order_value_to_revenue",
+ml_C,ML | C: existing qualitative proxies,8,278,252,278,278,0.08183453237410072,,"proxy_type_export_control, proxy_type_disruption"
+ml_D,ML | D: combined A + B + C,28,278,0,278,278,0.19398766700924974,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign, order_value_to_revenue","proxy_type_export_control, proxy_type_disruption"
+ml_B_no_orders,ML | B without orders (exploratory),10,278,1,272,278,0.38453237410071944,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign",
+ml_D_no_orders,ML | D without orders (exploratory),27,278,1,278,278,0.16666666666666666,"revenue_vs_own_guidance_pct, guided_next_quarter_growth_pct, full_year_guidance_change_pct, guidance_sign","proxy_type_export_control, proxy_type_disruption"
+original_ridge,Original Ridge | raw-return target,9,278,278,278,278,0.0,,
+original_bayes,Original Bayes | raw-return target,9,278,278,278,278,0.0,,
+original_ml,Original ML | raw-return target,9,278,278,278,278,0.0,,
+method_a,Method A | expanding OLS,7,278,278,278,278,0.0,,
